@@ -1,0 +1,70 @@
+{
+  "logos": {
+    "albert": {
+      "background": "#FFFFFF",
+      "file": "albert.png",
+      "sha256": "563dfa6a99d51a185be168dc0d73cfdc7e57df7c88084f6bade69f4f6062b3b2"
+    },
+    "billa": {
+      "background": "#E2001A",
+      "file": "billa.png",
+      "sha256": "a653e53f3c30f99300e3e756f0c2bbfa4f58f5beb615e8de2c7686915681dca7"
+    },
+    "dm": {
+      "background": "#FFFFFF",
+      "file": "dm.png",
+      "sha256": "d7fa2becc9d487b0f64a6527a8e63c4413472534221f80cceb952449127fbbc9"
+    },
+    "drmax": {
+      "background": "#46B920",
+      "file": "drmax.png",
+      "sha256": "60d70d13668fba29484e6723654a9b337f88a7cc773ec299359d8105ab5d9cc5"
+    },
+    "ikea": {
+      "background": "#0058AB",
+      "file": "ikea.png",
+      "sha256": "581ef52b09cdc39c620a0f4ebf92aa77b23691a2167b139cd9d0e5215ea7e70c"
+    },
+    "kaufland": {
+      "background": "#FFFFFF",
+      "file": "kaufland.png",
+      "sha256": "5e6e8215b95cedbe64e411600c6db41bdf400a0a354a66e7abd4a92c7849886d"
+    },
+    "kik": {
+      "background": "#FFFFFF",
+      "file": "kik.png",
+      "sha256": "3df0c9c6eece6034e9a331d20364b19511806f3530b82a4ebb07652817448b55"
+    },
+    "lidl": {
+      "background": "#0050AA",
+      "file": "lidl.png",
+      "sha256": "db4f3f788fd4c9f670a78c0b31cbbd62548275679a7bf6182a16c776340d207f"
+    },
+    "penny": {
+      "background": "#CD1414",
+      "file": "penny.png",
+      "sha256": "768407657f23e02043b28581f7d137cfd34abcae4828b054ec9924cc97030eb3"
+    },
+    "rossmann": {
+      "background": "#FFFFFF",
+      "file": "rossmann.png",
+      "sha256": "92dda10407ef0010dd7773bbc09533e134dcdd2b3f32a82f7ae396c86973963a"
+    },
+    "superzoo": {
+      "background": "#FFF200",
+      "file": "superzoo.png",
+      "sha256": "538beff85d40cef7a083828c6692af23726a7e80efbfb8708498db5fde8a78d3"
+    },
+    "tesco": {
+      "background": "#FFFFFF",
+      "file": "tesco.png",
+      "sha256": "4489398616ea91d560b7c18e498905551d4302c5777c8dbef9f7ba2bd5804715"
+    },
+    "teta": {
+      "background": "#FFFFFF",
+      "file": "teta.png",
+      "sha256": "a979eb8160cafc97d04250bb3268e6767e7aeb9407a38a3bb966b7b334388925"
+    }
+  },
+  "version": 5
+}
