@@ -10,6 +10,31 @@
       "file": "billa.png",
       "sha256": "a653e53f3c30f99300e3e756f0c2bbfa4f58f5beb615e8de2c7686915681dca7"
     },
+    "brutalassault": {
+      "background": "#111111",
+      "file": "brutalassault.png",
+      "sha256": "a668eaa2d008fb4349f965e390e372fa0b58ee91d641e0c906e8c4cac6ed1e62"
+    },
+    "cinemacityticket": {
+      "background": "#FFFFFF",
+      "file": "cinemacityticket.png",
+      "sha256": "a3a5193b6693fa35eb7534dc9fb6ccf49a6f03b840905f7458a24f5af367035d"
+    },
+    "cinestarticket": {
+      "background": "#FFFFFF",
+      "file": "cinestarticket.png",
+      "sha256": "fa2aa3ef9701e874692b1e87e763b558cf3b105df79ce959d760c37362284c6a"
+    },
+    "comiccon": {
+      "background": "#FFFFFF",
+      "file": "comiccon.png",
+      "sha256": "8a7dfacc18709b655e3c9a1beb0bbe12ba55ef74b3917c8e7066d58550cc559f"
+    },
+    "dejvicke": {
+      "background": "#FFFFFF",
+      "file": "dejvicke.png",
+      "sha256": "726833ccc86532a11d2d54f4367ae714d75d07b632f21793e1642ad7a6a4b105"
+    },
     "dm": {
       "background": "#FFFFFF",
       "file": "dm.png",
@@ -20,10 +45,25 @@
       "file": "drmax.png",
       "sha256": "60d70d13668fba29484e6723654a9b337f88a7cc773ec299359d8105ab5d9cc5"
     },
+    "fok": {
+      "background": "#FFFFFF",
+      "file": "fok.png",
+      "sha256": "58a187864af3d836812191c4d3f65b86dd7b214853bc71e8151a7c1377e10ed0"
+    },
     "ikea": {
       "background": "#0058AB",
       "file": "ikea.png",
       "sha256": "581ef52b09cdc39c620a0f4ebf92aa77b23691a2167b139cd9d0e5215ea7e70c"
+    },
+    "jamrock": {
+      "background": "#FFFFFF",
+      "file": "jamrock.png",
+      "sha256": "9d81d684a7c2d00d55fb6a6f83c54483dfabbcf2de261224c2a3e5f46c0c75dd"
+    },
+    "jihoceskedivadlo": {
+      "background": "#FFFFFF",
+      "file": "jihoceskedivadlo.png",
+      "sha256": "bfc1a06ecd39fad0c62d97dae5228b218040952da3a663295107e69d89a1bf5c"
     },
     "kaufland": {
       "background": "#FFFFFF",
@@ -40,15 +80,85 @@
       "file": "lidl.png",
       "sha256": "db4f3f788fd4c9f670a78c0b31cbbd62548275679a7bf6182a16c776340d207f"
     },
+    "livenation": {
+      "background": "#FFFFFF",
+      "file": "livenation.png",
+      "sha256": "9b428bd06d2ce34a3db5be1f04ab81133409d320f0e9895671ee26e361a3b1d2"
+    },
+    "metronome": {
+      "background": "#111111",
+      "file": "metronome.png",
+      "sha256": "503c3f7f5ab3cb4aeaaf94c56766883ee92f359e2ed6c981f6f5b9e9beaa73d3"
+    },
+    "ngprague": {
+      "background": "#FFFFFF",
+      "file": "ngprague.png",
+      "sha256": "6e92613adde75d0fe1cfd4c8594dbea6fcdf70593af1b983d31349ef9f4926e6"
+    },
+    "o2arena": {
+      "background": "#0B1E5B",
+      "file": "o2arena.png",
+      "sha256": "c0596730ccbbffd1a7c5b76fcfbb6111e7beb909953655ac491e67b89195568c"
+    },
+    "o2universum": {
+      "background": "#0B1E5B",
+      "file": "o2universum.png",
+      "sha256": "3a44e977ad6757719adec20c432c9ef6f8ce2e5436c35cfb3663981b64cc7fe9"
+    },
+    "obecnidum": {
+      "background": "#111111",
+      "file": "obecnidum.png",
+      "sha256": "424beb1e18ceb10af5f29d9b5047fa90c5cb008ee23e359f7343832a889a059a"
+    },
+    "obscene": {
+      "background": "#111111",
+      "file": "obscene.png",
+      "sha256": "874b3c0004bcd29a2b5ae37596206ad0579f4b0e6f574b50845d7838dfdc23c4"
+    },
     "penny": {
       "background": "#CD1414",
       "file": "penny.png",
       "sha256": "768407657f23e02043b28581f7d137cfd34abcae4828b054ec9924cc97030eb3"
     },
+    "pragueproms": {
+      "background": "#FFFFFF",
+      "file": "pragueproms.png",
+      "sha256": "e89b8f5d8a2ba76220d5aef1c41e9b3524b2d190f656bc594329991d94da12c7"
+    },
+    "premiere": {
+      "background": "#111111",
+      "file": "premiere.png",
+      "sha256": "322b652ef8c62792ae9ca5cf27773e14e35e0152764dc11d3d970e798a4d82e2"
+    },
+    "rockforpeople": {
+      "background": "#FFFFFF",
+      "file": "rockforpeople.png",
+      "sha256": "980ebcdd68a094726ac9a3ba0c3048a59e2a65fd3a372937e7a7c48822fddbfa"
+    },
     "rossmann": {
       "background": "#FFFFFF",
       "file": "rossmann.png",
       "sha256": "92dda10407ef0010dd7773bbc09533e134dcdd2b3f32a82f7ae396c86973963a"
+    },
+    "roxy": {
+      "background": "#111111",
+      "file": "roxy.png",
+      "sha256": "360ca84c52c2ef3be9821705d1e877dafb587fdc4502bcc259bfeec7fff86fb5"
+    },
+    "sparta": {
+      "background": "#FFFFFF",
+      "file": "sparta.png",
+      "sha256": "0c3bd8c6d46e4618842132c3defbf1ae78e7fa261748e85fc5c4eae1d2014042"
+    },
+    "sportovnihala": {
+      "background": "#FFFFFF",
+      "file": "sportovnihala.png",
+      "sha256": "2d8f0324ea8116ca1bcc00b0928177394874a11b3bf667ba7d134195687ca894"
+    },
+    "studiodva": {
+      "background": "#FFFFFF",
+      "file": "studiodva.png",
+      "sha256": "a0e00fadd113d71b92fbd862d6e4cd7318cdbcf918b04320e25af956dbf64e0b"
     },
     "superzoo": {
       "background": "#FFF200",
@@ -64,7 +174,22 @@
       "background": "#FFFFFF",
       "file": "teta.png",
       "sha256": "a979eb8160cafc97d04250bb3268e6767e7aeb9407a38a3bb966b7b334388925"
+    },
+    "ticketmaster": {
+      "background": "#FFFFFF",
+      "file": "ticketmaster.png",
+      "sha256": "0b9f4153969acb3cc82b6e51fda641a44c30a947b57767f483ad59853a6d8696"
+    },
+    "tootoot": {
+      "background": "#FFFFFF",
+      "file": "tootoot.png",
+      "sha256": "02c677359b1bd9e01665e29b9fbe039dc28e67ef4f5a00ce2e88e0b515be3df6"
+    },
+    "zoopraha": {
+      "background": "#FFFFFF",
+      "file": "zoopraha.png",
+      "sha256": "81f81aff8c8b863b030cc496509cbfe4ff8aa07fa9eb40d833926c15f6f4465d"
     }
   },
-  "version": 5
+  "version": 7
 }
