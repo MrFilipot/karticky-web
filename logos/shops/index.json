@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "countries": {
+    "DE": {
+      "file": "DE.json",
+      "version": 1,
+      "sha256": "887aa62d1c280913ebb32b91e2cdc4961284f136946f73d29979494d3602c973"
+    },
+    "ES": {
+      "file": "ES.json",
+      "version": 1,
+      "sha256": "d3e395dd15c78872c0991d3bb7e2a29a8002e9827775dde4b6bcf5ed71df8f15"
+    },
+    "FR": {
+      "file": "FR.json",
+      "version": 1,
+      "sha256": "59d1f7f90125616d8d897e4718266c1def6d2b84b5438ef1cecb032684298077"
+    },
+    "US": {
+      "file": "US.json",
+      "version": 1,
+      "sha256": "74941f0963c66fd2d4f1be1163b165de0dda95ce3e03fbfffcedafa84a8e85a6"
+    }
+  }
+}

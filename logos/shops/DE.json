@@ -1,0 +1,991 @@
+{
+  "schemaVersion": 1,
+  "country": "DE",
+  "popular": [
+    "lidl",
+    "rewe",
+    "edeka",
+    "aldisued",
+    "penny",
+    "nettomd",
+    "kaufland",
+    "dm",
+    "rossmann",
+    "douglas",
+    "mediamarkt",
+    "ikea"
+  ],
+  "shops": [
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "domain": "lidl.de",
+      "category": "grocery",
+      "background": "#0050AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "lidl plus"
+      ]
+    },
+    {
+      "id": "rewe",
+      "name": "REWE",
+      "domain": "rewe.de",
+      "category": "grocery",
+      "background": "#CC071E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "edeka",
+      "name": "EDEKA",
+      "domain": "edeka.de",
+      "category": "grocery",
+      "background": "#0A4A99",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "e center"
+      ]
+    },
+    {
+      "id": "aldisued",
+      "name": "ALDI SÜD",
+      "domain": "aldi-sued.de",
+      "category": "grocery",
+      "background": "#00005F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "aldi"
+      ]
+    },
+    {
+      "id": "aldinord",
+      "name": "ALDI Nord",
+      "domain": "aldi-nord.de",
+      "category": "grocery",
+      "background": "#00457C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "aldi"
+      ]
+    },
+    {
+      "id": "penny",
+      "name": "PENNY",
+      "domain": "penny.de",
+      "category": "grocery",
+      "background": "#CD1414",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nettomd",
+      "name": "Netto Marken-Discount",
+      "domain": "netto-online.de",
+      "category": "grocery",
+      "background": "#E3000F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "netto"
+      ]
+    },
+    {
+      "id": "kaufland",
+      "name": "Kaufland",
+      "domain": "kaufland.de",
+      "category": "grocery",
+      "background": "#E10915",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "globus",
+      "name": "Globus",
+      "domain": "globus.de",
+      "category": "grocery",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tegut",
+      "name": "tegut…",
+      "domain": "tegut.com",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "famila",
+      "name": "famila",
+      "domain": "famila.de",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hit",
+      "name": "HIT",
+      "domain": "hit.de",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marktkauf",
+      "name": "Marktkauf",
+      "domain": "marktkauf.de",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "denns",
+      "name": "Denns BioMarkt",
+      "domain": "biomarkt.de",
+      "category": "grocery",
+      "background": "#5B8C2A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "denn's"
+      ]
+    },
+    {
+      "id": "alnatura",
+      "name": "Alnatura",
+      "domain": "alnatura.de",
+      "category": "grocery",
+      "background": "#3C6E3C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dm",
+      "name": "dm-drogerie markt",
+      "domain": "dm.de",
+      "category": "drugstore",
+      "background": "#1A237E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "drogerie"
+      ]
+    },
+    {
+      "id": "rossmann",
+      "name": "Rossmann",
+      "domain": "rossmann.de",
+      "category": "drugstore",
+      "background": "#C3002D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mueller",
+      "name": "Müller",
+      "domain": "mueller.de",
+      "category": "drugstore",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "mueller drogerie"
+      ]
+    },
+    {
+      "id": "budni",
+      "name": "BUDNI",
+      "domain": "budni.de",
+      "category": "drugstore",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "budnikowsky"
+      ]
+    },
+    {
+      "id": "douglas",
+      "name": "Douglas",
+      "domain": "douglas.de",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mediamarkt",
+      "name": "MediaMarkt",
+      "domain": "mediamarkt.de",
+      "category": "electronics",
+      "background": "#DF0000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "domain": "saturn.de",
+      "category": "electronics",
+      "background": "#F18700",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "expert",
+      "name": "expert",
+      "domain": "expert.de",
+      "category": "electronics",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "euronics",
+      "name": "EURONICS",
+      "domain": "euronics.de",
+      "category": "electronics",
+      "background": "#003E7E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "obi",
+      "name": "OBI",
+      "domain": "obi.de",
+      "category": "home",
+      "background": "#FF7E00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bauhaus",
+      "name": "BAUHAUS",
+      "domain": "bauhaus.info",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hornbach",
+      "name": "HORNBACH",
+      "domain": "hornbach.de",
+      "category": "home",
+      "background": "#F39200",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "toom",
+      "name": "toom Baumarkt",
+      "domain": "toom.de",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hagebau",
+      "name": "hagebau",
+      "domain": "hagebau.de",
+      "category": "home",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "domain": "ikea.com",
+      "category": "home",
+      "background": "#0058A3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "ikea family"
+      ]
+    },
+    {
+      "id": "xxxlutz",
+      "name": "XXXLutz",
+      "domain": "xxxlutz.de",
+      "category": "home",
+      "background": "#E3000F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "lutz"
+      ]
+    },
+    {
+      "id": "hoeffner",
+      "name": "Höffner",
+      "domain": "hoeffner.de",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "poco",
+      "name": "POCO",
+      "domain": "poco.de",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "roller",
+      "name": "ROLLER",
+      "domain": "roller.de",
+      "category": "home",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jysk",
+      "name": "JYSK",
+      "domain": "jysk.de",
+      "category": "home",
+      "background": "#143C8A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ca",
+      "name": "C&A",
+      "domain": "c-and-a.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hm",
+      "name": "H&M",
+      "domain": "hm.com",
+      "category": "fashion",
+      "background": "#E50010",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "domain": "zara.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "primark",
+      "name": "Primark",
+      "domain": "primark.com",
+      "category": "fashion",
+      "background": "#00A3E0",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kik",
+      "name": "KiK",
+      "domain": "kik.de",
+      "category": "fashion",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "takko",
+      "name": "Takko Fashion",
+      "domain": "takko.com",
+      "category": "fashion",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nkd",
+      "name": "NKD",
+      "domain": "nkd.com",
+      "category": "fashion",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ernstings",
+      "name": "Ernsting's family",
+      "domain": "ernstings-family.de",
+      "category": "fashion",
+      "background": "#A0006E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "ernstings"
+      ]
+    },
+    {
+      "id": "peekcloppenburg",
+      "name": "Peek & Cloppenburg",
+      "domain": "peek-cloppenburg.de",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "p&c"
+      ]
+    },
+    {
+      "id": "breuninger",
+      "name": "Breuninger",
+      "domain": "breuninger.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "galeria",
+      "name": "GALERIA",
+      "domain": "galeria.de",
+      "category": "fashion",
+      "background": "#00694E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "karstadt",
+        "kaufhof"
+      ]
+    },
+    {
+      "id": "newyorker",
+      "name": "New Yorker",
+      "domain": "newyorker.de",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "soliver",
+      "name": "s.Oliver",
+      "domain": "soliver.de",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "deichmann",
+      "name": "Deichmann",
+      "domain": "deichmann.com",
+      "category": "shoes",
+      "background": "#009A44",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "domain": "decathlon.de",
+      "category": "sport",
+      "background": "#0082C3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "intersport",
+      "name": "INTERSPORT",
+      "domain": "intersport.de",
+      "category": "sport",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sportscheck",
+      "name": "SportScheck",
+      "domain": "sportscheck.com",
+      "category": "sport",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fressnapf",
+      "name": "Fressnapf",
+      "domain": "fressnapf.de",
+      "category": "pets",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zooroyal",
+      "name": "ZooRoyal",
+      "domain": "zooroyal.de",
+      "category": "pets",
+      "background": "#005CA9",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thalia",
+      "name": "Thalia",
+      "domain": "thalia.de",
+      "category": "books",
+      "background": "#006C5B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "aral",
+      "name": "Aral",
+      "domain": "aral.de",
+      "category": "fuel",
+      "background": "#0063CB",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "payback"
+      ]
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "domain": "shell.de",
+      "category": "fuel",
+      "background": "#FBCE07",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": [
+        "clubsmart"
+      ]
+    },
+    {
+      "id": "esso",
+      "name": "Esso",
+      "domain": "esso.de",
+      "category": "fuel",
+      "background": "#0C479D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "totalenergies",
+      "name": "TotalEnergies",
+      "domain": "totalenergies.de",
+      "category": "fuel",
+      "background": "#ED0000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "total"
+      ]
+    },
+    {
+      "id": "nordsee",
+      "name": "NORDSEE",
+      "domain": "nordsee.com",
+      "category": "food",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "domain": "mcdonalds.com",
+      "category": "food",
+      "background": "#DA291C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "payback",
+      "name": "PAYBACK",
+      "domain": "payback.de",
+      "category": "benefits",
+      "background": "#0046AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "deutschlandcard",
+      "name": "DeutschlandCard",
+      "domain": "deutschlandcard.de",
+      "category": "benefits",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adac",
+      "name": "ADAC",
+      "domain": "adac.de",
+      "category": "travel",
+      "background": "#FFCC00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "deutschebahn",
+      "name": "Deutsche Bahn",
+      "domain": "bahn.de",
+      "category": "travel",
+      "background": "#EC0016",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "db",
+        "bahncard"
+      ]
+    },
+    {
+      "id": "zalando",
+      "name": "Zalando",
+      "domain": "zalando.de",
+      "category": "fashion",
+      "background": "#E85D00",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "apollo",
+      "name": "Apollo Optik",
+      "domain": "apollo.de",
+      "category": "health",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "apollo"
+      ]
+    },
+    {
+      "id": "fielmann",
+      "name": "Fielmann",
+      "domain": "fielmann.de",
+      "category": "health",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "christ",
+      "name": "CHRIST",
+      "domain": "christ.de",
+      "category": "jewellery",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tchibo",
+      "name": "Tchibo",
+      "domain": "tchibo.de",
+      "category": "other",
+      "background": "#4B2E1E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tedi",
+      "name": "TEDi",
+      "domain": "tedi.com",
+      "category": "other",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "woolworth",
+      "name": "Woolworth",
+      "domain": "woolworth.de",
+      "category": "other",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "action",
+      "name": "Action",
+      "domain": "action.com",
+      "category": "home",
+      "background": "#0057A8",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "norma",
+      "name": "NORMA",
+      "domain": "norma-online.de",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "combi",
+      "name": "Combi",
+      "domain": "combi.de",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vmarkt",
+      "name": "V-Markt",
+      "domain": "v-markt.de",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "wasgau",
+      "name": "WASGAU",
+      "domain": "wasgau.de",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "babyone",
+      "name": "BabyOne",
+      "domain": "babyone.de",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "smyths",
+      "name": "Smyths Toys",
+      "domain": "smythstoys.com",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hunkemoller",
+      "name": "Hunkemöller",
+      "domain": "hunkemoller.com",
+      "category": "fashion",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "esprit",
+      "name": "Esprit",
+      "domain": "esprit.de",
+      "category": "fashion",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tomtailor",
+      "name": "TOM TAILOR",
+      "domain": "tom-tailor.de",
+      "category": "fashion",
+      "background": "#1D2A5B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "orsay",
+      "name": "Orsay",
+      "domain": "orsay.com",
+      "category": "fashion",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "goertz",
+      "name": "Görtz",
+      "domain": "goertz.de",
+      "category": "shoes",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "docmorris",
+      "name": "DocMorris",
+      "domain": "docmorris.de",
+      "category": "pharmacy",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shopapotheke",
+      "name": "Shop Apotheke",
+      "domain": "shop-apotheke.com",
+      "category": "pharmacy",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "burgerking",
+      "name": "Burger King",
+      "domain": "burgerking.de",
+      "category": "food",
+      "background": "#D62300",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "domain": "starbucks.de",
+      "category": "food",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "subway",
+      "name": "Subway",
+      "domain": "subway.com",
+      "category": "food",
+      "background": "#008C15",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jet",
+      "name": "JET",
+      "domain": "jet.de",
+      "category": "fuel",
+      "background": "#C99700",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hem",
+      "name": "HEM",
+      "domain": "hem.de",
+      "category": "fuel",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cineplex",
+      "name": "Cineplex",
+      "domain": "cineplex.de",
+      "category": "leisure",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cinemaxx",
+      "name": "CinemaxX",
+      "domain": "cinemaxx.de",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    }
+  ],
+  "version": 1
+}

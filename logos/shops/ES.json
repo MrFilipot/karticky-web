@@ -1,0 +1,819 @@
+{
+  "schemaVersion": 1,
+  "country": "ES",
+  "popular": [
+    "mercadona",
+    "carrefour",
+    "dia",
+    "lidl",
+    "eroski",
+    "alcampo",
+    "elcorteingles",
+    "decathlon",
+    "mediamarkt",
+    "ikea"
+  ],
+  "shops": [
+    {
+      "id": "mercadona",
+      "name": "Mercadona",
+      "domain": "mercadona.es",
+      "category": "grocery",
+      "background": "#00744A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "domain": "carrefour.es",
+      "category": "grocery",
+      "background": "#004E9F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dia",
+      "name": "Dia",
+      "domain": "dia.es",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "clubdia"
+      ]
+    },
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "domain": "lidl.es",
+      "category": "grocery",
+      "background": "#0050AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "lidl plus"
+      ]
+    },
+    {
+      "id": "aldi",
+      "name": "ALDI",
+      "domain": "aldi.es",
+      "category": "grocery",
+      "background": "#00005F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "eroski",
+      "name": "Eroski",
+      "domain": "eroski.es",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "alcampo",
+      "name": "Alcampo",
+      "domain": "alcampo.es",
+      "category": "grocery",
+      "background": "#D90D30",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "auchan"
+      ]
+    },
+    {
+      "id": "consum",
+      "name": "Consum",
+      "domain": "consum.es",
+      "category": "grocery",
+      "background": "#F07D00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bonpreu",
+      "name": "Bonpreu Esclat",
+      "domain": "bonpreuesclat.cat",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "esclat"
+      ]
+    },
+    {
+      "id": "condis",
+      "name": "Condis",
+      "domain": "condis.es",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ahorramas",
+      "name": "Ahorramas",
+      "domain": "ahorramas.com",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gadis",
+      "name": "Gadis",
+      "domain": "gadis.es",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "froiz",
+      "name": "Froiz",
+      "domain": "froiz.com",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "coviran",
+      "name": "Covirán",
+      "domain": "coviran.es",
+      "category": "grocery",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hipercor",
+      "name": "Hipercor",
+      "domain": "hipercor.es",
+      "category": "grocery",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "elcorteingles",
+      "name": "El Corte Inglés",
+      "domain": "elcorteingles.es",
+      "category": "fashion",
+      "background": "#007A37",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "corte ingles"
+      ]
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "domain": "zara.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "domain": "mango.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "massimodutti",
+      "name": "Massimo Dutti",
+      "domain": "massimodutti.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pullandbear",
+      "name": "Pull&Bear",
+      "domain": "pullandbear.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bershka",
+      "name": "Bershka",
+      "domain": "bershka.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "stradivarius",
+      "name": "Stradivarius",
+      "domain": "stradivarius.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "oysho",
+      "name": "Oysho",
+      "domain": "oysho.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "springfield",
+      "name": "Springfield",
+      "domain": "myspringfield.com",
+      "category": "fashion",
+      "background": "#00263A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cortefiel",
+      "name": "Cortefiel",
+      "domain": "cortefiel.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "womensecret",
+      "name": "Women'secret",
+      "domain": "womensecret.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "desigual",
+      "name": "Desigual",
+      "domain": "desigual.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hm",
+      "name": "H&M",
+      "domain": "hm.com",
+      "category": "fashion",
+      "background": "#E50010",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kiabi",
+      "name": "Kiabi",
+      "domain": "kiabi.es",
+      "category": "fashion",
+      "background": "#1D2A5B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "camper",
+      "name": "Camper",
+      "domain": "camper.com",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "domain": "decathlon.es",
+      "category": "sport",
+      "background": "#0082C3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sprinter",
+      "name": "Sprinter",
+      "domain": "sprintersports.com",
+      "category": "sport",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "forumsport",
+      "name": "Forum Sport",
+      "domain": "forumsport.com",
+      "category": "sport",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mediamarkt",
+      "name": "MediaMarkt",
+      "domain": "mediamarkt.es",
+      "category": "electronics",
+      "background": "#DF0000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "worten",
+      "name": "Worten",
+      "domain": "worten.es",
+      "category": "electronics",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fnac",
+      "name": "Fnac",
+      "domain": "fnac.es",
+      "category": "electronics",
+      "background": "#E1A925",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "casadellibro",
+      "name": "Casa del Libro",
+      "domain": "casadellibro.com",
+      "category": "books",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "domain": "ikea.com",
+      "category": "home",
+      "background": "#0058A3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "ikea family"
+      ]
+    },
+    {
+      "id": "leroymerlin",
+      "name": "Leroy Merlin",
+      "domain": "leroymerlin.es",
+      "category": "home",
+      "background": "#78BE20",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bricodepot",
+      "name": "Brico Dépôt",
+      "domain": "bricodepot.es",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "conforama",
+      "name": "Conforama",
+      "domain": "conforama.es",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jysk",
+      "name": "JYSK",
+      "domain": "jysk.es",
+      "category": "home",
+      "background": "#143C8A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "primor",
+      "name": "Primor",
+      "domain": "primor.eu",
+      "category": "beauty",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "druni",
+      "name": "Druni",
+      "domain": "druni.es",
+      "category": "beauty",
+      "background": "#6A2C91",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "domain": "sephora.es",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "douglas",
+      "name": "Douglas",
+      "domain": "douglas.es",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "clarel",
+      "name": "Clarel",
+      "domain": "clarel.es",
+      "category": "drugstore",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kiwoko",
+      "name": "Kiwoko",
+      "domain": "kiwoko.com",
+      "category": "pets",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tiendanimal",
+      "name": "Tiendanimal",
+      "domain": "tiendanimal.es",
+      "category": "pets",
+      "background": "#F07D00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "repsol",
+      "name": "Repsol",
+      "domain": "repsol.es",
+      "category": "fuel",
+      "background": "#FF8200",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": [
+        "waylet"
+      ]
+    },
+    {
+      "id": "cepsa",
+      "name": "Moeve (Cepsa)",
+      "domain": "moeveglobal.com",
+      "category": "fuel",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "cepsa"
+      ]
+    },
+    {
+      "id": "bp",
+      "name": "BP",
+      "domain": "bp.com",
+      "category": "fuel",
+      "background": "#007F00",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "galp",
+      "name": "Galp",
+      "domain": "galp.com",
+      "category": "fuel",
+      "background": "#FF6C00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "renfe",
+      "name": "Renfe",
+      "domain": "renfe.com",
+      "category": "travel",
+      "background": "#8B0A7F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "mas renfe"
+      ]
+    },
+    {
+      "id": "iberia",
+      "name": "Iberia",
+      "domain": "iberia.com",
+      "category": "travel",
+      "background": "#D7192D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "travelclub",
+      "name": "Travel Club",
+      "domain": "travelclub.es",
+      "category": "benefits",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "spar",
+      "name": "SPAR",
+      "domain": "spar.es",
+      "category": "grocery",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bm",
+      "name": "BM Supermercados",
+      "domain": "bmsupermercados.es",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "bm"
+      ]
+    },
+    {
+      "id": "masymas",
+      "name": "masymas",
+      "domain": "masymas.com",
+      "category": "grocery",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "supercor",
+      "name": "Supercor",
+      "domain": "supercor.es",
+      "category": "grocery",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "makro",
+      "name": "Makro",
+      "domain": "makro.es",
+      "category": "grocery",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "domain": "costco.es",
+      "category": "grocery",
+      "background": "#005DAA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adolfodominguez",
+      "name": "Adolfo Domínguez",
+      "domain": "adolfodominguez.com",
+      "category": "fashion",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "parfois",
+      "name": "Parfois",
+      "domain": "parfois.com",
+      "category": "fashion",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pimkie",
+      "name": "Pimkie",
+      "domain": "pimkie.es",
+      "category": "fashion",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cinesa",
+      "name": "Cinesa",
+      "domain": "cinesa.es",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "yelmo",
+      "name": "Yelmo Cines",
+      "domain": "yelmocines.es",
+      "category": "leisure",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kinepolis",
+      "name": "Kinépolis",
+      "domain": "kinepolis.es",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "domain": "starbucks.es",
+      "category": "food",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "burgerking",
+      "name": "Burger King",
+      "domain": "burgerking.es",
+      "category": "food",
+      "background": "#D62300",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "domain": "mcdonalds.es",
+      "category": "food",
+      "background": "#DA291C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vips",
+      "name": "VIPS",
+      "domain": "vips.es",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "telepizza",
+      "name": "Telepizza",
+      "domain": "telepizza.es",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dominos",
+      "name": "Domino's",
+      "domain": "dominospizza.es",
+      "category": "food",
+      "background": "#006491",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "juguettos",
+      "name": "Juguettos",
+      "domain": "juguettos.com",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "afflelou",
+      "name": "Alain Afflelou",
+      "domain": "afflelou.es",
+      "category": "health",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "generaloptica",
+      "name": "General Optica",
+      "domain": "generaloptica.es",
+      "category": "health",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "multiopticas",
+      "name": "Multiópticas",
+      "domain": "multiopticas.com",
+      "category": "health",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 1,
+  "country": "FR",
+  "popular": [
+    "carrefour",
+    "leclerc",
+    "auchan",
+    "intermarche",
+    "superu",
+    "lidl",
+    "ikea",
+    "fnac",
+    "decathlon"
+  ],
+  "shops": [
+    {
+      "id": "carrefour",
+      "name": "Carrefour",
+      "domain": "carrefour.fr",
+      "category": "grocery",
+      "background": "#004E9F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "leclerc",
+      "name": "E.Leclerc",
+      "domain": "e.leclerc",
+      "category": "grocery",
+      "background": "#0066B3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "leclerc"
+      ]
+    },
+    {
+      "id": "auchan",
+      "name": "Auchan",
+      "domain": "auchan.fr",
+      "category": "grocery",
+      "background": "#D90D30",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "intermarche",
+      "name": "Intermarché",
+      "domain": "intermarche.com",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "superu",
+      "name": "Super U",
+      "domain": "magasins-u.com",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "systeme u",
+        "hyper u"
+      ]
+    },
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "domain": "lidl.fr",
+      "category": "grocery",
+      "background": "#0050AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "lidl plus"
+      ]
+    },
+    {
+      "id": "aldi",
+      "name": "ALDI",
+      "domain": "aldi.fr",
+      "category": "grocery",
+      "background": "#00005F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "casino",
+      "name": "Casino",
+      "domain": "magasins.supercasino.fr",
+      "category": "grocery",
+      "background": "#007A53",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "geant"
+      ]
+    },
+    {
+      "id": "monoprix",
+      "name": "Monoprix",
+      "domain": "monoprix.fr",
+      "category": "grocery",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "franprix",
+      "name": "Franprix",
+      "domain": "franprix.fr",
+      "category": "grocery",
+      "background": "#F28C00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cora",
+      "name": "Cora",
+      "domain": "cora.fr",
+      "category": "grocery",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "grandfrais",
+      "name": "Grand Frais",
+      "domain": "grandfrais.com",
+      "category": "grocery",
+      "background": "#2E7D32",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "picard",
+      "name": "Picard",
+      "domain": "picard.fr",
+      "category": "grocery",
+      "background": "#0072BC",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "biocoop",
+      "name": "Biocoop",
+      "domain": "biocoop.fr",
+      "category": "grocery",
+      "background": "#4A8B2C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "naturalia",
+      "name": "Naturalia",
+      "domain": "naturalia.fr",
+      "category": "grocery",
+      "background": "#00614A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "action",
+      "name": "Action",
+      "domain": "action.com",
+      "category": "home",
+      "background": "#0057A8",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "leroymerlin",
+      "name": "Leroy Merlin",
+      "domain": "leroymerlin.fr",
+      "category": "home",
+      "background": "#78BE20",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "castorama",
+      "name": "Castorama",
+      "domain": "castorama.fr",
+      "category": "home",
+      "background": "#0064B1",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bricomarche",
+      "name": "Bricomarché",
+      "domain": "bricomarche.com",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mrbricolage",
+      "name": "Mr.Bricolage",
+      "domain": "mr-bricolage.fr",
+      "category": "home",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "domain": "ikea.com",
+      "category": "home",
+      "background": "#0058A3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "ikea family"
+      ]
+    },
+    {
+      "id": "but",
+      "name": "BUT",
+      "domain": "but.fr",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "conforama",
+      "name": "Conforama",
+      "domain": "conforama.fr",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "maisonsdumonde",
+      "name": "Maisons du Monde",
+      "domain": "maisonsdumonde.com",
+      "category": "home",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "truffaut",
+      "name": "Truffaut",
+      "domain": "truffaut.com",
+      "category": "home",
+      "background": "#00653A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jardiland",
+      "name": "Jardiland",
+      "domain": "jardiland.com",
+      "category": "home",
+      "background": "#5A8C27",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gifi",
+      "name": "GiFi",
+      "domain": "gifi.fr",
+      "category": "home",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fnac",
+      "name": "Fnac",
+      "domain": "fnac.com",
+      "category": "electronics",
+      "background": "#E1A925",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "darty",
+      "name": "Darty",
+      "domain": "darty.com",
+      "category": "electronics",
+      "background": "#CC0000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "boulanger",
+      "name": "Boulanger",
+      "domain": "boulanger.com",
+      "category": "electronics",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cultura",
+      "name": "Cultura",
+      "domain": "cultura.com",
+      "category": "books",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "domain": "decathlon.fr",
+      "category": "sport",
+      "background": "#0082C3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "intersport",
+      "name": "INTERSPORT",
+      "domain": "intersport.fr",
+      "category": "sport",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gosport",
+      "name": "Go Sport",
+      "domain": "go-sport.com",
+      "category": "sport",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "domain": "sephora.fr",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nocibe",
+      "name": "Nocibé",
+      "domain": "nocibe.fr",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marionnaud",
+      "name": "Marionnaud",
+      "domain": "marionnaud.fr",
+      "category": "beauty",
+      "background": "#7A0045",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "yvesrocher",
+      "name": "Yves Rocher",
+      "domain": "yves-rocher.fr",
+      "category": "beauty",
+      "background": "#00563F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kiabi",
+      "name": "Kiabi",
+      "domain": "kiabi.com",
+      "category": "fashion",
+      "background": "#1D2A5B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "celio",
+      "name": "Celio",
+      "domain": "celio.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jules",
+      "name": "Jules",
+      "domain": "jules.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "camaieu",
+      "name": "Camaïeu",
+      "domain": "camaieu.fr",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "promod",
+      "name": "Promod",
+      "domain": "promod.fr",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "etam",
+      "name": "Etam",
+      "domain": "etam.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hm",
+      "name": "H&M",
+      "domain": "hm.com",
+      "category": "fashion",
+      "background": "#E50010",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "domain": "zara.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "galerieslafayette",
+      "name": "Galeries Lafayette",
+      "domain": "galerieslafayette.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "printemps",
+      "name": "Printemps",
+      "domain": "printemps.com",
+      "category": "fashion",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lahalle",
+      "name": "La Halle",
+      "domain": "lahalle.com",
+      "category": "fashion",
+      "background": "#E30613",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gemo",
+      "name": "Gémo",
+      "domain": "gemo.fr",
+      "category": "shoes",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chaussea",
+      "name": "Chaussea",
+      "domain": "chaussea.com",
+      "category": "shoes",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "maxizoo",
+      "name": "Maxi Zoo",
+      "domain": "maxizoo.fr",
+      "category": "pets",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "fressnapf"
+      ]
+    },
+    {
+      "id": "totalenergies",
+      "name": "TotalEnergies",
+      "domain": "totalenergies.fr",
+      "category": "fuel",
+      "background": "#ED0000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "total"
+      ]
+    },
+    {
+      "id": "feuvert",
+      "name": "Feu Vert",
+      "domain": "feuvert.fr",
+      "category": "auto",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "norauto",
+      "name": "Norauto",
+      "domain": "norauto.fr",
+      "category": "auto",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sncf",
+      "name": "SNCF",
+      "domain": "sncf-connect.com",
+      "category": "travel",
+      "background": "#0C131F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "domain": "mcdonalds.fr",
+      "category": "food",
+      "background": "#DA291C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "laredoute",
+      "name": "La Redoute",
+      "domain": "laredoute.fr",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "okaidi",
+      "name": "Okaïdi",
+      "domain": "okaidi.fr",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vertbaudet",
+      "name": "Vertbaudet",
+      "domain": "vertbaudet.fr",
+      "category": "kids",
+      "background": "#6AA342",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "orchestra",
+      "name": "Orchestra",
+      "domain": "shop-orchestra.com",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kingjouet",
+      "name": "King Jouet",
+      "domain": "king-jouet.com",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "joueclub",
+      "name": "JouéClub",
+      "domain": "joueclub.fr",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lagranderecre",
+      "name": "La Grande Récré",
+      "domain": "lagranderecre.fr",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "natureetdecouvertes",
+      "name": "Nature & Découvertes",
+      "domain": "natureetdecouvertes.com",
+      "category": "other",
+      "background": "#3C6E3C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "opticalcenter",
+      "name": "Optical Center",
+      "domain": "optical-center.fr",
+      "category": "health",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "afflelou",
+      "name": "Alain Afflelou",
+      "domain": "afflelou.com",
+      "category": "health",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "krys",
+      "name": "Krys",
+      "domain": "krys.com",
+      "category": "health",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "atol",
+      "name": "Atol",
+      "domain": "opticiens-atol.com",
+      "category": "health",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "courir",
+      "name": "Courir",
+      "domain": "courir.com",
+      "category": "shoes",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "burgerking",
+      "name": "Burger King",
+      "domain": "burgerking.fr",
+      "category": "food",
+      "background": "#D62300",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "domain": "kfc.fr",
+      "category": "food",
+      "background": "#A3080B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "quick",
+      "name": "Quick",
+      "domain": "quick.fr",
+      "category": "food",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pathe",
+      "name": "Pathé",
+      "domain": "pathe.fr",
+      "category": "leisure",
+      "background": "#1D1D1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ugc",
+      "name": "UGC",
+      "domain": "ugc.fr",
+      "category": "leisure",
+      "background": "#003A70",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vival",
+      "name": "Vival",
+      "domain": "vival.fr",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "leaderprice",
+      "name": "Leader Price",
+      "domain": "leaderprice.fr",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nettofr",
+      "name": "Netto",
+      "domain": "netto.fr",
+      "category": "grocery",
+      "background": "#C99700",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "colruyt",
+      "name": "Colruyt",
+      "domain": "colruyt.fr",
+      "category": "grocery",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bricodepot",
+      "name": "Brico Dépôt",
+      "domain": "bricodepot.fr",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "weldom",
+      "name": "Weldom",
+      "domain": "weldom.fr",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "centrakor",
+      "name": "Centrakor",
+      "domain": "centrakor.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "stokomani",
+      "name": "Stokomani",
+      "domain": "stokomani.fr",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    }
+  ],
+  "version": 1
+}

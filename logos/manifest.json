@@ -1,99 +1,1424 @@
 {
   "logos": {
+    "5asec": {
+      "background": "#581F56",
+      "file": "5asec.png",
+      "sha256": "3023a5e7229dbebcedcb782aec7270048781d9f4e20ffc7c5ff23d943ec929e6"
+    },
+    "aaa": {
+      "background": "#FFFFFF",
+      "file": "aaa.png",
+      "sha256": "52d5d813ee181b30606bec3fc85694f93366458be76fc9a1a290c8e08f7e107b"
+    },
+    "aboutyou": {
+      "background": "#000000",
+      "file": "aboutyou.png",
+      "sha256": "e01f5e6f3258f1102ea7d846ab8f2d28b2cfd932c77a7b75c67c6f969dabe75a"
+    },
+    "academia": {
+      "background": "#FFFFFF",
+      "file": "academia.png",
+      "sha256": "3f3791a1b3fbdae12b581f1497033bc9f4838f44c0c27670e52978e57c7d32e3"
+    },
+    "academy": {
+      "background": "#004A98",
+      "file": "academy.png",
+      "sha256": "eaf8a0f479e85f916d35e7e364037a2c2f92303177ebd2f53750c6aee05ecd23"
+    },
+    "acehardware": {
+      "background": "#FFFFFF",
+      "file": "acehardware.png",
+      "sha256": "1c5c2ac23ceaa1eafc08c1e65385c2c788b7059cb7895953080a0af7b4c6c880"
+    },
+    "action": {
+      "background": "#FFFFFF",
+      "file": "action.png",
+      "sha256": "5154be945cdaaf17b3101f85dcee29c0b0028edc8548f576e687004d12bdea6a"
+    },
+    "adac": {
+      "background": "#FFCC00",
+      "file": "adac.png",
+      "sha256": "1b15684ccebf79a4884495fd78b3d3e38fd30c338af6919fa8f33aaa1cb9f13e"
+    },
+    "adolfodominguez": {
+      "background": "#000000",
+      "file": "adolfodominguez.png",
+      "sha256": "49a022159faf9e27b453909b6823042730a1af44eb0783f42e432a29da39491a"
+    },
+    "afflelou": {
+      "background": "#FFFFFF",
+      "file": "afflelou.png",
+      "sha256": "5fe6f4ee17a817f69666e777d68ca488e06fbdac96e446a4898c0d96f9a698e2"
+    },
+    "ahorramas": {
+      "background": "#FFFFFF",
+      "file": "ahorramas.png",
+      "sha256": "f4b57a2c13c18b2237d5a462a633fe108870b9df79d61c4b5235783d43bcdaef"
+    },
     "albert": {
       "background": "#FFFFFF",
       "file": "albert.png",
       "sha256": "563dfa6a99d51a185be168dc0d73cfdc7e57df7c88084f6bade69f4f6062b3b2"
+    },
+    "albertsons": {
+      "background": "#FFFFFF",
+      "file": "albertsons.png",
+      "sha256": "6ef41414a645b21f823e6254200457b85033f39d2ae30cd2c534003069d80bce"
+    },
+    "albi": {
+      "background": "#FFFFFF",
+      "file": "albi.png",
+      "sha256": "efce7e4e9a4af01e67a8e621440affa93933be26024e62082037ead6c5312a15"
+    },
+    "aldi": {
+      "background": "#FFFFFF",
+      "file": "aldi.png",
+      "sha256": "f6fe3c581c4d74afcb8d26af1aec8a4104b7fb425b5ae56014fcc95ba7e37cfa"
+    },
+    "aldinord": {
+      "background": "#C80000",
+      "file": "aldinord.png",
+      "sha256": "4e61e3048f87d55ed7045a1b0ecf3dce065be8df215f45de9442a5feaad5652f"
+    },
+    "aldisued": {
+      "background": "#FFFFFF",
+      "file": "aldisued.png",
+      "sha256": "5e57e48e2f1d85c4642970d0afb0b47e6d1cf1f8009f10ecc9da2e4eb7e09dd7"
+    },
+    "alnatura": {
+      "background": "#FFFFFF",
+      "file": "alnatura.png",
+      "sha256": "79139fe656adeab006a0a775af7b394089b0171b33d94b64010173e3c5381c3f"
+    },
+    "alphega": {
+      "background": "#FFFFFF",
+      "file": "alphega.png",
+      "sha256": "7473eabbddd0ba790e57baaaec28bf44d8113045bd1b13e8226d348f6140a180"
+    },
+    "alpinepro": {
+      "background": "#FFFFFF",
+      "file": "alpinepro.png",
+      "sha256": "ba97066fbf3f9d0b308397b85e7af1d87e686f177f975bd7aae7ba65d47ece8e"
+    },
+    "alza": {
+      "background": "#0B7A28",
+      "file": "alza.png",
+      "sha256": "8ba68c48cab68f6168f12936653197f08c6c1f981b65b4fe39c361fbcb19b4ce"
+    },
+    "amctheatres": {
+      "background": "#FFFFFF",
+      "file": "amctheatres.png",
+      "sha256": "c11eeba84391a834a6007ba67ac70df56384f935741f4de10798d2eafad98c07"
+    },
+    "amway": {
+      "background": "#FFFFFF",
+      "file": "amway.png",
+      "sha256": "ab5513f300dfcd9c9015eb1c4ac99287d5ecc4de3924bf1ebc589b5f327d419a"
+    },
+    "answear": {
+      "background": "#000000",
+      "file": "answear.png",
+      "sha256": "e26de1fba36debb83a31567147f34453c406516658c8a38353f47ee74543b133"
+    },
+    "apollo": {
+      "background": "#FFFFFF",
+      "file": "apollo.png",
+      "sha256": "0182b12578eaf450849bf1ccaccfaf64735f0e7895a6632f7ef9c2e62ca8ed5d"
+    },
+    "aral": {
+      "background": "#FFFFFF",
+      "file": "aral.png",
+      "sha256": "dd5e3a49a86c08e226a85ceeb3b738559fb32491de807ebb16286cc48de02444"
+    },
+    "asko": {
+      "background": "#FFFFFF",
+      "file": "asko.png",
+      "sha256": "4e6455358b2c82ccb569a8e8cc978c8c6b62f349f5ec126086b3f80e612f1414"
+    },
+    "astratex": {
+      "background": "#2A2A2A",
+      "file": "astratex.png",
+      "sha256": "baa20d1778a0655649e5ccb8d89b4a73611770e582c1da9d69bd5f66df59c5a2"
+    },
+    "atol": {
+      "background": "#000000",
+      "file": "atol.png",
+      "sha256": "9692abacfa34bdbfaef4c8585729fadf14ad156463f44a193a4cd2d81df4419e"
+    },
+    "auchan": {
+      "background": "#FFFFFF",
+      "file": "auchan.png",
+      "sha256": "3e3c9a8a0212e912229dc482914cfcf036f39ffdb177f372705e081f5e4e6e74"
+    },
+    "autokelly": {
+      "background": "#FFFFFF",
+      "file": "autokelly.png",
+      "sha256": "7e00b6fa6cc0bf17006a54fa7ca9e14ad1402b07e5a22cf3e77d7226ab1efb94"
+    },
+    "autozone": {
+      "background": "#C8102E",
+      "file": "autozone.png",
+      "sha256": "8b73a433a57d35f4aa9fe5e1d5669ccc8885627f4d85f3167c8dc13ef8e91cc9"
+    },
+    "babyone": {
+      "background": "#63E4D0",
+      "file": "babyone.png",
+      "sha256": "1aefc8c6437b3288d72628896726e489ec89926d4dcf17e530eb4029cf572926"
+    },
+    "bageterie": {
+      "background": "#E9B400",
+      "file": "bageterie.png",
+      "sha256": "6413e49477e3021406f1decf0e6885a8dbd633be5ddf320026ace7569bf14b57"
+    },
+    "bambule": {
+      "background": "#FFFFFF",
+      "file": "bambule.png",
+      "sha256": "b9241c6a627ab8ff78bd6c798790e9c77a64591fdc59d532fe01902d4ed2a33d"
+    },
+    "bandi": {
+      "background": "#FFFFFF",
+      "file": "bandi.png",
+      "sha256": "cf772297921e55d6cd2f08a20bd711bd160922b93702edb25b63341b7e5d70c7"
+    },
+    "barnesnoble": {
+      "background": "#555759",
+      "file": "barnesnoble.png",
+      "sha256": "93860394f89f4a21e415580db668c8a336ec25c661cbd840020c1a6957f2ccb3"
+    },
+    "bassproshops": {
+      "background": "#21352A",
+      "file": "bassproshops.png",
+      "sha256": "22cc2f23241d98b13addb5aaf4bc0c48637315215596b91ee57b678843d380c3"
+    },
+    "bata": {
+      "background": "#FFFFFF",
+      "file": "bata.png",
+      "sha256": "665a8e80bae52264ea19491dcdf39045e676b6bb7e8b654eba011e142ff50736"
+    },
+    "bathandbodyworks": {
+      "background": "#021E7E",
+      "file": "bathandbodyworks.png",
+      "sha256": "7614d4d8d9511af15a184510fe3c6cc98bf6e9318da9796ebd3e60eaffae968a"
+    },
+    "bauhaus": {
+      "background": "#FFFFFF",
+      "file": "bauhaus.png",
+      "sha256": "231e268fc5794af63a8dc87496db82e14440f37d75a1d5b0bb1463709fc43894"
+    },
+    "benu": {
+      "background": "#FFFFFF",
+      "file": "benu.png",
+      "sha256": "08694c89fb16f91f7dec016c1ab2d6eeae60c76eee476cc0f628b7070950326c"
+    },
+    "bershka": {
+      "background": "#0C11AA",
+      "file": "bershka.png",
+      "sha256": "de6f2319ecfad87592111d38aab3e8d3518aa7bd0023ed986ee9ab68b0cf66f2"
+    },
+    "bestbuy": {
+      "background": "#FFFFFF",
+      "file": "bestbuy.png",
+      "sha256": "61d57d729f024f486a08614993aac1825ff7dd8c55b73d67380a48c292cef5d5"
+    },
+    "bestdrive": {
+      "background": "#231F20",
+      "file": "bestdrive.png",
+      "sha256": "9f6cf88a0181271a6b784144031f62ab865d0cca217e5aa587cf09a91905d5ac"
+    },
+    "biedronka": {
+      "background": "#FFFFFF",
+      "file": "biedronka.png",
+      "sha256": "f02294ae34f71f307eaf3123ef6017e0af84120489400dd5a4a102fa47664914"
     },
     "billa": {
       "background": "#E2001A",
       "file": "billa.png",
       "sha256": "a653e53f3c30f99300e3e756f0c2bbfa4f58f5beb615e8de2c7686915681dca7"
     },
+    "biocoop": {
+      "background": "#0C4DA1",
+      "file": "biocoop.png",
+      "sha256": "f0b0d88f0b3f6db979e9db1481c6f2fca5c6b55ab2068ebf9f5c16fb154fdc72"
+    },
+    "bjs": {
+      "background": "#FFFFFF",
+      "file": "bjs.png",
+      "sha256": "1710091dae4403c3835eb266c9479863acad93e9de85566427d51507f72874fd"
+    },
+    "blazek": {
+      "background": "#FFFFFF",
+      "file": "blazek.png",
+      "sha256": "317870775f920c74cb79e56cfa79a4590e3b19bce547c09d660aab1eb71e8566"
+    },
+    "bm": {
+      "background": "#FFFFFF",
+      "file": "bm.png",
+      "sha256": "ae0823448d3acc32acae13978ba31ba1da47652c1c8536b2769327b049abb921"
+    },
+    "bonami": {
+      "background": "#FFFFFF",
+      "file": "bonami.png",
+      "sha256": "9ea2a2a0911ee1c8615ad9a6fc39a4d6d6e3b839dd144882492901e30c1cd2c1"
+    },
+    "bonpreu": {
+      "background": "#FFFFFF",
+      "file": "bonpreu.png",
+      "sha256": "672d29a77fcd5f64525893057c52649959b8ae2f424055ed3b0882ae4c386ec6"
+    },
+    "boulanger": {
+      "background": "#FFFFFF",
+      "file": "boulanger.png",
+      "sha256": "c147aae18b78c4dfce58e7066090b4b712b93885698c7a16ba23462a55b5badf"
+    },
+    "bp": {
+      "background": "#FFFFFF",
+      "file": "bp.png",
+      "sha256": "63ade730d9f404c2b4d88e6fac693b9975bcb95543d1d1d65f90961e1b779b28"
+    },
+    "brasty": {
+      "background": "#FFFFFF",
+      "file": "brasty.png",
+      "sha256": "1a0b37b9cd789f4e3cb427ec4d078c24302d5d8e4e13df3a0e43539ce284ff18"
+    },
+    "breno": {
+      "background": "#FFFFFF",
+      "file": "breno.png",
+      "sha256": "b0e7f30996c77d4ebc6a0f127ce1d542af9fbc64fcaf700e083a51e513979ba0"
+    },
+    "breuninger": {
+      "background": "#FFFFFF",
+      "file": "breuninger.png",
+      "sha256": "f00fe377414bb79f73383f62a7144c9a3441f487b40a9105999ee141c71de1ac"
+    },
+    "bricomarche": {
+      "background": "#FEFEFE",
+      "file": "bricomarche.png",
+      "sha256": "321c13be92ff0a25ecb87cc1debff7764d922543a59d2f8bd57c796bc873f058"
+    },
+    "brnenka": {
+      "background": "#FFFFFF",
+      "file": "brnenka.png",
+      "sha256": "ef05eca53fd5cd3b334909d4c6fad5b7ea868060e54ebd2b7015d52a69d4c52f"
+    },
     "brutalassault": {
       "background": "#111111",
       "file": "brutalassault.png",
       "sha256": "a668eaa2d008fb4349f965e390e372fa0b58ee91d641e0c906e8c4cac6ed1e62"
+    },
+    "budni": {
+      "background": "#FFFFFF",
+      "file": "budni.png",
+      "sha256": "46e1446cd2d00060e9a2f6f7dca71cc7a1ad245edfca412735a83d4164354715"
+    },
+    "burgerking": {
+      "background": "#F4EBDC",
+      "file": "burgerking.png",
+      "sha256": "0edbde9acf2faeff8fec99f60abc783c68e9b3139d782b61acbc092c1ab11063"
+    },
+    "bushman": {
+      "background": "#E79C00",
+      "file": "bushman.png",
+      "sha256": "e62cc80b3012cc02cb898e4ff0437565be9c4fe95e5fd5a45cb745fa2a694bdc"
+    },
+    "but": {
+      "background": "#ED1C24",
+      "file": "but.png",
+      "sha256": "d3bfb37d27fb6e2586fbca568abb6bb5886b1d632368dd0d2bb61237af6e2cb4"
+    },
+    "ca": {
+      "background": "#FFFFFF",
+      "file": "ca.png",
+      "sha256": "730953f11a3e8ba0e461c2bb5e6d8e1505c52d8924b58bb63f900a45215899a6"
+    },
+    "calvinklein": {
+      "background": "#FFFFFF",
+      "file": "calvinklein.png",
+      "sha256": "8b79f686d66837199029294aea5ed85948de63bee2adbb84fc38af3cadd69c1b"
+    },
+    "calzedonia": {
+      "background": "#FFFFFF",
+      "file": "calzedonia.png",
+      "sha256": "8333a7f7ed7a61c3990f933128889c5249d070732bbc6768410800e563457a70"
+    },
+    "camper": {
+      "background": "#E60101",
+      "file": "camper.png",
+      "sha256": "03b4e52b1ebaee49b4a0fb8ff23204a8d2586e39adc12b845c85fea27edb6302"
+    },
+    "casino": {
+      "background": "#000000",
+      "file": "casino.png",
+      "sha256": "2e66cdc43dc79cea9d232495bfd16141db5f95bfea187cca8c60d3745ede6f66"
+    },
+    "castorama": {
+      "background": "#FFFFFF",
+      "file": "castorama.png",
+      "sha256": "010bb0b52dcf13c0a2ac20b832e3c8e9d5db9164a203967b416cac48f99a8f84"
+    },
+    "ccc": {
+      "background": "#231F20",
+      "file": "ccc.png",
+      "sha256": "5bac8f157f1fd6d7bc30f1014fdea6a4b6212a2691eb216025f085e6abc7ba93"
+    },
+    "cd": {
+      "background": "#FFFFFF",
+      "file": "cd.png",
+      "sha256": "cda29114a052516404b54712dd668dd9ab45527d049dc3bf4de09cb290959b8b"
+    },
+    "celio": {
+      "background": "#FFFFFF",
+      "file": "celio.png",
+      "sha256": "f32d748ab69c36af54ace8f487b3fd38552195988e20503b820a527830bb8221"
+    },
+    "centrakor": {
+      "background": "#FFFFFF",
+      "file": "centrakor.png",
+      "sha256": "2d4ce89189d89d0a2ce01c95a0202e774ed2b3d42c3e6ccfcd056a4b479ec8b2"
+    },
+    "cepsa": {
+      "background": "#047DBA",
+      "file": "cepsa.png",
+      "sha256": "a1a65585c6e8fdf8fec43f9b1defc0f55cbf243ffd499073486551828c7fb9c9"
+    },
+    "chaussea": {
+      "background": "#21201E",
+      "file": "chaussea.png",
+      "sha256": "eea0ef9d427d23e8ffb03a09ebed3b9c128e58a9822375c6e5f57f67b58045df"
+    },
+    "chickfila": {
+      "background": "#FFFFFF",
+      "file": "chickfila.png",
+      "sha256": "fc5f199d1fa83909b8c20f515704554905ed25d4edbaecd3b93f3e87a079df8a"
+    },
+    "chipotle": {
+      "background": "#FFFFFF",
+      "file": "chipotle.png",
+      "sha256": "7097d789c131ecaccbc2587b5741ec05efce9b6b0bc86aefb0a46381603dd7df"
+    },
+    "chodov": {
+      "background": "#FFFFFF",
+      "file": "chodov.png",
+      "sha256": "4192e92c21219b5520d66323857335388e6e341b2d726b0c74903b6570f649c2"
+    },
+    "christ": {
+      "background": "#1D1D1B",
+      "file": "christ.png",
+      "sha256": "aac757d72637b0f1a33d57f6ef7e5c4da1c71e33b649890812522ad0a7399951"
+    },
+    "cinemacity": {
+      "background": "#000000",
+      "file": "cinemacity.png",
+      "sha256": "d6e77a87d4158c4056215640d2828d39cbcd24065aaa9b6496eaeb0f3bdb8891"
     },
     "cinemacityticket": {
       "background": "#FFFFFF",
       "file": "cinemacityticket.png",
       "sha256": "a3a5193b6693fa35eb7534dc9fb6ccf49a6f03b840905f7458a24f5af367035d"
     },
+    "cinemark": {
+      "background": "#FFFFFF",
+      "file": "cinemark.png",
+      "sha256": "1ba0df06094646a98b0c61fd28ec37a6fff725374b12d44a7d53becc752413ad"
+    },
+    "cinemaxx": {
+      "background": "#000000",
+      "file": "cinemaxx.png",
+      "sha256": "3db2c79e082bdbdb0e76c82be667ede8fbb3d9a587914a5cc2a19d2ef7e79d4c"
+    },
+    "cineplex": {
+      "background": "#DC1900",
+      "file": "cineplex.png",
+      "sha256": "301c7d68e21240e8e747774ca915a4565618a3af02ba0f603e5c94a24bac6444"
+    },
+    "cinesa": {
+      "background": "#0B1C3A",
+      "file": "cinesa.png",
+      "sha256": "1f8f36e57327b33a96811608761087d6a36ca6d95853e01343bedb27f20278b6"
+    },
+    "cinestar": {
+      "background": "#FFFFFF",
+      "file": "cinestar.png",
+      "sha256": "8e65efbc55ab20a9f20eee6473d1b0c293e20743c04c977c0c49b2db4c9b0ceb"
+    },
     "cinestarticket": {
       "background": "#FFFFFF",
       "file": "cinestarticket.png",
       "sha256": "fa2aa3ef9701e874692b1e87e763b558cf3b105df79ce959d760c37362284c6a"
+    },
+    "circlek": {
+      "background": "#FFFFFF",
+      "file": "circlek.png",
+      "sha256": "bd56288745ecfaf93f5287f1c36941a781ffa5150fc6f5a10c4a5921ef087953"
+    },
+    "clarel": {
+      "background": "#FFFFFF",
+      "file": "clarel.png",
+      "sha256": "dc51a201766718505459bf78d3dc5de2a41aa4e56d2a5f2dba659310bd4da6c7"
+    },
+    "colruyt": {
+      "background": "#FFFFFF",
+      "file": "colruyt.png",
+      "sha256": "9bc2a9935f1f3062e40ad9919b8061e44139dec1694282d9be7321e74b47f352"
+    },
+    "combi": {
+      "background": "#FFFFFF",
+      "file": "combi.png",
+      "sha256": "5ead6a2e2d08ebcd00547db81fff957bff33f2588352e1405b6405a77b3b307f"
     },
     "comiccon": {
       "background": "#FFFFFF",
       "file": "comiccon.png",
       "sha256": "8a7dfacc18709b655e3c9a1beb0bbe12ba55ef74b3917c8e7066d58550cc559f"
     },
+    "condis": {
+      "background": "#FFFFFF",
+      "file": "condis.png",
+      "sha256": "18f80d9abe91cffba948587e826d786dc3dd76861074b21eb23d76b791aebf70"
+    },
+    "conforama": {
+      "background": "#FFFFFF",
+      "file": "conforama.png",
+      "sha256": "2d15c8ce1a81dc8bb8cc5d12ed86abf34c65f027ca1f23516bf688ac6609706b"
+    },
+    "consum": {
+      "background": "#F07D00",
+      "file": "consum.png",
+      "sha256": "03aacbff00accd58b5d38feb7e5cd6e477bd8b84114d09c2b98b69dd938593d5"
+    },
+    "coop": {
+      "background": "#FFFFFF",
+      "file": "coop.png",
+      "sha256": "157fa8956a442c895103d6d298e3f18ff50fce79c2b2f46156067f560f6586d2"
+    },
+    "cora": {
+      "background": "#FFFFFF",
+      "file": "cora.png",
+      "sha256": "ddd6a2270ddd0fd93fb45e6052605f980250221edfeacfbbaeb6d3d9b55ddb5c"
+    },
+    "cortefiel": {
+      "background": "#FFFFFF",
+      "file": "cortefiel.png",
+      "sha256": "465f2533af88d88d4fb9f7ed268a7dce6eabbcb43407132b59e8ff1b20c288a8"
+    },
+    "costa": {
+      "background": "#FFFFFF",
+      "file": "costa.png",
+      "sha256": "2b34c800a33b7e7d6497836cd208a563567744c8cae6013cfc4a933346c1f6a7"
+    },
+    "costco": {
+      "background": "#FFFFFF",
+      "file": "costco.png",
+      "sha256": "8c8132f8e5bd77f6ad592d81ea1919e70668617e1130a6e5a7d1eccdb7658afc"
+    },
+    "courir": {
+      "background": "#FFFFFF",
+      "file": "courir.png",
+      "sha256": "b0139558ab4ea1f1d001890b0a70ce89232d8a4936f2fbcb799f11bf9e5b0c00"
+    },
+    "coviran": {
+      "background": "#FFFFFF",
+      "file": "coviran.png",
+      "sha256": "c3b4a30e46894ef3e254f0da6076d7019559dbf38ec5d3ba92a08568bf850e53"
+    },
+    "cropp": {
+      "background": "#01B03F",
+      "file": "cropp.png",
+      "sha256": "0756f1258b2339d639d642bf8970e35e204cf63e960bd91f7bc051d1ee429c2f"
+    },
+    "crosscafe": {
+      "background": "#8E202C",
+      "file": "crosscafe.png",
+      "sha256": "65389bdb6f72dc25322615135572b97e02220e78d1d35c4bfa2af217434a745d"
+    },
+    "cultura": {
+      "background": "#FFFFFF",
+      "file": "cultura.png",
+      "sha256": "8968b0858493558e74987f20f5b5fab9f6df6d7127bc33cc02190d0cf5c47ca1"
+    },
+    "czc": {
+      "background": "#FFFFFF",
+      "file": "czc.png",
+      "sha256": "8976f70c69ca729cd78528dee147c8c2c5a25f86f77c929b0d14d3637e8f735f"
+    },
+    "darty": {
+      "background": "#E11212",
+      "file": "darty.png",
+      "sha256": "48a3ab1a9659ab0536d951c8b97292996eae595f8fe93f1c79a07c7d2344022b"
+    },
+    "datart": {
+      "background": "#002E67",
+      "file": "datart.png",
+      "sha256": "b15b16f58ecd1de6df3d4397e9d81c34dfcd690630b6590f07d449483615595b"
+    },
+    "deichmann": {
+      "background": "#008E54",
+      "file": "deichmann.png",
+      "sha256": "80fb1a4ee75def81e43031627481f3701679fbebb37381d5e1038379542becc2"
+    },
     "dejvicke": {
       "background": "#FFFFFF",
       "file": "dejvicke.png",
       "sha256": "726833ccc86532a11d2d54f4367ae714d75d07b632f21793e1642ad7a6a4b105"
+    },
+    "dek": {
+      "background": "#FFFFFF",
+      "file": "dek.png",
+      "sha256": "8aa2f40356ee676b91282f80b152aae46fc668bfef3ed5c3ad79dd2d81ddfc81"
+    },
+    "denns": {
+      "background": "#FFFFFF",
+      "file": "denns.png",
+      "sha256": "5e10813523f7e18147f0fb54419b70dd976f0f81a1b0740ed8e7dbfa7da8f691"
+    },
+    "desigual": {
+      "background": "#FFFFFF",
+      "file": "desigual.png",
+      "sha256": "9e732c43b5316467dbabd59c67871845dcd3ff51e19516311cf592b5efd49aef"
+    },
+    "deutschebahn": {
+      "background": "#FFFFFF",
+      "file": "deutschebahn.png",
+      "sha256": "9d132e93aca78c74f2455774a68f5b884018c8aa3006b1e9befe2364b7bcfb49"
+    },
+    "deutschlandcard": {
+      "background": "#56246F",
+      "file": "deutschlandcard.png",
+      "sha256": "a3e85b464805171ed33ba9aa27aa96f3c6f0aaf8e61bb254ccd476227e43c559"
+    },
+    "dia": {
+      "background": "#FFFFFF",
+      "file": "dia.png",
+      "sha256": "39f71c0cabd1954334dca40af5c38d92c9ed84253d18dd99e99840aeee4ea983"
+    },
+    "dillards": {
+      "background": "#FFFFFF",
+      "file": "dillards.png",
+      "sha256": "2285fc1cc84ff77dec5ba5cc10701bbb465968ae1030e6d6affab79d368d914e"
     },
     "dm": {
       "background": "#FFFFFF",
       "file": "dm.png",
       "sha256": "d7fa2becc9d487b0f64a6527a8e63c4413472534221f80cceb952449127fbbc9"
     },
+    "dobrovsky": {
+      "background": "#FFFFFF",
+      "file": "dobrovsky.png",
+      "sha256": "b6cb42bb86cb5549d64307b1cb1ae2b7734d146946c197cc0d217ec96be38b6a"
+    },
+    "docmorris": {
+      "background": "#FFFFFF",
+      "file": "docmorris.png",
+      "sha256": "5675f6439255a9340984fd06e8b89589a7adf665ee68929555e8e7e7381a83cc"
+    },
+    "dominos": {
+      "background": "#FFFFFF",
+      "file": "dominos.png",
+      "sha256": "cd224bf9fdfa80726bb3d96fd5aa728cbde84bcc97ec4e09778a4cccb9bcbbb9"
+    },
+    "douglas": {
+      "background": "#FFFFFF",
+      "file": "douglas.png",
+      "sha256": "e8c57aaaceaa9a6779192a557a4986a284e7334314771652483468d5e714da28"
+    },
+    "dracik": {
+      "background": "#D7EDD0",
+      "file": "dracik.png",
+      "sha256": "a826a12a700ab7fd504c9f9febb4a575a0c74fb4dd3e9508511841f1b851b00b"
+    },
     "drmax": {
       "background": "#46B920",
       "file": "drmax.png",
       "sha256": "60d70d13668fba29484e6723654a9b337f88a7cc773ec299359d8105ab5d9cc5"
+    },
+    "druni": {
+      "background": "#FFFFFF",
+      "file": "druni.png",
+      "sha256": "5001c175c4717316a57679d041c53e197ac494fe4e681b3a111c79866478f594"
+    },
+    "dsw": {
+      "background": "#000000",
+      "file": "dsw.png",
+      "sha256": "9ff285d800152f5a020e384a620d079589c14e19d682a512b5da92daa83b0106"
+    },
+    "ecco": {
+      "background": "#FFFFFF",
+      "file": "ecco.png",
+      "sha256": "3d2a5c7868074ea9bce1e0b3d5919fe4c07317729d1b10ad23e2e2f76cea70bf"
+    },
+    "edeka": {
+      "background": "#FFFFFF",
+      "file": "edeka.png",
+      "sha256": "af55bca5b306f9ec3963a4cfb80cd49941201adfac9ca7c7dfcf6b20e1b59ade"
+    },
+    "elcorteingles": {
+      "background": "#FFFFFF",
+      "file": "elcorteingles.png",
+      "sha256": "4f5da552e472e5a4b44e31969040b7eb1b6b95731dcf46fbc6338d161f96bf96"
+    },
+    "ernstings": {
+      "background": "#FFFFFF",
+      "file": "ernstings.png",
+      "sha256": "b0b302d61effef917b56d8ab503d640323128e4415693f38cdc261c4e73c02fa"
+    },
+    "eroski": {
+      "background": "#FFFFFF",
+      "file": "eroski.png",
+      "sha256": "480ee7c8e14bdcb4bbdba18c4a95ec726100b20e8e18dcd4015258b21e0408a5"
+    },
+    "esso": {
+      "background": "#FFFFFF",
+      "file": "esso.png",
+      "sha256": "594520680c6d4e1fb2b8aff9533ff07c6ca970612511305eee4c5dd670ed0d1d"
+    },
+    "etam": {
+      "background": "#FFFFFF",
+      "file": "etam.png",
+      "sha256": "4203f78f9e8ef27b5cf9a3619926d742b38183c0a48e18bab0b0085af7bec812"
+    },
+    "euc": {
+      "background": "#0074C6",
+      "file": "euc.png",
+      "sha256": "b9905b66f13c26efe60496327ba9564a65a46262cba9b1e64c43b182eb3cc561"
+    },
+    "euronics": {
+      "background": "#FFFFFF",
+      "file": "euronics.png",
+      "sha256": "0e5fcdd4104d45bdf487cca0e4de24b94c360647584574529763e63350d8d4f0"
+    },
+    "exisport": {
+      "background": "#FFFFFF",
+      "file": "exisport.png",
+      "sha256": "9fc114539e9dc787a3f688f3adcc43aee63714eb5a67b67c019175b3acb1ac69"
+    },
+    "expert": {
+      "background": "#636363",
+      "file": "expert.png",
+      "sha256": "c7c4b0d30b6fdc5903aab586a619ae597386a15778a4b46da7fe1dc078731449"
+    },
+    "famila": {
+      "background": "#FFFFFF",
+      "file": "famila.png",
+      "sha256": "e5915c855bb2eb61e1922db67ecf169b3a582f45f9bb38f4e1008003436cd98e"
+    },
+    "fashionarena": {
+      "background": "#FFFFFF",
+      "file": "fashionarena.png",
+      "sha256": "32c64511e6237815a7e9ea1dece2117b87acd41be689074e220390753af46926"
+    },
+    "feedo": {
+      "background": "#634E42",
+      "file": "feedo.png",
+      "sha256": "55493df06db21b7c84c4a25e9205ff2a53fb833593f027fe7ca1b6723980871d"
+    },
+    "feuvert": {
+      "background": "#FFFFFF",
+      "file": "feuvert.png",
+      "sha256": "b37e6f06b13cd7380bda566498cb4c9f1da62b0e9d4d5053c9260961f38be0a0"
+    },
+    "fielmann": {
+      "background": "#FFFFFF",
+      "file": "fielmann.png",
+      "sha256": "6f20bb6f2489879a63d547456af1c4a9c35f9338623663700a07b0b2f1c01016"
+    },
+    "fnac": {
+      "background": "#FFFFFF",
+      "file": "fnac.png",
+      "sha256": "c2b46c78d0c4280bbcc06d2327022050cf91fba392e1fd72345d09ab8ee5bb5c"
     },
     "fok": {
       "background": "#FFFFFF",
       "file": "fok.png",
       "sha256": "58a187864af3d836812191c4d3f65b86dd7b214853bc71e8151a7c1377e10ed0"
     },
+    "fokusoptik": {
+      "background": "#FFFFFF",
+      "file": "fokusoptik.png",
+      "sha256": "445be8df7efef53f56e7f972ffd691da9799df0c8bba75eca7ba50ce11557c96"
+    },
+    "foodlion": {
+      "background": "#FFFFFF",
+      "file": "foodlion.png",
+      "sha256": "79c01aa2d6c285a79179c3680a4a6177c6c3fb6e4a547e864240e7abc6c016b4"
+    },
+    "footshop": {
+      "background": "#1E1E1E",
+      "file": "footshop.png",
+      "sha256": "da189937d2878b353183cbbd41227cd9c5ad95e1d06f7c9b9bbc9a3d5848d4ee"
+    },
+    "forumsport": {
+      "background": "#FFFFFF",
+      "file": "forumsport.png",
+      "sha256": "d0b50503a8c3371113fc7f8eded9d6ca94845039d0f0fbe80d77d4941792e634"
+    },
+    "fotoskoda": {
+      "background": "#FFFFFF",
+      "file": "fotoskoda.png",
+      "sha256": "7d7bb2b267502fa81c7a178d163771ef22cd8b48b920bbce73891fc50e94ca6b"
+    },
+    "franprix": {
+      "background": "#FFFFFF",
+      "file": "franprix.png",
+      "sha256": "b20fade7f7293b17047fd6abe9e5c2cb343d6436127f7189b582da3b8d30eb56"
+    },
+    "fredmeyer": {
+      "background": "#FFFFFF",
+      "file": "fredmeyer.png",
+      "sha256": "89512aa1cc09770a193978dae6f64eb59527065579eed622c7c0e70804ab8b0d"
+    },
+    "fressnapf": {
+      "background": "#FFFFFF",
+      "file": "fressnapf.png",
+      "sha256": "f70f38146cb709a2deaa25dc520c9b0bcf0cca3ebc42478b68f070b5c3f8aca1"
+    },
+    "froiz": {
+      "background": "#D70904",
+      "file": "froiz.png",
+      "sha256": "ce3561a78d682a38d4848365ca87aea2efb69a73fa0799535b6ca4b0ede28d75"
+    },
+    "fruitisimo": {
+      "background": "#FFFFFF",
+      "file": "fruitisimo.png",
+      "sha256": "d91d70e9fe0d659cc0bf08a35283cb8cfc88cd94c8ff14f5acf862ad234e53c2"
+    },
+    "frys": {
+      "background": "#FFFFFF",
+      "file": "frys.png",
+      "sha256": "a5adbe2069fcc26af972f5141d885fd0489f978a25305ce7eee1c37ee8328032"
+    },
+    "gadis": {
+      "background": "#562C14",
+      "file": "gadis.png",
+      "sha256": "30f7ed9f89b81d91c35943fce5a7225e8893901f355d4d6c2a005aca66bd348b"
+    },
+    "galeria": {
+      "background": "#2D4569",
+      "file": "galeria.png",
+      "sha256": "6e3bab028e9ba5fe288e228224fe2e8826e507c61a8b9dac1ce3bb8b671479da"
+    },
+    "galerieslafayette": {
+      "background": "#FFFFFF",
+      "file": "galerieslafayette.png",
+      "sha256": "3a0ca80f5e80c36b87676b355fcfeb3a5a7df175a7910a0bf06b35e7503e1c93"
+    },
+    "galp": {
+      "background": "#FFFFFF",
+      "file": "galp.png",
+      "sha256": "966ae59cbb055ac5fcad02c57c2824de7ac727ea130476935a9519601e45e21b"
+    },
+    "gamestop": {
+      "background": "#FFFFFF",
+      "file": "gamestop.png",
+      "sha256": "77e7493889bd1a5b41da83ab8e41b38ec3c6c10a16e55a55fdc0a1517568dcfb"
+    },
+    "gant": {
+      "background": "#FFFFFF",
+      "file": "gant.png",
+      "sha256": "f3823b9589f348056624b3b7cfab019f0e6bb40f2c8068f49ea4b9d64dfb3bad"
+    },
+    "gap": {
+      "background": "#132344",
+      "file": "gap.png",
+      "sha256": "20735df377036d4f882ba79d8ef47761b31d261af765ea3d11c3e5c676d1ae67"
+    },
+    "gate": {
+      "background": "#FFFFFF",
+      "file": "gate.png",
+      "sha256": "ac4e7a03859f0aae7adf4c367f09e897b118da293dd8bfa6416919314a5ea243"
+    },
+    "gemo": {
+      "background": "#FFFFFF",
+      "file": "gemo.png",
+      "sha256": "172a321cae541c96e2a4174d778316bfd22178b476e3518cb40e257b31fa2bcd"
+    },
+    "geox": {
+      "background": "#FFFFFF",
+      "file": "geox.png",
+      "sha256": "8f04cc6a13c696898a31aa74fb008aa203a62ad269a5a3dbf141c700580841d8"
+    },
+    "giantfood": {
+      "background": "#FFFFFF",
+      "file": "giantfood.png",
+      "sha256": "183914b9f3fd9d21119423af71671b437f737f0fb1e613215d9d99513a6ea65c"
+    },
+    "gifi": {
+      "background": "#FFFFFF",
+      "file": "gifi.png",
+      "sha256": "4cc88998a12fc0a451dd61621077f401a81551aef2aa99ca693aeb3b40740d96"
+    },
+    "globus": {
+      "background": "#FFFFFF",
+      "file": "globus.png",
+      "sha256": "4c9231c6231a533b2e03c68121468e2352f673e0f93395d77ce349114708cfb4"
+    },
+    "gnc": {
+      "background": "#FFFFFF",
+      "file": "gnc.png",
+      "sha256": "70ed28430aa64963f6a618b3e2770003d2a7de2b181dbb9e37ce3638370b2320"
+    },
+    "gopass": {
+      "background": "#FFFFFF",
+      "file": "gopass.png",
+      "sha256": "1831fc7456fa77bda7014e4cb4584bb6b871e874a6d96701ab365466847a2697"
+    },
+    "gosport": {
+      "background": "#B2BB1E",
+      "file": "gosport.png",
+      "sha256": "32ad0912ca83fed692307aee0a6cc69d0a8675d22f94b11ff728a94c5691514c"
+    },
+    "grandfrais": {
+      "background": "#F9F5DC",
+      "file": "grandfrais.png",
+      "sha256": "47a004b9e479f78044f48200cb380c50e0887bd46afc49a985f8286c92623fc9"
+    },
+    "guess": {
+      "background": "#FFFFFF",
+      "file": "guess.png",
+      "sha256": "3bf8d254215ed018a9710f6b1471005fdf62664a548d93a4801598ba3f94ca49"
+    },
+    "gymbeam": {
+      "background": "#FFFFFF",
+      "file": "gymbeam.png",
+      "sha256": "049b2868adb683140360be40877591cbf5e94e25eaf581dd84defa88b35f75c6"
+    },
+    "hagebau": {
+      "background": "#FFFFFF",
+      "file": "hagebau.png",
+      "sha256": "744f3ddbf8552581d32967370a775da17ef200c87318332d06a01b00b0c0e005"
+    },
+    "hannah": {
+      "background": "#FFFFFF",
+      "file": "hannah.png",
+      "sha256": "2eb3aaea6a89a40eea12666da4ef374a6b64acaa6346390c8cec45496246d8f3"
+    },
+    "harristeeter": {
+      "background": "#FFFFFF",
+      "file": "harristeeter.png",
+      "sha256": "36acfd0fc60a0864696845dafc2f570f30bb0b16be67a988bb59d1cd714530f8"
+    },
+    "heavytools": {
+      "background": "#ED1C24",
+      "file": "heavytools.png",
+      "sha256": "bc8ee9d8608525536490cd4d0a7935da7b3b031784f3c5b34da508ea02b64268"
+    },
+    "heb": {
+      "background": "#FFFFFF",
+      "file": "heb.png",
+      "sha256": "ec6160a302fa153576a078818a9a3940667cc8e7733561d3bbaaf59fca5f3f13"
+    },
+    "hecht": {
+      "background": "#000000",
+      "file": "hecht.png",
+      "sha256": "28dafd4006797f9f63f6425b21937238cffdfcab9521ff1a1fa7c752beb99844"
+    },
+    "hervis": {
+      "background": "#FFFFFF",
+      "file": "hervis.png",
+      "sha256": "716b8f4c86bef1d31fa18c88337f54d99bf45b4a6b761edf9424b3dddab2c3cd"
+    },
+    "hipercor": {
+      "background": "#353990",
+      "file": "hipercor.png",
+      "sha256": "91d32bce3e626f81d66e462358a16cc204dec9bcb014edbcd7b6ae22ddef1ef9"
+    },
+    "hit": {
+      "background": "#FFFFFF",
+      "file": "hit.png",
+      "sha256": "48d0a5d81c9cd1b66958dae5f4e11d54cd7eedfdd2877ac052ec3172f63a7cc1"
+    },
+    "hm": {
+      "background": "#FFFFFF",
+      "file": "hm.png",
+      "sha256": "1f732b70450fd3fa15d46bd5dce8fd0fea4618b77dd46cdb3b0550a48e3261c8"
+    },
+    "hoeffner": {
+      "background": "#E30613",
+      "file": "hoeffner.png",
+      "sha256": "09b0c9c41230ec9818b402fb5b0b9f23e47f84104ef5685d99079dac70dc5157"
+    },
+    "hogl": {
+      "background": "#DB0C1C",
+      "file": "hogl.png",
+      "sha256": "c7716b5dd3c220ca7415ad796bd8e4be2d2a520ae1dece970bb9db5a7efc69ee"
+    },
+    "homedepot": {
+      "background": "#FF6400",
+      "file": "homedepot.png",
+      "sha256": "1e09b7ab2b051e20ba6f9eac761d779905334fb625087c82a42a563d469c5ec6"
+    },
+    "hornbach": {
+      "background": "#FFFFFF",
+      "file": "hornbach.png",
+      "sha256": "b1f45dbfcaaab00d30c8500711ea978b20f8943f75c7830112867ec7fbf4b0b3"
+    },
+    "house": {
+      "background": "#101010",
+      "file": "house.png",
+      "sha256": "8fe2b9a356faa8b08a6249a067111da737ac834b2950ccd4b4ef66e16308c04e"
+    },
+    "hruska": {
+      "background": "#FEFEFE",
+      "file": "hruska.png",
+      "sha256": "9f083bfc1d6a71ec45768219c3d93af94d2a0338684ee901e71092b04e468474"
+    },
+    "hudy": {
+      "background": "#000000",
+      "file": "hudy.png",
+      "sha256": "e0ca2ad422e654018b9e0d19e7e175eb27cebf3cd27842c9dcd97fea9bf5562d"
+    },
+    "humanic": {
+      "background": "#FFFFFF",
+      "file": "humanic.png",
+      "sha256": "d6f71b6474adcf23c083bb7137333556c2a1418736a68fb661bf872d459ee09f"
+    },
+    "hyvee": {
+      "background": "#FFFFFF",
+      "file": "hyvee.png",
+      "sha256": "ed36b6bbb79523fdcaf7f22c0d2761a107af34b09754e31ca21fef06348e14d3"
+    },
+    "iberia": {
+      "background": "#D7192D",
+      "file": "iberia.png",
+      "sha256": "208e6b2ef3ee172938f77caf317dab261fa002feb159790623a6a659ba0a5c23"
+    },
     "ikea": {
       "background": "#0058AB",
       "file": "ikea.png",
       "sha256": "581ef52b09cdc39c620a0f4ebf92aa77b23691a2167b139cd9d0e5215ea7e70c"
+    },
+    "innogy": {
+      "background": "#FFFFFF",
+      "file": "innogy.png",
+      "sha256": "160f6837566174e1152f3d10e4c2a001578a0bbe0ee89c4b8ac1f554b3e5a50d"
+    },
+    "intermarche": {
+      "background": "#FFFFFF",
+      "file": "intermarche.png",
+      "sha256": "41f8e1bd41a483d5cae88d1d0d3e2dff185aeca17780471d13214a5f02f066de"
+    },
+    "intersport": {
+      "background": "#FFFFFF",
+      "file": "intersport.png",
+      "sha256": "2ed7d43da4f509a7e402482236942f53c342d95f2ab4fc7d15197a8ec9a5e59d"
+    },
+    "intimissimi": {
+      "background": "#000000",
+      "file": "intimissimi.png",
+      "sha256": "5b28b0e0de5d416c9cbe31213d7e4f8245170a562a3f2a5e83e441d7cf1360aa"
+    },
+    "isic": {
+      "background": "#FFFFFF",
+      "file": "isic.png",
+      "sha256": "c7efe061fd907de9fefe925cc70851d3c5285a6d207bb788bdd986360f28d3a1"
+    },
+    "istores": {
+      "background": "#4EAC57",
+      "file": "istores.png",
+      "sha256": "985b41e1e6854bc5b12f71ce355d28ce5e5349698bb088cc534529f327c26523"
     },
     "jamrock": {
       "background": "#FFFFFF",
       "file": "jamrock.png",
       "sha256": "9d81d684a7c2d00d55fb6a6f83c54483dfabbcf2de261224c2a3e5f46c0c75dd"
     },
+    "jet": {
+      "background": "#FFB701",
+      "file": "jet.png",
+      "sha256": "928766d1c5d53997221559e452d736bc97281098e10b09912fa477951a2a78d9"
+    },
     "jihoceskedivadlo": {
       "background": "#FFFFFF",
       "file": "jihoceskedivadlo.png",
       "sha256": "bfc1a06ecd39fad0c62d97dae5228b218040952da3a663295107e69d89a1bf5c"
+    },
+    "jip": {
+      "background": "#FFED00",
+      "file": "jip.png",
+      "sha256": "f00439662ebb7ef3cc8a3c7c46eea125c689b95581ea7dc11b70c5ce34bc9201"
+    },
+    "joueclub": {
+      "background": "#FFFFFF",
+      "file": "joueclub.png",
+      "sha256": "132795fe7d1ba831458332ea4db9bbc35cb6ed93fad001dd996e6e03e6fd6bad"
+    },
+    "juguettos": {
+      "background": "#E2001A",
+      "file": "juguettos.png",
+      "sha256": "57fa5746cbdebfb8197f0139c183880caa629ca3e68b0d29118fcce42243861a"
+    },
+    "jules": {
+      "background": "#FFFFFF",
+      "file": "jules.png",
+      "sha256": "acefe3a92f2d51b314f441db1469820dc69ddc9e9fd297fd4c84e0f434b144ed"
+    },
+    "jysk": {
+      "background": "#034694",
+      "file": "jysk.png",
+      "sha256": "5e5f185e5b778403f25647265ab7a2adfaf711a482522b223256e2fabbd2ae25"
+    },
+    "kara": {
+      "background": "#FFFFFF",
+      "file": "kara.png",
+      "sha256": "43428d09def69991d8afcdddd594cdcfdfee83f8c1c739582c30034ed7a4514f"
     },
     "kaufland": {
       "background": "#FFFFFF",
       "file": "kaufland.png",
       "sha256": "5e6e8215b95cedbe64e411600c6db41bdf400a0a354a66e7abd4a92c7849886d"
     },
+    "kfc": {
+      "background": "#FFFFFF",
+      "file": "kfc.png",
+      "sha256": "bc5b3618ba3288d70d8cb59f29a6419f859da8763b62dae897b3f2e5537820a5"
+    },
+    "kiabi": {
+      "background": "#FFFFFF",
+      "file": "kiabi.png",
+      "sha256": "c680504edfa49113978f87bbabca468678326ebd4fe355c006021dab53c6e8d9"
+    },
+    "kiehls": {
+      "background": "#000000",
+      "file": "kiehls.png",
+      "sha256": "0415a93d4e6bffe1882d51107aa826ed3f9181a84f36bf9cb9c675eaf9ea29c0"
+    },
     "kik": {
       "background": "#FFFFFF",
       "file": "kik.png",
       "sha256": "3df0c9c6eece6034e9a331d20364b19511806f3530b82a4ebb07652817448b55"
+    },
+    "kilpi": {
+      "background": "#FFFFFF",
+      "file": "kilpi.png",
+      "sha256": "6fac184cb2672604ef072ccb5423a2260ea9a76250cc72889958be4675349c74"
+    },
+    "kinepolis": {
+      "background": "#11334E",
+      "file": "kinepolis.png",
+      "sha256": "a705944533a52251cd133337b6642ebb0a255a809b9f38c0a5e17f90d5859c37"
+    },
+    "kingjouet": {
+      "background": "#FFFFFF",
+      "file": "kingjouet.png",
+      "sha256": "3508a5249ddc94aed2579a13beec7f4b246a49be33e14aa37badc61e23b1320a"
+    },
+    "kingsoopers": {
+      "background": "#FFFFFF",
+      "file": "kingsoopers.png",
+      "sha256": "1d9bd35a7ce77d12c66c1fb2880c91fd3ac98f486b656d5596a11190459754ea"
+    },
+    "kiwoko": {
+      "background": "#FFFFFF",
+      "file": "kiwoko.png",
+      "sha256": "cd9f11aab75b9b48924fdb11d2c99aa1e1d12b3ec69fd50e0b82a4f28a666a0a"
+    },
+    "klenotyaurum": {
+      "background": "#FFFFFF",
+      "file": "klenotyaurum.png",
+      "sha256": "93f0e15f05d34d7d4529e027568961d371858fb6a558a1f1923e1b4fb3c2a7cb"
+    },
+    "kohls": {
+      "background": "#FFFFFF",
+      "file": "kohls.png",
+      "sha256": "e86de84f89770b6dc9328fe4671504fde09592a5aa4aa2d58ad45a96e9b0c411"
+    },
+    "konzum": {
+      "background": "#E3010F",
+      "file": "konzum.png",
+      "sha256": "0257f9c61de6738b827a579dafb8f7d375f61a99973b5d1435d469d66452e22a"
+    },
+    "kosik": {
+      "background": "#FFFFFF",
+      "file": "kosik.png",
+      "sha256": "616dc3cb91615c4b3450f2e793597090da7a2916b3737d0d8028850e7cc342ad"
+    },
+    "kroger": {
+      "background": "#FFFFFF",
+      "file": "kroger.png",
+      "sha256": "adeac5b0ee43bc1c7b2bbca965128f9bc426e9aadec7e4bb43596761f23019ea"
+    },
+    "krys": {
+      "background": "#1B64D7",
+      "file": "krys.png",
+      "sha256": "b1fca90bb1537bc483a6459a1bc44c4094f9a0a15289ebd65969926ded4029be"
+    },
+    "lagranderecre": {
+      "background": "#FFFFFF",
+      "file": "lagranderecre.png",
+      "sha256": "7c7e9915f0a1eb8d5cdb8ba372938ac327e2abe1b3b8be1be08025fb8405b9eb"
+    },
+    "laredoute": {
+      "background": "#FFFFFF",
+      "file": "laredoute.png",
+      "sha256": "0e7076d5a00de374ad1a1d72662779f38007598599734323b0109864cd1540af"
+    },
+    "leaderprice": {
+      "background": "#FFFFFF",
+      "file": "leaderprice.png",
+      "sha256": "4006ceda8b2b368422983a26e98ffec428c5d639d46092d7dc6f17a52ed66064"
+    },
+    "leclerc": {
+      "background": "#FFFFFF",
+      "file": "leclerc.png",
+      "sha256": "289d32ecb3fdee7edddd672c91f9310017487f72f6d0afa0bccac18d44336fec"
+    },
+    "lego": {
+      "background": "#010000",
+      "file": "lego.png",
+      "sha256": "5721ab1d89e73c4c5a74ef29db822980c26c67c582b81442a8af4b16c699545a"
+    },
+    "lekarnacz": {
+      "background": "#018B3D",
+      "file": "lekarnacz.png",
+      "sha256": "9f8dbb61302a429aaadc85669667cd505b7cfe4a0c92550942a5368d09c4f3ff"
+    },
+    "leoexpress": {
+      "background": "#F08200",
+      "file": "leoexpress.png",
+      "sha256": "62a21071bc215eeba39edd64e453b530aac5df5c927542a8b5bf32a61c0bb3b0"
+    },
+    "leroymerlin": {
+      "background": "#1D1D1B",
+      "file": "leroymerlin.png",
+      "sha256": "3b792a6e21b9630d7f3e018b5837213ae18cf70e9a79d621e51504ab1e250e00"
     },
     "lidl": {
       "background": "#0050AA",
       "file": "lidl.png",
       "sha256": "db4f3f788fd4c9f670a78c0b31cbbd62548275679a7bf6182a16c776340d207f"
     },
+    "lindex": {
+      "background": "#FFFFFF",
+      "file": "lindex.png",
+      "sha256": "26a1050cfb8842902bff76b9d2b50abe1ed49a38ff46b2c46fba2325e932a147"
+    },
     "livenation": {
       "background": "#FFFFFF",
       "file": "livenation.png",
       "sha256": "9b428bd06d2ce34a3db5be1f04ab81133409d320f0e9895671ee26e361a3b1d2"
+    },
+    "loccitane": {
+      "background": "#FFC700",
+      "file": "loccitane.png",
+      "sha256": "65b4f19b870bfc379e5d6fac340e979f1a904b84df6b18a5fb5d459d810ea62e"
+    },
+    "lowes": {
+      "background": "#FFFFFF",
+      "file": "lowes.png",
+      "sha256": "66c0d24b0ed19a5e612bf7f0e75ebeb5934ef4caf5cd14473927054d199ad65e"
+    },
+    "macys": {
+      "background": "#FFFFFF",
+      "file": "macys.png",
+      "sha256": "1b6b07abb1f810f672a371ee3402735d1b72041234b590e6a81977e58588e51a"
+    },
+    "magistra": {
+      "background": "#FFFFFF",
+      "file": "magistra.png",
+      "sha256": "a814a3f3dae8e3ec4d9ddf34fbbf8de3546019187dd4d40a7258a1afb760b9a0"
+    },
+    "maisonsdumonde": {
+      "background": "#3C3C3B",
+      "file": "maisonsdumonde.png",
+      "sha256": "177d55f50ab9403b482cece0a3d7974cb2702f6e58f57df118b61bc151e7a82c"
+    },
+    "makro": {
+      "background": "#002C71",
+      "file": "makro.png",
+      "sha256": "927a4ce10d71340353492afffccd3970479f40622272e96779c0ac5651f8e259"
+    },
+    "mango": {
+      "background": "#FFFFFF",
+      "file": "mango.png",
+      "sha256": "59b3239d6517a52c09d6be4842c03d3f25bb8f3f3abe354c19817b7e353ddb10"
+    },
+    "manufaktura": {
+      "background": "#FFFFFF",
+      "file": "manufaktura.png",
+      "sha256": "8dcc94809a1d86aa28c8d7bf95bfc1d1d74b2d0cb83a2e164d00b1aaf5be84c3"
+    },
+    "marionnaud": {
+      "background": "#7A226E",
+      "file": "marionnaud.png",
+      "sha256": "ca1d8625bfa908a9b267c9b3f067b3c00b55ba9766cfb8be4d12f942441af33c"
+    },
+    "marktkauf": {
+      "background": "#E30613",
+      "file": "marktkauf.png",
+      "sha256": "5fba903bac2e945736b5b554daa5085d3fab4662ba7be18bb7ba948ff75df365"
+    },
+    "massimodutti": {
+      "background": "#FFFFFF",
+      "file": "massimodutti.png",
+      "sha256": "e643a330024594c295984e8d37c353c3ee86ef5d82516ec6ef022d7f6ebf3b27"
+    },
+    "masymas": {
+      "background": "#FFFFFF",
+      "file": "masymas.png",
+      "sha256": "dffe89e771626ef27a17b4fcaa2e1e79a5bd7c7e77646c97c9742bc652a31f0c"
+    },
+    "maxizoo": {
+      "background": "#FFFFFF",
+      "file": "maxizoo.png",
+      "sha256": "f70f38146cb709a2deaa25dc520c9b0bcf0cca3ebc42478b68f070b5c3f8aca1"
+    },
+    "mcdonalds": {
+      "background": "#003B00",
+      "file": "mcdonalds.png",
+      "sha256": "4195e9d9cfee954d8c8efbf5f1fe8e2e623f089a0f48e3421ee2cdcb4854b5f1"
+    },
+    "mediamarkt": {
+      "background": "#FFFFFF",
+      "file": "mediamarkt.png",
+      "sha256": "9c059ebf65d1c9569156f9c2a052d35fbe7b30ebfdb799356070221ddb555e72"
+    },
+    "meijer": {
+      "background": "#FFFFFF",
+      "file": "meijer.png",
+      "sha256": "85f8fdff2f664b881981efc3547d52004dde5795f0e774c8cc2cc01f6427490b"
+    },
+    "menards": {
+      "background": "#01993C",
+      "file": "menards.png",
+      "sha256": "15eb277a92e0a7e726805916c504e94ad977d0e1e55eedf6b1e84fba7b57694d"
+    },
+    "mercadona": {
+      "background": "#F7F7F7",
+      "file": "mercadona.png",
+      "sha256": "f813dffba4afdf3c9f9e40dfc999159fe416084b8ccef8fb55eb3a13c72cc565"
     },
     "metronome": {
       "background": "#111111",
       "file": "metronome.png",
       "sha256": "503c3f7f5ab3cb4aeaaf94c56766883ee92f359e2ed6c981f6f5b9e9beaa73d3"
     },
+    "michaels": {
+      "background": "#FFFFFF",
+      "file": "michaels.png",
+      "sha256": "14af98e4d8ec5158156fb429a1dc2946ece05d897440d2bec6f239d0ad323513"
+    },
+    "mobelix": {
+      "background": "#33A6CB",
+      "file": "mobelix.png",
+      "sha256": "1256734f1a40ad95beb0c47fee076012adfd5f44aac3aee9f2a2867f8f551bb6"
+    },
+    "mohito": {
+      "background": "#000000",
+      "file": "mohito.png",
+      "sha256": "c0e3ba8ae05aea101617373c55069bd32b178cfd8d10ff658eb8517c3dc836dd"
+    },
+    "moira": {
+      "background": "#FFFFFF",
+      "file": "moira.png",
+      "sha256": "a35c17ebc9b12f2d1bda2d1bfdf5f134159f9cfb6b2e5e6e1425258995a25302"
+    },
+    "mojelekarna": {
+      "background": "#FFFFFF",
+      "file": "mojelekarna.png",
+      "sha256": "697556096f688848b457305413b6f2c775b7a87e32c4daecfccb6c092ede67b3"
+    },
+    "monoprix": {
+      "background": "#FFFFFF",
+      "file": "monoprix.png",
+      "sha256": "ee0bf4437dae78131a1685851e8b818deabab658c1276b1827884b25e298c42e"
+    },
+    "motozem": {
+      "background": "#FFFFFF",
+      "file": "motozem.png",
+      "sha256": "b068d97ac2e50bcb1c8956aae85c48fad271b7cbc8cedc17e6e554a3bc1ffb8d"
+    },
+    "mountfield": {
+      "background": "#FFFFFF",
+      "file": "mountfield.png",
+      "sha256": "13860f7052047bc25b2071cdfbc4f99b1a00950caac2d6d7ac317cfefc13f530"
+    },
+    "mrbricolage": {
+      "background": "#FFFFFF",
+      "file": "mrbricolage.png",
+      "sha256": "6102603373673a33440eade4e330ecb0387949ad19122eeb368d5c5d6b6a081f"
+    },
+    "mueller": {
+      "background": "#FFFFFF",
+      "file": "mueller.png",
+      "sha256": "5653a89f93c7d1e6485c5f399db7eb8b4e3ae44f898e6d35603878a25d9edf58"
+    },
+    "multisport": {
+      "background": "#F2F2F2",
+      "file": "multisport.png",
+      "sha256": "a982cd3bebb12efc58fc67a3670cd143f05defedd48a952103a28f254def5d96"
+    },
+    "muziker": {
+      "background": "#8740C0",
+      "file": "muziker.png",
+      "sha256": "a93560988ede8a4805fa2e3098714c7242a1a4424a97ade214aa2f7f1dee0353"
+    },
+    "naturalia": {
+      "background": "#FFFFFF",
+      "file": "naturalia.png",
+      "sha256": "7916f10b39dc0b99574a561147dc84a65caa18ff6cfe4b3f9c4e85d840f6bc36"
+    },
+    "natureetdecouvertes": {
+      "background": "#FFFFFF",
+      "file": "natureetdecouvertes.png",
+      "sha256": "55fc1db0a52b7583bd066c20d39bccdc17dc09833ecd10fc6b9fdcaf35a99774"
+    },
+    "nespresso": {
+      "background": "#FFFFFF",
+      "file": "nespresso.png",
+      "sha256": "d7bdb032465b04f50b9cf8ebf0385f55b2a7972e545d59883132021c51de0a5a"
+    },
+    "nettomd": {
+      "background": "#FFE500",
+      "file": "nettomd.png",
+      "sha256": "14ded72a6a6ae56e04e4a83802e7e1e39f622ea9565196dce49029666f03fd31"
+    },
+    "newyorker": {
+      "background": "#000000",
+      "file": "newyorker.png",
+      "sha256": "4b4671730ece95b8b17013aba218af2e3bd945d79625881a0f8231da853fb8b1"
+    },
     "ngprague": {
       "background": "#FFFFFF",
       "file": "ngprague.png",
       "sha256": "6e92613adde75d0fe1cfd4c8594dbea6fcdf70593af1b983d31349ef9f4926e6"
+    },
+    "nike": {
+      "background": "#000000",
+      "file": "nike.png",
+      "sha256": "ea6a4030c3104a52669a4fe4b3fae42e5f367977382688a9aef4df86e34d02d1"
+    },
+    "nkd": {
+      "background": "#FFFFFF",
+      "file": "nkd.png",
+      "sha256": "d2d4e07cba36ab05e5d2c57f54f0fd107f761f7147e369293cf8168381b4d223"
+    },
+    "nocibe": {
+      "background": "#F7F2EC",
+      "file": "nocibe.png",
+      "sha256": "45f7dc85be69ab130224279e49bee70124e246e7a085c90f9ebad2dea3b4040b"
+    },
+    "norauto": {
+      "background": "#FFFFFF",
+      "file": "norauto.png",
+      "sha256": "39b01f8048e6a1419c020b7c26879dbd388a74dd79c825fdb80fd3a22dd255ca"
+    },
+    "nordsee": {
+      "background": "#002750",
+      "file": "nordsee.png",
+      "sha256": "17d334f448d9e9b5ee964b0b823c2755638197433dd8f535c5a3d2f62ec4f15b"
+    },
+    "nordstrom": {
+      "background": "#141414",
+      "file": "nordstrom.png",
+      "sha256": "6429b983235033ee52078a4e7a50e4a4f063822d1bc076a7a505ca3adb0afe6a"
+    },
+    "norma": {
+      "background": "#FFCC00",
+      "file": "norma.png",
+      "sha256": "28423f3ef779a20146159d98537c9aa82208f702b0288e936a79948c3d553b7d"
+    },
+    "notino": {
+      "background": "#FFFFFF",
+      "file": "notino.png",
+      "sha256": "4268e07c85c543c9a4ed8ff049ab97068e893d9084834d7909674a0e71c60c5e"
     },
     "o2arena": {
       "background": "#0B1E5B",
@@ -110,15 +1435,165 @@
       "file": "obecnidum.png",
       "sha256": "424beb1e18ceb10af5f29d9b5047fa90c5cb008ee23e359f7343832a889a059a"
     },
+    "obi": {
+      "background": "#FFFFFF",
+      "file": "obi.png",
+      "sha256": "364bbf9175c1d6a4210ebb45716d57c7656ebefa8bc08e2b5628ccf2020dae61"
+    },
     "obscene": {
       "background": "#111111",
       "file": "obscene.png",
       "sha256": "874b3c0004bcd29a2b5ae37596206ad0579f4b0e6f574b50845d7838dfdc23c4"
     },
+    "officedepot": {
+      "background": "#FFFFFF",
+      "file": "officedepot.png",
+      "sha256": "d1dfd0e1b5484392b41de115181f54fbfd61488d9d9ef33861c95ca266ea49e2"
+    },
+    "officeshoes": {
+      "background": "#000000",
+      "file": "officeshoes.png",
+      "sha256": "dc78bada1a3c1a1d9e558d21d8cc7616dca08273ff5e044b3f41c05a8b3133fa"
+    },
+    "okaidi": {
+      "background": "#FFFFFF",
+      "file": "okaidi.png",
+      "sha256": "91ee70889dee65f49f795c563c82c0996372d4a95553a40ca0282d20f91767cd"
+    },
+    "oldnavy": {
+      "background": "#FFFFFF",
+      "file": "oldnavy.png",
+      "sha256": "e7a649e5e742904c6a821ddd97a3b31230661d573601d4ec8a46d6a3e4155050"
+    },
+    "omv": {
+      "background": "#00305F",
+      "file": "omv.png",
+      "sha256": "392827b3464995f58099df723dc49c599e0c26e0d8899654f66f8aa39378dbeb"
+    },
+    "opticalcenter": {
+      "background": "#000000",
+      "file": "opticalcenter.png",
+      "sha256": "64cc26e7b1c8a43ce219cb399623b1fc847599e4a4c505817086ecd9178379e6"
+    },
+    "orchestra": {
+      "background": "#FFFFFF",
+      "file": "orchestra.png",
+      "sha256": "e2e660b5a1b35b4d66b9b298f384a4262b07cf98cb74048c750331be510f49a2"
+    },
+    "oreilly": {
+      "background": "#FFFFFF",
+      "file": "oreilly.png",
+      "sha256": "01e16febfe4319fda719f1a6b11d91683bcceb9a7e3cd07cd279e2cbd5e5670f"
+    },
+    "orlen": {
+      "background": "#E30F15",
+      "file": "orlen.png",
+      "sha256": "c9f882e482cbb9e9a77b45ec569f6fa733c19c9d457b4129c31f056710864c18"
+    },
+    "orsay": {
+      "background": "#FFFFFF",
+      "file": "orsay.png",
+      "sha256": "bbd6840976601811cb5ee5c668dab7048605d5e5bf3ebf2949ae13225c9f6fa3"
+    },
+    "ovocnysvetozor": {
+      "background": "#FFFFFF",
+      "file": "ovocnysvetozor.png",
+      "sha256": "35a4e346613a4ee0ecc2ecaebe95586fde3f020acc0ca80824354f21a72f44aa"
+    },
+    "oxalis": {
+      "background": "#FFFFFF",
+      "file": "oxalis.png",
+      "sha256": "ebce621e6cd29086397bf7428049b557d4801bac6d4d80be5feb266fb3d0ecf2"
+    },
+    "oysho": {
+      "background": "#FFFFFF",
+      "file": "oysho.png",
+      "sha256": "b69aed6de11c5fb8bb4211f7b6f1ceb25ff87cbedf3c744e8cf79ae93cbe996a"
+    },
+    "pandora": {
+      "background": "#FFFFFF",
+      "file": "pandora.png",
+      "sha256": "5a1069755f800cc01fa3d5d18c1804e7cb68f2468890163e16f89de7450cc3cc"
+    },
+    "panera": {
+      "background": "#FFFFFF",
+      "file": "panera.png",
+      "sha256": "3e004946df377a58a21b6b468e63500b040ea69c9806a6a3c2db68a8ec508296"
+    },
+    "pathe": {
+      "background": "#FFC629",
+      "file": "pathe.png",
+      "sha256": "073c199c18dbd351fe80b5b6c9a76f12d1dc8396429a47107a822cd160ec4488"
+    },
+    "paul": {
+      "background": "#000000",
+      "file": "paul.png",
+      "sha256": "52c65334a1d67dfe20df3d540fe28c46fefc82c11f8bc8814f0372f8cfb85eda"
+    },
+    "payback": {
+      "background": "#FFFFFF",
+      "file": "payback.png",
+      "sha256": "a95f51dd5bda68a7c7884edc86dd18e355b4a46c33a975a294382285eb607b4c"
+    },
+    "peekcloppenburg": {
+      "background": "#FFFFFF",
+      "file": "peekcloppenburg.png",
+      "sha256": "c1c565a887ae13ca52be38ad4ae8d2d6bf6bc1ff472f2d3da2b416cc547e3fc7"
+    },
     "penny": {
       "background": "#CD1414",
       "file": "penny.png",
       "sha256": "768407657f23e02043b28581f7d137cfd34abcae4828b054ec9924cc97030eb3"
+    },
+    "pepco": {
+      "background": "#FFFFFF",
+      "file": "pepco.png",
+      "sha256": "1b301a78963fbea927ef74ab24339f0388a9188501d7765653db5ab74c3df04e"
+    },
+    "petcenter": {
+      "background": "#FFFFFF",
+      "file": "petcenter.png",
+      "sha256": "8360a06a86c947d440fcb6371f9cdb36773020b8c3266f0ccb296094072ffb0c"
+    },
+    "petco": {
+      "background": "#002B51",
+      "file": "petco.png",
+      "sha256": "9d9f76f7caa98aa7e229e8614ad202ebf8f63773537d6eeaccb76dbda67fb0a4"
+    },
+    "petsmart": {
+      "background": "#FFFFFF",
+      "file": "petsmart.png",
+      "sha256": "e906168862a4cb5459a695f6ead3bfaf3bf88febe1b4884d18d7d03447b66803"
+    },
+    "picard": {
+      "background": "#FFFFFF",
+      "file": "picard.png",
+      "sha256": "dc4a5e78445b1b2d3cff6293e7359155c51d519057bc2708a5956239189c88dc"
+    },
+    "pilulka": {
+      "background": "#FFFFFF",
+      "file": "pilulka.png",
+      "sha256": "20ecb7a0299adef3555dd0e0a30506ed13dcfc5ed5159b491ebfdd70e470d452"
+    },
+    "pizzahut": {
+      "background": "#D51115",
+      "file": "pizzahut.png",
+      "sha256": "b558bc7e9dfa84a37dc4af5cc5bf39d05bb7cdbecdd7f4fc19b55d8009c5168c"
+    },
+    "planeo": {
+      "background": "#FFFFFF",
+      "file": "planeo.png",
+      "sha256": "742071bcc17344b5e88e9fd81c1a989f8f19ef011f44b9cea907042f60ac1c28"
+    },
+    "poco": {
+      "background": "#FFFFFF",
+      "file": "poco.png",
+      "sha256": "63acc478f77a65c86fcbc35586d96a72b6f7b82f036f1e0487a575240569d8b1"
+    },
+    "pompo": {
+      "background": "#FFFFFF",
+      "file": "pompo.png",
+      "sha256": "acc4cd5e696e692d998adb6991c4a8628538d79343a6387dac2260471464c4ba"
     },
     "pragueproms": {
       "background": "#FFFFFF",
@@ -130,10 +1605,120 @@
       "file": "premiere.png",
       "sha256": "322b652ef8c62792ae9ca5cf27773e14e35e0152764dc11d3d970e798a4d82e2"
     },
+    "primor": {
+      "background": "#000000",
+      "file": "primor.png",
+      "sha256": "b2902e6dfdf78bb58f2e3a441c2b1778b629184eb701d59dc7f1545b90bdd8e8"
+    },
+    "printemps": {
+      "background": "#FFFFFF",
+      "file": "printemps.png",
+      "sha256": "d17f78314aebd9237199e8254d183bc708a9e657e0c7a4a5066366eb338bf1dd"
+    },
+    "prodoma": {
+      "background": "#FFFFFF",
+      "file": "prodoma.png",
+      "sha256": "c6c01160e5e5c5d0e00fb56fc206abc0764a598bed0af600dc9301e7abd834bd"
+    },
+    "promod": {
+      "background": "#FFFFFF",
+      "file": "promod.png",
+      "sha256": "409515cc734bb45d77b1c4aef26b6cc84222ee5c3ee70dbebb139196c50356b9"
+    },
+    "publix": {
+      "background": "#FFFFFF",
+      "file": "publix.png",
+      "sha256": "178a2dae9c015768f2d3a3ed9595ed4f2553e9155ca97b5b4f096267674ab574"
+    },
+    "pullandbear": {
+      "background": "#FFFFFF",
+      "file": "pullandbear.png",
+      "sha256": "ad47837366f4e3adf12fa50c6468ae886f2211db2cd008041ef09392befb0125"
+    },
+    "puma": {
+      "background": "#131313",
+      "file": "puma.png",
+      "sha256": "0b6d550158e3f556b525ad4d38079372d322b0e084844ada7553267208fd3482"
+    },
+    "quick": {
+      "background": "#E40117",
+      "file": "quick.png",
+      "sha256": "be30e18bd7fe9a44498cbb013aa4a63414dc624b2e188c02d75055d1f4997b69"
+    },
+    "ralphs": {
+      "background": "#FFFFFF",
+      "file": "ralphs.png",
+      "sha256": "9320c008c4ab081bf97e6d4fdc101aeee5449b36c3803e5796971d7a786fb2e0"
+    },
+    "regiojet": {
+      "background": "#FFFFFF",
+      "file": "regiojet.png",
+      "sha256": "a38b7b6b5fa1d29a10a6f87a248b96747fdc8a4219951fcae04fcda1d8962f90"
+    },
+    "rei": {
+      "background": "#292929",
+      "file": "rei.png",
+      "sha256": "722cf66c4fb8152cc1f5105ceff165f764b34900ffd4b0fcf9182054b8af7f97"
+    },
+    "relay": {
+      "background": "#FFFFFF",
+      "file": "relay.png",
+      "sha256": "51a5b9e421669007efdcaf0b69ba601bb7f1d87b6b37f87a48a21278b8f116a9"
+    },
+    "renfe": {
+      "background": "#FFFFFF",
+      "file": "renfe.png",
+      "sha256": "35cbe781bf4f77f80f6d13e845b383cc8a4ffdfced3216ff85ecd6ed2ae66633"
+    },
+    "repsol": {
+      "background": "#FFFFFF",
+      "file": "repsol.png",
+      "sha256": "4661ee0f92efd2c8c50591642796a79f2860b6cdc6d9e980b744a1c51a61a70e"
+    },
+    "reserved": {
+      "background": "#000000",
+      "file": "reserved.png",
+      "sha256": "d63df33a8ba64a301689b3a6e849a442408f963689a90d1c118599240c1e3f14"
+    },
+    "rewe": {
+      "background": "#CC071E",
+      "file": "rewe.png",
+      "sha256": "52b3ac3d89c01ce44b9eedf4eae8c36b8b4bf87058b687a57343788e1dd38c9e"
+    },
+    "riteaid": {
+      "background": "#FFFFFF",
+      "file": "riteaid.png",
+      "sha256": "4abdb7ae7fec538fbec7c295c5b538e90bd2ac8a99fd5e15f55217c2efd680cd"
+    },
+    "rituals": {
+      "background": "#1A1919",
+      "file": "rituals.png",
+      "sha256": "52466a3557cb2f78583e5618726e35a9025805b7839c80c0d7821302abbe0a3f"
+    },
     "rockforpeople": {
       "background": "#FFFFFF",
       "file": "rockforpeople.png",
       "sha256": "980ebcdd68a094726ac9a3ba0c3048a59e2a65fd3a372937e7a7c48822fddbfa"
+    },
+    "rockpoint": {
+      "background": "#FFFFFF",
+      "file": "rockpoint.png",
+      "sha256": "1085095dd2191c452a0d1a23de2e55809e46670782fcd31cd4dfde6ec964f9d2"
+    },
+    "rodinnepasy": {
+      "background": "#FFFFFF",
+      "file": "rodinnepasy.png",
+      "sha256": "1ab2378f1a1a83e3c6ba02807126db8573d140926d4c952f4d88769e4adc8705"
+    },
+    "rohlik": {
+      "background": "#FFFFFF",
+      "file": "rohlik.png",
+      "sha256": "9ffe264061405d87fd6397fdd95da9391655b7cd520eca295b3f510b9a70d6b2"
+    },
+    "roller": {
+      "background": "#FFFFFF",
+      "file": "roller.png",
+      "sha256": "a88c4b38865804886e96a6784fd858bf43a37b73263901315b9c3127dbe5e075"
     },
     "rossmann": {
       "background": "#FFFFFF",
@@ -145,51 +1730,461 @@
       "file": "roxy.png",
       "sha256": "360ca84c52c2ef3be9821705d1e877dafb587fdc4502bcc259bfeec7fff86fb5"
     },
+    "safeway": {
+      "background": "#FFFFFF",
+      "file": "safeway.png",
+      "sha256": "9554bece90150e37ed80dad9d66301d3e3a694b25ae9c32b7621451de5fc0934"
+    },
+    "sam73": {
+      "background": "#FFFFFF",
+      "file": "sam73.png",
+      "sha256": "a67b0d6d79170393b10b6d839b7dab7764cfbf9e5e0a4085f3d24a241cf0c4ca"
+    },
+    "samsclub": {
+      "background": "#FFFFFF",
+      "file": "samsclub.png",
+      "sha256": "0444706c76a279250476a4dec66f98f851b3979770a5e98b37c916208130c3c7"
+    },
+    "saturn": {
+      "background": "#00121F",
+      "file": "saturn.png",
+      "sha256": "432ea1d66145bd0547465034e4ea9e86e634176186a9642662f42d0b27769266"
+    },
+    "sazka": {
+      "background": "#FFFFFF",
+      "file": "sazka.png",
+      "sha256": "ac49fc0e17311601fdf81955b173084949b044aa89ff5723b96670d75de6355b"
+    },
+    "sconto": {
+      "background": "#FFFFFF",
+      "file": "sconto.png",
+      "sha256": "a731f115e6f13a4f077930a81a5d84a0383ff25b7e24aa352eb3116b98e7efd8"
+    },
+    "seniorpas": {
+      "background": "#FDB813",
+      "file": "seniorpas.png",
+      "sha256": "642c147072498710273af7f5a205615deb1ff0afe8b268ea5e45746f0a41b57c"
+    },
+    "sephora": {
+      "background": "#FFFFFF",
+      "file": "sephora.png",
+      "sha256": "836a3473133fab13fdd6351c1c7609b366f345a937e946f8ee10d0395bf154be"
+    },
+    "shell": {
+      "background": "#FFFFFF",
+      "file": "shell.png",
+      "sha256": "5b912b9bad7e7436d7e77218da1a666438c32f6dda48c96b94690e494e2c13ee"
+    },
+    "shopapotheke": {
+      "background": "#FFFFFF",
+      "file": "shopapotheke.png",
+      "sha256": "5689af0897c66c484a9cd9377f357a5acf2d0409feadc70e8dbeb236f9914e22"
+    },
+    "shoprite": {
+      "background": "#FFFFFF",
+      "file": "shoprite.png",
+      "sha256": "d64a829e644ae875ce49e2a8abf5734f83b03061faf191d4bc3e346b2c4c23fd"
+    },
+    "siko": {
+      "background": "#FFFFFF",
+      "file": "siko.png",
+      "sha256": "ff77c57a2379a5004d553abf0891e981751d979d9a9ae0f046a92b77702aef0e"
+    },
+    "sinsay": {
+      "background": "#17181D",
+      "file": "sinsay.png",
+      "sha256": "37a3e4559a8ad15d6e4c6817812683692a36c48495c59fdfef767309781654cf"
+    },
+    "smiths": {
+      "background": "#FFFFFF",
+      "file": "smiths.png",
+      "sha256": "769ec1256a65511f4aaa7accff881ccb0b25bcd61376b61db4af55cdaf936b42"
+    },
+    "smyths": {
+      "background": "#FFFFFF",
+      "file": "smyths.png",
+      "sha256": "8b530c32ffdde32aed4a6092a9edd616ee352eba6b4cffcfb6876b788926c374"
+    },
+    "sncf": {
+      "background": "#0C121E",
+      "file": "sncf.png",
+      "sha256": "cab8c9757c899a9c4e1234e5877c797d17352f55bd2d93fb086ec427dfd6a689"
+    },
+    "soliver": {
+      "background": "#FFFFFF",
+      "file": "soliver.png",
+      "sha256": "560b75b1411464eb87b4431eff9366cfab8b1f6c6c830699a2376cc3dd4f3e79"
+    },
+    "spar": {
+      "background": "#FFFFFF",
+      "file": "spar.png",
+      "sha256": "44c1def2c23828d557411faee603cb01ae49adedfa96439777cb3d1280cd65c7"
+    },
+    "sparkys": {
+      "background": "#FFFFFF",
+      "file": "sparkys.png",
+      "sha256": "dc142f4167dd2d2b0cd37c6b27711ee8c917275b192f2c0db90d1125f5e8f692"
+    },
     "sparta": {
       "background": "#FFFFFF",
       "file": "sparta.png",
       "sha256": "0c3bd8c6d46e4618842132c3defbf1ae78e7fa261748e85fc5c4eae1d2014042"
+    },
+    "sphere": {
+      "background": "#0062AD",
+      "file": "sphere.png",
+      "sha256": "10334d4ec004ec20782782a7cd3af9467c4b2e5dd8fd6764824f1796d5bfc67b"
+    },
+    "sportisimo": {
+      "background": "#004D90",
+      "file": "sportisimo.png",
+      "sha256": "9ee15a986d645812e5467c7a2af1029c4db33070b1e9ea9877b62fe1b5542209"
     },
     "sportovnihala": {
       "background": "#FFFFFF",
       "file": "sportovnihala.png",
       "sha256": "2d8f0324ea8116ca1bcc00b0928177394874a11b3bf667ba7d134195687ca894"
     },
+    "sportscheck": {
+      "background": "#000000",
+      "file": "sportscheck.png",
+      "sha256": "cb4876ea6d9a8adcedac886bdd647cf392ca151fcdc50cfc994d3d03e4369a16"
+    },
+    "springfield": {
+      "background": "#000000",
+      "file": "springfield.png",
+      "sha256": "39cd16aa3ecbd133f66280b403db5bbc95a3287cce78b8df844466b957f0cce0"
+    },
+    "sprinter": {
+      "background": "#A3E61A",
+      "file": "sprinter.png",
+      "sha256": "aeb9cfea2c52ffe38a1e8f9793c4557bb5d48bd6e25a3c456cf04bd77ae9c341"
+    },
+    "sprouts": {
+      "background": "#FFFFFF",
+      "file": "sprouts.png",
+      "sha256": "d404fdadc0568fa5fec4a701e43d43ee787f60b27e5ec4947aa4ccfbab7001c5"
+    },
+    "staples": {
+      "background": "#FFFFFF",
+      "file": "staples.png",
+      "sha256": "8a8c7c12704e03aaae6486730f64c7425136c433466a65f671913125929f11e0"
+    },
+    "starbucks": {
+      "background": "#FFFFFF",
+      "file": "starbucks.png",
+      "sha256": "9acd3b0260c3ed824e8b34b9601c1425d5046daf271810f0723bdacb8e70fb4f"
+    },
+    "stoklasa": {
+      "background": "#FFFFFF",
+      "file": "stoklasa.png",
+      "sha256": "9c2905ffc99351139252cc7809e41130f38f25536d4bf8b640f566255cd0ab62"
+    },
+    "stokomani": {
+      "background": "#FFFFFF",
+      "file": "stokomani.png",
+      "sha256": "a7b0b201b5c6fcc1cfb156cf746adbffd03cc16bfe3e40b75c04b0b9fa45c581"
+    },
+    "stopandshop": {
+      "background": "#FFFFFF",
+      "file": "stopandshop.png",
+      "sha256": "475fd43912ec2e57cd51e8246bc30c740a6c0a0c9a649e02c9d8126d590b5720"
+    },
+    "stradivarius": {
+      "background": "#FFFFFF",
+      "file": "stradivarius.png",
+      "sha256": "f208946cf909ee87c1e33ab5a13ab4d5a4064eb3895f6011511adbcbede46b6b"
+    },
     "studiodva": {
       "background": "#FFFFFF",
       "file": "studiodva.png",
       "sha256": "a0e00fadd113d71b92fbd862d6e4cd7318cdbcf918b04320e25af956dbf64e0b"
+    },
+    "superu": {
+      "background": "#FFFFFF",
+      "file": "superu.png",
+      "sha256": "75578965371df70af57e0e6aafd35b074f609776ecbcfa20e60276eea1cc3a25"
     },
     "superzoo": {
       "background": "#FFF200",
       "file": "superzoo.png",
       "sha256": "538beff85d40cef7a083828c6692af23726a7e80efbfb8708498db5fde8a78d3"
     },
+    "swarovski": {
+      "background": "#F0EEE4",
+      "file": "swarovski.png",
+      "sha256": "e6d13207b310cb70cbe32a49c46abc65f38008a4f9782b23274814d1e0013a49"
+    },
+    "takko": {
+      "background": "#E2001A",
+      "file": "takko.png",
+      "sha256": "b03c0bc2b33dbc14fa51f959046cc6c31aa42e5c8c9a40556430f757ea6f6dda"
+    },
+    "target": {
+      "background": "#CC0000",
+      "file": "target.png",
+      "sha256": "90faf0fd5cbd52d019e3158eeaa522a8ebe31b685cbca642aa2aa0e80b6b2412"
+    },
+    "tchibo": {
+      "background": "#FFFFFF",
+      "file": "tchibo.png",
+      "sha256": "93842e59dd2c57468d5e0da52ab2172ca2df118263b1a6d79aa0724e1f345f08"
+    },
+    "tedi": {
+      "background": "#FFFFFF",
+      "file": "tedi.png",
+      "sha256": "eb1d9140ad82bda34cb34dd363666049cbb1aab648a1dcaf4dc0b8b5bb50ff84"
+    },
+    "tegut": {
+      "background": "#FFFFFF",
+      "file": "tegut.png",
+      "sha256": "5c2e8bbad9ce614efe6a3b9fc47811fa6964ba5f569a8122b8b369202a5d7c03"
+    },
+    "telepizza": {
+      "background": "#E5001A",
+      "file": "telepizza.png",
+      "sha256": "17b02f0d31749e8685d69fe6e049c7b53a9eaa337bc41031bdeee75e1e0d9346"
+    },
+    "terranova": {
+      "background": "#FFFFFF",
+      "file": "terranova.png",
+      "sha256": "8d37ea644e82dcbcc02f11b1970567a12ec77b3347ed903fb0e87c26819d7733"
+    },
     "tesco": {
       "background": "#FFFFFF",
       "file": "tesco.png",
       "sha256": "4489398616ea91d560b7c18e498905551d4302c5777c8dbef9f7ba2bd5804715"
+    },
+    "tescoma": {
+      "background": "#C63418",
+      "file": "tescoma.png",
+      "sha256": "b2b5a5407fee1e6187e170ac1586dceef4ee493e7ab21dda04cc6d8d36aded76"
     },
     "teta": {
       "background": "#FFFFFF",
       "file": "teta.png",
       "sha256": "a979eb8160cafc97d04250bb3268e6767e7aeb9407a38a3bb966b7b334388925"
     },
+    "thalia": {
+      "background": "#002E23",
+      "file": "thalia.png",
+      "sha256": "5cbf9ff38a396a554069f96f6795f8a7d739ec003e3a7599f68624d0fe04440e"
+    },
+    "thenorthface": {
+      "background": "#FFFFFF",
+      "file": "thenorthface.png",
+      "sha256": "d8ce67f108f89146a12a14bd33c1ea4c7b0de6638d456e5002df8f47193d8cd0"
+    },
+    "thepub": {
+      "background": "#FFFFFF",
+      "file": "thepub.png",
+      "sha256": "0fb671387f1aa4a422e1182cb2d44b9a0f82c7b42c6e4f3eedf3bb93133b2af1"
+    },
     "ticketmaster": {
       "background": "#FFFFFF",
       "file": "ticketmaster.png",
       "sha256": "0b9f4153969acb3cc82b6e51fda641a44c30a947b57767f483ad59853a6d8696"
+    },
+    "tiendanimal": {
+      "background": "#FFFFFF",
+      "file": "tiendanimal.png",
+      "sha256": "02ef03e017b5ed842b61b4abaf2c9cd33078c2e36499de5858a0aba2d0db9c80"
+    },
+    "tjmaxx": {
+      "background": "#CF102D",
+      "file": "tjmaxx.png",
+      "sha256": "595c92d8c6f40cdfcae7202185bf96668fd0c3593df5a689d4bbdb6d87a16942"
+    },
+    "tommyhilfiger": {
+      "background": "#FFFFFF",
+      "file": "tommyhilfiger.png",
+      "sha256": "aee4e57faba043ee64d353cda8b18b1c5b48373a521ddb7343a6ca6fbce40c70"
+    },
+    "tomtailor": {
+      "background": "#FFFFFF",
+      "file": "tomtailor.png",
+      "sha256": "eab8db12cb0fe5ca94e1e255af64640762a09ba676661d7f1f34add8cf26e0b4"
+    },
+    "toom": {
+      "background": "#FFFFFF",
+      "file": "toom.png",
+      "sha256": "90ee745d29978826604852a792ad19742097a13f7ecfeef1afae4937f78419e6"
     },
     "tootoot": {
       "background": "#FFFFFF",
       "file": "tootoot.png",
       "sha256": "02c677359b1bd9e01665e29b9fbe039dc28e67ef4f5a00ce2e88e0b515be3df6"
     },
+    "topdrogerie": {
+      "background": "#FFFFFF",
+      "file": "topdrogerie.png",
+      "sha256": "043b02aa73d24b3ea9581dbd123a141d094cc7452fdf219aba780326705a08db"
+    },
+    "totalenergies": {
+      "background": "#FFFFFF",
+      "file": "totalenergies.png",
+      "sha256": "e9efa0186629f69fee9aad9b5fa3188677086420b5125dbf056ed86d7736c261"
+    },
+    "travelclub": {
+      "background": "#FFFFFF",
+      "file": "travelclub.png",
+      "sha256": "8fa63cf00c063521f41883a61e353c61f081b9b0f6e70a57e614fd312bce5f02"
+    },
+    "travelfree": {
+      "background": "#FFFFFF",
+      "file": "travelfree.png",
+      "sha256": "5ae941a393a7d311cba6427d20ee25435ea95d1ef15e00b31c07f032863508ab"
+    },
+    "triola": {
+      "background": "#FFFFFF",
+      "file": "triola.png",
+      "sha256": "eb7b5b49eb9483d595f9756a21cb9268c4268a59dae5d049e42fbdbac87599d2"
+    },
+    "triumph": {
+      "background": "#FFFFFF",
+      "file": "triumph.png",
+      "sha256": "d28391dfb990e1d7ee1d341f16f7635531db18ed06ab0f58163e1520d973cc16"
+    },
+    "ugc": {
+      "background": "#FFFFFF",
+      "file": "ugc.png",
+      "sha256": "a57c4244350b2bc67dbce58fb2398935f63e8655db392ab4ad3c9b476f8f228b"
+    },
+    "ulta": {
+      "background": "#FFFFFF",
+      "file": "ulta.png",
+      "sha256": "8d8c6eca8062e9a6220bba07d36a2ec6590dbb3244326925bff98251626cbf77"
+    },
+    "underarmour": {
+      "background": "#FFFFFF",
+      "file": "underarmour.png",
+      "sha256": "06d94bb5481652625492e877aa7d9831dcc7672be5d587d27f5264082121e59a"
+    },
+    "unihobby": {
+      "background": "#CE1723",
+      "file": "unihobby.png",
+      "sha256": "a8f2c605a4fc2c8c6b958bb80c1db2f979ecaf2e69882788466081ed85cc554a"
+    },
+    "vangraaf": {
+      "background": "#002041",
+      "file": "vangraaf.png",
+      "sha256": "e3c43e84bcbff1662fc9a5d46723f22383ec52bcad285b2ff8fe473ca9f5e00c"
+    },
+    "victoriassecret": {
+      "background": "#FFFFFF",
+      "file": "victoriassecret.png",
+      "sha256": "47cfdcdc4e45bdf1f2314e50d7f3ce212315f22f8428a2c3d26313cb8b6d323d"
+    },
+    "vips": {
+      "background": "#FFFFFF",
+      "file": "vips.png",
+      "sha256": "27a6adde48eb458d4701027ed35ea9e953f145381c3f548804a02820a5334f81"
+    },
+    "walgreens": {
+      "background": "#FFFFFF",
+      "file": "walgreens.png",
+      "sha256": "d921033d455cc0d979c523ac189ff7e3a6119fecf71d6faeb5b9dc240e642ef7"
+    },
+    "walmart": {
+      "background": "#0071CE",
+      "file": "walmart.png",
+      "sha256": "6f66ac7102e2f55301d0cab3b63be56d4a82b3ff7e3c368bc33945891ab1ed24"
+    },
+    "wasgau": {
+      "background": "#FFFFFF",
+      "file": "wasgau.png",
+      "sha256": "9a6949e4b4434d79f1a6b964fe414bcc10f4e199a45a872fc15a10013920e97a"
+    },
+    "wegmans": {
+      "background": "#FFFFFF",
+      "file": "wegmans.png",
+      "sha256": "6b2eb0587b484479822b4e806b682e88e64269f32978eb4c9e198db971e9e7ec"
+    },
+    "weis": {
+      "background": "#EB3123",
+      "file": "weis.png",
+      "sha256": "4fae1d9c89dac25447be0ab03a96302c46ad46c8722cec845c10872937b27075"
+    },
+    "weldom": {
+      "background": "#FFFFFF",
+      "file": "weldom.png",
+      "sha256": "ded21896eb16a53cc48a9af636196450ccf2a6b50f2d767c6064d4bd11f1e212"
+    },
+    "wendys": {
+      "background": "#FFFFFF",
+      "file": "wendys.png",
+      "sha256": "77e0c34e92752eaeee0e3bfa60b251b5e4b904709fbbcc0b1c646b9b6f6b1fce"
+    },
+    "wholefoods": {
+      "background": "#FFFFFF",
+      "file": "wholefoods.png",
+      "sha256": "c814109e69a0d0adfaac4d24fd80f9ddd8e7a38bcb5480023863cc00d6d4d088"
+    },
+    "winndixie": {
+      "background": "#C8102E",
+      "file": "winndixie.png",
+      "sha256": "58b2de887a68dc5d7c10e1b239f5039b76cb2cb8ac3943c5290c6edbbe2066a6"
+    },
+    "wittchen": {
+      "background": "#FFFFFF",
+      "file": "wittchen.png",
+      "sha256": "c8df968d5028eab5ac121abc3156d9254a789f2d1eebbc6dd3589007fe44af63"
+    },
+    "womensecret": {
+      "background": "#000000",
+      "file": "womensecret.png",
+      "sha256": "ec7b73898155e1301265b008ae8359c5dff3bdcdb1963295255078461f3738df"
+    },
+    "woolworth": {
+      "background": "#FFFFFF",
+      "file": "woolworth.png",
+      "sha256": "0c7f827773d71c55efe33b7ec33450a7fd4e5d3e3d84038a7b3cb167fff1b451"
+    },
+    "xxxlutz": {
+      "background": "#E10114",
+      "file": "xxxlutz.png",
+      "sha256": "9632c26bff78415cb56e0328dfe4696059a8854764aae562b06c756da004121a"
+    },
+    "yelmo": {
+      "background": "#FFFFFF",
+      "file": "yelmo.png",
+      "sha256": "f1f027b6e02c955e4cec9383535cf1f64151f68c3d9826fcbd38679fa42eac54"
+    },
+    "yvesrocher": {
+      "background": "#143516",
+      "file": "yvesrocher.png",
+      "sha256": "29716eb32d5d7f66f981075631df83d704705a9ec63e17d795e058b3872abe57"
+    },
+    "zabka": {
+      "background": "#FFFFFF",
+      "file": "zabka.png",
+      "sha256": "32d32943049f425ae392f4eba27783076f41ca1e2a200e1116eddd28e3e1b359"
+    },
+    "zalando": {
+      "background": "#E85D00",
+      "file": "zalando.png",
+      "sha256": "ec782ee52af3afc39aa0d1e796fc11fedfee80fac61fb26428596cbc027d171f"
+    },
+    "zara": {
+      "background": "#FFFFFF",
+      "file": "zara.png",
+      "sha256": "8854fc25f7403afbafc55a899011887e68226374939a60be6008431d4f9bcbce"
+    },
     "zoopraha": {
       "background": "#FFFFFF",
       "file": "zoopraha.png",
       "sha256": "81f81aff8c8b863b030cc496509cbfe4ff8aa07fa9eb40d833926c15f6f4465d"
+    },
+    "zooroyal": {
+      "background": "#FFFFFF",
+      "file": "zooroyal.png",
+      "sha256": "efbde45e552c6c2cb27c766e7648c770941e57eec66ef8bbdafc338bb4c153d7"
+    },
+    "zoot": {
+      "background": "#F8C131",
+      "file": "zoot.png",
+      "sha256": "3ad24930efa0de7a807c3e3920ed4e1773417c2ed5af3416ffc2900a1cb82864"
     }
   },
-  "version": 7
+  "version": 10
 }
