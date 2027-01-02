@@ -175,6 +175,11 @@
       "file": "baskinrobbins.png",
       "sha256": "b5a8c31a28ab4b2e5fef9198e715474de09e8f2c02dc88ebb4a6cb173d19aacd"
     },
+    "bata": {
+      "background": "#FFFFFF",
+      "file": "bata.png",
+      "sha256": "b2cc873df1c9643b54460ea8d67417b7647a82924a2a1990b4f97c16615eaac3"
+    },
     "bathandbodyworks": {
       "background": "#021E7E",
       "file": "bathandbodyworks.png",
@@ -299,6 +304,11 @@
       "background": "#FFFFFF",
       "file": "calvinklein.png",
       "sha256": "8b79f686d66837199029294aea5ed85948de63bee2adbb84fc38af3cadd69c1b"
+    },
+    "carrefour": {
+      "background": "#FFFFFF",
+      "file": "carrefour.png",
+      "sha256": "b6662f66f47d2899c1233a76015cd0c39dbba3505008deccffd17067adb8da2f"
     },
     "carters": {
       "background": "#FEFCF0",
@@ -2157,11 +2167,6 @@
       "file": "bassproshops.png",
       "sha256": "22cc2f23241d98b13addb5aaf4bc0c48637315215596b91ee57b678843d380c3"
     },
-    "bata": {
-      "background": "#FFFFFF",
-      "file": "bata.png",
-      "sha256": "665a8e80bae52264ea19491dcdf39045e676b6bb7e8b654eba011e142ff50736"
-    },
     "bauhaus": {
       "background": "#FFFFFF",
       "file": "bauhaus.png",
@@ -2462,6 +2467,11 @@
       "file": "chaussea.png",
       "sha256": "eea0ef9d427d23e8ffb03a09ebed3b9c128e58a9822375c6e5f57f67b58045df"
     },
+    "chemistwarehouse": {
+      "background": "#004588",
+      "file": "chemistwarehouse.png",
+      "sha256": "2a984f1e9ba9231e8e2250ff7e3b51f956d992378568380371006ef8bdded0ec"
+    },
     "chevron": {
       "background": "#FFFFFF",
       "file": "chevron.png",
@@ -2687,6 +2697,11 @@
       "file": "davidjones.png",
       "sha256": "bb000a23b29cab116aa64d61a785fa7ae4fded85f806316abd33adc5c9a72845"
     },
+    "decathlon": {
+      "background": "#FFFFFF",
+      "file": "decathlon.png",
+      "sha256": "ff51015b11d224c1656f38859b79e998af9b265c342a4fd4fa248fad6b883ce5"
+    },
     "dejvicke": {
       "background": "#FFFFFF",
       "file": "dejvicke.png",
@@ -2911,6 +2926,11 @@
       "background": "#E30B18",
       "file": "everyoneactive.png",
       "sha256": "1a05c42cbb73e0a6bf97bf2f3e5dfeb9d6c67639b473ef78c207077c3113c41e"
+    },
+    "expert": {
+      "background": "#FFFFFF",
+      "file": "expert.png",
+      "sha256": "45935140d2597535302d8f9ffba042f77450247cfc101ed18f948e9519d3c693"
     },
     "express": {
       "background": "#000000",
@@ -3722,6 +3742,11 @@
       "file": "marketbasket.png",
       "sha256": "166fef54e5c23dee4672b07454ac5b4856bf3d2b99e4873e88e664b8be258751"
     },
+    "marksspencer": {
+      "background": "#FFFFFF",
+      "file": "marksspencer.png",
+      "sha256": "02a267afc1e5a484eb44f74db985f8551a46c5b02895cf31041d7bd9c687d4e5"
+    },
     "marktkauf": {
       "background": "#E30613",
       "file": "marktkauf.png",
@@ -4206,6 +4231,11 @@
       "background": "#1A1A1A",
       "file": "prezzo.png",
       "sha256": "a1ad88e0c5c106ccaa72ca8504a4115c8085ca7571d742d8bd4911274f541cc4"
+    },
+    "primark": {
+      "background": "#FFFFFF",
+      "file": "primark.png",
+      "sha256": "2634a88b6365cf5c5dfa660c810d95513acaa7114db0a6dc57f19cc49eae3f92"
     },
     "primor": {
       "background": "#E5007D",
@@ -5043,5 +5073,5 @@
       "sha256": "3ad24930efa0de7a807c3e3920ed4e1773417c2ed5af3416ffc2900a1cb82864"
     }
   },
-  "version": 17
+  "version": 18
 }
