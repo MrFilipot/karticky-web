@@ -28,8 +28,8 @@
     },
     "US": {
       "file": "US.json",
-      "version": 3,
-      "sha256": "622934312e151814ebfe0048748973eb8c7d976710af4f4730c4bc204b9f44c6"
+      "version": 5,
+      "sha256": "e91608f7f87c05778fe46406b114ccbc7e424ba9594aaecfb30151cf6599071c"
     }
   }
 }

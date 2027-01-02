@@ -683,7 +683,7 @@
       "aliases": []
     },
     {
-      "id": "aldi",
+      "id": "aldius",
       "name": "ALDI",
       "domain": "aldi.us",
       "category": "grocery",
@@ -1153,8 +1153,8 @@
       "aliases": []
     },
     {
-      "id": "kingsfood",
-      "name": "King Soopers City Market",
+      "id": "citymarket",
+      "name": "City Market",
       "domain": "citymarket.com",
       "category": "grocery",
       "background": "#E31837",
@@ -3601,5 +3601,5 @@
       "aliases": []
     }
   ],
-  "version": 3
+  "version": 5
 }
