@@ -1,0 +1,2240 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "popular": [
+    "woolworths",
+    "coles",
+    "aldiau",
+    "iga",
+    "chemistwarehouse",
+    "priceline",
+    "myer",
+    "kmartau",
+    "targetau",
+    "bigw"
+  ],
+  "shops": [
+    {
+      "id": "woolworths",
+      "name": "Woolworths",
+      "domain": "woolworths.com.au",
+      "category": "grocery",
+      "background": "#178841",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "everyday rewards"
+      ]
+    },
+    {
+      "id": "coles",
+      "name": "Coles",
+      "domain": "coles.com.au",
+      "category": "grocery",
+      "background": "#E01A22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "flybuys"
+      ]
+    },
+    {
+      "id": "aldiau",
+      "name": "ALDI",
+      "domain": "aldi.com.au",
+      "category": "grocery",
+      "background": "#00005F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "iga",
+      "name": "IGA",
+      "domain": "iga.com.au",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "foodland",
+      "name": "Foodland",
+      "domain": "foodlandsa.com.au",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ritchies",
+      "name": "Ritchies",
+      "domain": "ritchies.com.au",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "drakes",
+      "name": "Drakes",
+      "domain": "drakes.com.au",
+      "category": "grocery",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "foodworks",
+      "name": "Foodworks",
+      "domain": "myfoodworks.com.au",
+      "category": "grocery",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "spudshed",
+      "name": "Spudshed",
+      "domain": "spudshed.com.au",
+      "category": "grocery",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harrisfarm",
+      "name": "Harris Farm Markets",
+      "domain": "harrisfarm.com.au",
+      "category": "grocery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "domain": "costco.com.au",
+      "category": "grocery",
+      "background": "#005DAA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chemistwarehouse",
+      "name": "Chemist Warehouse",
+      "domain": "chemistwarehouse.com.au",
+      "category": "pharmacy",
+      "background": "#1D2088",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "priceline",
+      "name": "Priceline",
+      "domain": "priceline.com.au",
+      "category": "pharmacy",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "sister club"
+      ]
+    },
+    {
+      "id": "terrywhite",
+      "name": "TerryWhite Chemmart",
+      "domain": "terrywhitechemmart.com.au",
+      "category": "pharmacy",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "amcal",
+      "name": "Amcal",
+      "domain": "amcal.com.au",
+      "category": "pharmacy",
+      "background": "#005EB8",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "blooms",
+      "name": "Blooms The Chemist",
+      "domain": "bloomsthechemist.com.au",
+      "category": "pharmacy",
+      "background": "#00A3AD",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "soulpattinson",
+      "name": "Soul Pattinson",
+      "domain": "soulpattinson.com.au",
+      "category": "pharmacy",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pharmacy4less",
+      "name": "Pharmacy 4 Less",
+      "domain": "pharmacy4less.com.au",
+      "category": "pharmacy",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "discountdrugstores",
+      "name": "Discount Drug Stores",
+      "domain": "discountdrugstores.com.au",
+      "category": "pharmacy",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "goodprice",
+      "name": "Good Price Pharmacy",
+      "domain": "goodpricepharmacy.com.au",
+      "category": "pharmacy",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nationalpharmacies",
+      "name": "National Pharmacies",
+      "domain": "nationalpharmacies.com.au",
+      "category": "pharmacy",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "specsavers",
+      "name": "Specsavers",
+      "domain": "specsavers.com.au",
+      "category": "health",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "opsm",
+      "name": "OPSM",
+      "domain": "opsm.com.au",
+      "category": "health",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "anytimefitness",
+      "name": "Anytime Fitness",
+      "domain": "anytimefitness.com.au",
+      "category": "health",
+      "background": "#6E2C8F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fitnessfirst",
+      "name": "Fitness First",
+      "domain": "fitnessfirst.com.au",
+      "category": "health",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "goodlife",
+      "name": "Goodlife Health Clubs",
+      "domain": "goodlifehealthclubs.com.au",
+      "category": "health",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "medibank",
+      "name": "Medibank",
+      "domain": "medibank.com.au",
+      "category": "health",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bupa",
+      "name": "Bupa",
+      "domain": "bupa.com.au",
+      "category": "health",
+      "background": "#0079C1",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hcf",
+      "name": "HCF",
+      "domain": "hcf.com.au",
+      "category": "health",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mecca",
+      "name": "MECCA",
+      "domain": "mecca.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "beauty loop"
+      ]
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "domain": "sephora.com.au",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adorebeauty",
+      "name": "Adore Beauty",
+      "domain": "adorebeauty.com.au",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thebodyshop",
+      "name": "The Body Shop",
+      "domain": "thebodyshop.com.au",
+      "category": "beauty",
+      "background": "#004236",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lush",
+      "name": "Lush",
+      "domain": "lush.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "loccitane",
+      "name": "L'Occitane",
+      "domain": "loccitane.com",
+      "category": "beauty",
+      "background": "#F2B600",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "justcuts",
+      "name": "Just Cuts",
+      "domain": "justcuts.com.au",
+      "category": "beauty",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "priceattack",
+      "name": "Price Attack",
+      "domain": "priceattack.com.au",
+      "category": "beauty",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hairhouse",
+      "name": "Hairhouse",
+      "domain": "hairhouse.com.au",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shavershop",
+      "name": "Shaver Shop",
+      "domain": "shavershop.com.au",
+      "category": "beauty",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "myer",
+      "name": "Myer",
+      "domain": "myer.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "myer one"
+      ]
+    },
+    {
+      "id": "kmartau",
+      "name": "Kmart",
+      "domain": "kmart.com.au",
+      "category": "fashion",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "targetau",
+      "name": "Target",
+      "domain": "target.com.au",
+      "category": "fashion",
+      "background": "#CC0000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bigw",
+      "name": "BIG W",
+      "domain": "bigw.com.au",
+      "category": "fashion",
+      "background": "#0050AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "davidjones",
+      "name": "David Jones",
+      "domain": "davidjones.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "countryroad",
+      "name": "Country Road",
+      "domain": "countryroad.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "witchery",
+      "name": "Witchery",
+      "domain": "witchery.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "trenery",
+      "name": "Trenery",
+      "domain": "trenery.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mimco",
+      "name": "Mimco",
+      "domain": "mimco.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sportsgirl",
+      "name": "Sportsgirl",
+      "domain": "sportsgirl.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sussan",
+      "name": "Sussan",
+      "domain": "sussan.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "suzannegrae",
+      "name": "Suzanne Grae",
+      "domain": "suzannegrae.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cottonon",
+      "name": "Cotton On",
+      "domain": "cottonon.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "typo"
+      ]
+    },
+    {
+      "id": "justjeans",
+      "name": "Just Jeans",
+      "domain": "justjeans.com.au",
+      "category": "fashion",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jayjays",
+      "name": "Jay Jays",
+      "domain": "jayjays.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "portmans",
+      "name": "Portmans",
+      "domain": "portmans.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jacquie",
+      "name": "Jacqui E",
+      "domain": "jacquie.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dotti",
+      "name": "Dotti",
+      "domain": "dotti.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "peteralexander",
+      "name": "Peter Alexander",
+      "domain": "peteralexander.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "noni",
+      "name": "Noni B",
+      "domain": "nonib.com.au",
+      "category": "fashion",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rivers",
+      "name": "Rivers",
+      "domain": "rivers.com.au",
+      "category": "fashion",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "katies",
+      "name": "Katies",
+      "domain": "katies.com.au",
+      "category": "fashion",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "millers",
+      "name": "Millers",
+      "domain": "millers.com.au",
+      "category": "fashion",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rockmans",
+      "name": "Rockmans",
+      "domain": "rockmans.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "citychic",
+      "name": "City Chic",
+      "domain": "citychic.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "glue",
+      "name": "Glue Store",
+      "domain": "gluestore.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "universalstore",
+      "name": "Universal Store",
+      "domain": "universalstore.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "generalpants",
+      "name": "General Pants Co.",
+      "domain": "generalpants.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rmwilliams",
+      "name": "R.M.Williams",
+      "domain": "rmwilliams.com.au",
+      "category": "fashion",
+      "background": "#5C3A21",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "uniqlo",
+      "name": "Uniqlo",
+      "domain": "uniqlo.com",
+      "category": "fashion",
+      "background": "#E60012",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hm",
+      "name": "H&M",
+      "domain": "hm.com",
+      "category": "fashion",
+      "background": "#CC071E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "domain": "zara.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bonds",
+      "name": "Bonds",
+      "domain": "bonds.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "brasnthings",
+      "name": "Bras N Things",
+      "domain": "brasnthings.com",
+      "category": "fashion",
+      "background": "#E4007C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lornajane",
+      "name": "Lorna Jane",
+      "domain": "lornajane.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lululemon",
+      "name": "lululemon",
+      "domain": "lululemon.com.au",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "seed",
+      "name": "Seed Heritage",
+      "domain": "seedheritage.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "forevernew",
+      "name": "Forever New",
+      "domain": "forevernew.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "connor",
+      "name": "Connor",
+      "domain": "connor.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "yd",
+      "name": "yd.",
+      "domain": "yd.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tarocash",
+      "name": "Tarocash",
+      "domain": "tarocash.com.au",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kathmandu",
+      "name": "Kathmandu",
+      "domain": "kathmandu.com.au",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "summit club"
+      ]
+    },
+    {
+      "id": "surfstitch",
+      "name": "SurfStitch",
+      "domain": "surfstitch.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bestandless",
+      "name": "Best&Less",
+      "domain": "bestandless.com.au",
+      "category": "fashion",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "plattypus",
+      "name": "Platypus",
+      "domain": "platypusshoes.com.au",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hypedc",
+      "name": "Hype DC",
+      "domain": "hypedc.com",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "athletesfoot",
+      "name": "The Athlete's Foot",
+      "domain": "theathletesfoot.com.au",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "williamsshoes",
+      "name": "Williams",
+      "domain": "williamsshoes.com.au",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mathers",
+      "name": "Mathers",
+      "domain": "mathers.com.au",
+      "category": "shoes",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "footlocker",
+      "name": "Foot Locker",
+      "domain": "footlocker.com.au",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "skechers",
+      "name": "Skechers",
+      "domain": "skechers.com.au",
+      "category": "shoes",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rebelsport",
+      "name": "rebel",
+      "domain": "rebelsport.com.au",
+      "category": "sport",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "rebel sport"
+      ]
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "domain": "anacondastores.com",
+      "category": "sport",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bcf",
+      "name": "BCF",
+      "domain": "bcf.com.au",
+      "category": "sport",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "macpac",
+      "name": "Macpac",
+      "domain": "macpac.com.au",
+      "category": "sport",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "domain": "decathlon.com.au",
+      "category": "sport",
+      "background": "#0082C3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "intersport",
+      "name": "Intersport",
+      "domain": "intersport.com.au",
+      "category": "sport",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sportspower",
+      "name": "Sportspower",
+      "domain": "sportspower.com.au",
+      "category": "sport",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "domain": "nike.com",
+      "category": "sport",
+      "background": "#111111",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adidas",
+      "name": "adidas",
+      "domain": "adidas.com.au",
+      "category": "sport",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "snowys",
+      "name": "Snowys",
+      "domain": "snowys.com.au",
+      "category": "sport",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bunnings",
+      "name": "Bunnings",
+      "domain": "bunnings.com.au",
+      "category": "home",
+      "background": "#0D5257",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "powerpass"
+      ]
+    },
+    {
+      "id": "mitre10au",
+      "name": "Mitre 10",
+      "domain": "mitre10.com.au",
+      "category": "home",
+      "background": "#0052A5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "homehardware",
+      "name": "Home Hardware",
+      "domain": "homehardware.com.au",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "totaltools",
+      "name": "Total Tools",
+      "domain": "totaltools.com.au",
+      "category": "home",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sydneytools",
+      "name": "Sydney Tools",
+      "domain": "sydneytools.com.au",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harveynorman",
+      "name": "Harvey Norman",
+      "domain": "harveynorman.com.au",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "freedom",
+      "name": "Freedom",
+      "domain": "freedom.com.au",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fantastic",
+      "name": "Fantastic Furniture",
+      "domain": "fantasticfurniture.com.au",
+      "category": "home",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "amart",
+      "name": "Amart Furniture",
+      "domain": "amartfurniture.com.au",
+      "category": "home",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "snooze",
+      "name": "Snooze",
+      "domain": "snooze.com.au",
+      "category": "home",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fortywinks",
+      "name": "Forty Winks",
+      "domain": "fortywinks.com.au",
+      "category": "home",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adairs",
+      "name": "Adairs",
+      "domain": "adairs.com.au",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "linen lovers"
+      ]
+    },
+    {
+      "id": "pillowtalk",
+      "name": "Pillow Talk",
+      "domain": "pillowtalk.com.au",
+      "category": "home",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bedbath",
+      "name": "Bed Bath N' Table",
+      "domain": "bedbathntable.com.au",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sheridan",
+      "name": "Sheridan",
+      "domain": "sheridan.com.au",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "houseau",
+      "name": "House",
+      "domain": "house.com.au",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kitchenwarehouse",
+      "name": "Kitchen Warehouse",
+      "domain": "kitchenwarehouse.com.au",
+      "category": "home",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "robinskitchen",
+      "name": "Robins Kitchen",
+      "domain": "robinskitchen.com.au",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "spotlight",
+      "name": "Spotlight",
+      "domain": "spotlightstores.com",
+      "category": "home",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "vip"
+      ]
+    },
+    {
+      "id": "lincraft",
+      "name": "Lincraft",
+      "domain": "lincraft.com.au",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "domain": "ikea.com",
+      "category": "home",
+      "background": "#0058A3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "ikea family"
+      ]
+    },
+    {
+      "id": "beacon",
+      "name": "Beacon Lighting",
+      "domain": "beaconlighting.com.au",
+      "category": "home",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jbhifi",
+      "name": "JB Hi-Fi",
+      "domain": "jbhifi.com.au",
+      "category": "electronics",
+      "background": "#FFE600",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thegoodguys",
+      "name": "The Good Guys",
+      "domain": "thegoodguys.com.au",
+      "category": "electronics",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "binglee",
+      "name": "Bing Lee",
+      "domain": "binglee.com.au",
+      "category": "electronics",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "retravision",
+      "name": "Retravision",
+      "domain": "retravision.com.au",
+      "category": "electronics",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ebgames",
+      "name": "EB Games",
+      "domain": "ebgames.com.au",
+      "category": "electronics",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "officeworks",
+      "name": "Officeworks",
+      "domain": "officeworks.com.au",
+      "category": "electronics",
+      "background": "#003B73",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "telstra",
+      "name": "Telstra",
+      "domain": "telstra.com.au",
+      "category": "electronics",
+      "background": "#0064D2",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "optus",
+      "name": "Optus",
+      "domain": "optus.com.au",
+      "category": "electronics",
+      "background": "#00A1A1",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "domain": "apple.com",
+      "category": "electronics",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jaycar",
+      "name": "Jaycar",
+      "domain": "jaycar.com.au",
+      "category": "electronics",
+      "background": "#FFD100",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "camerahouse",
+      "name": "Camera House",
+      "domain": "camerahouse.com.au",
+      "category": "electronics",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dymocks",
+      "name": "Dymocks",
+      "domain": "dymocks.com.au",
+      "category": "books",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "qbd",
+      "name": "QBD Books",
+      "domain": "qbd.com.au",
+      "category": "books",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "collins",
+      "name": "Collins Booksellers",
+      "domain": "collinsbooks.com.au",
+      "category": "books",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "readings",
+      "name": "Readings",
+      "domain": "readings.com.au",
+      "category": "books",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "booktopia",
+      "name": "Booktopia",
+      "domain": "booktopia.com.au",
+      "category": "books",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "babybunting",
+      "name": "Baby Bunting",
+      "domain": "babybunting.com.au",
+      "category": "kids",
+      "background": "#00A3AD",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "toyworld",
+      "name": "Toyworld",
+      "domain": "toyworld.com.au",
+      "category": "kids",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "toymate",
+      "name": "Toymate",
+      "domain": "toymate.com.au",
+      "category": "kids",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lego",
+      "name": "LEGO",
+      "domain": "lego.com",
+      "category": "kids",
+      "background": "#D01012",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "smiggle",
+      "name": "Smiggle",
+      "domain": "smiggle.com.au",
+      "category": "kids",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "purebaby",
+      "name": "Purebaby",
+      "domain": "purebaby.com.au",
+      "category": "kids",
+      "background": "#5C7F71",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "michaelhill",
+      "name": "Michael Hill",
+      "domain": "michaelhill.com.au",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "prouds",
+      "name": "Prouds",
+      "domain": "prouds.com.au",
+      "category": "jewellery",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "anguscoote",
+      "name": "Angus & Coote",
+      "domain": "anguscoote.com.au",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lovisa",
+      "name": "Lovisa",
+      "domain": "lovisa.com",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "domain": "pandora.net",
+      "category": "jewellery",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bevilles",
+      "name": "Bevilles",
+      "domain": "bevilles.com.au",
+      "category": "jewellery",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "petbarn",
+      "name": "Petbarn",
+      "domain": "petbarn.com.au",
+      "category": "pets",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "petstock",
+      "name": "Petstock",
+      "domain": "petstock.com.au",
+      "category": "pets",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "petcity",
+      "name": "Pet City",
+      "domain": "petcity.com.au",
+      "category": "pets",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "typo",
+      "name": "Typo",
+      "domain": "typo.com",
+      "category": "other",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rejectshop",
+      "name": "The Reject Shop",
+      "domain": "rejectshop.com.au",
+      "category": "other",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kikkik",
+      "name": "kikki.K",
+      "domain": "kikki-k.com",
+      "category": "other",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "danmurphys",
+      "name": "Dan Murphy's",
+      "domain": "danmurphys.com.au",
+      "category": "other",
+      "background": "#1F4D3A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "my dan's"
+      ]
+    },
+    {
+      "id": "bws",
+      "name": "BWS",
+      "domain": "bws.com.au",
+      "category": "other",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "liquorland",
+      "name": "Liquorland",
+      "domain": "liquorland.com.au",
+      "category": "other",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "firstchoice",
+      "name": "First Choice Liquor",
+      "domain": "firstchoiceliquor.com.au",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cellarbrations",
+      "name": "Cellarbrations",
+      "domain": "cellarbrations.com.au",
+      "category": "other",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bottlemart",
+      "name": "Bottlemart",
+      "domain": "bottlemart.com.au",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thirstycamel",
+      "name": "Thirsty Camel",
+      "domain": "thirstycamel.com.au",
+      "category": "other",
+      "background": "#FFD100",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vintagecellars",
+      "name": "Vintage Cellars",
+      "domain": "vintagecellars.com.au",
+      "category": "other",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "domain": "mcdonalds.com.au",
+      "category": "food",
+      "background": "#DA291C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "mymacca's"
+      ]
+    },
+    {
+      "id": "hungryjacks",
+      "name": "Hungry Jack's",
+      "domain": "hungryjacks.com.au",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "domain": "kfc.com.au",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "subway",
+      "name": "Subway",
+      "domain": "subway.com",
+      "category": "food",
+      "background": "#00543D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "redrooster",
+      "name": "Red Rooster",
+      "domain": "redrooster.com.au",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "oporto",
+      "name": "Oporto",
+      "domain": "oporto.com.au",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nandos",
+      "name": "Nando's",
+      "domain": "nandos.com.au",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "grilld",
+      "name": "Grill'd",
+      "domain": "grilld.com.au",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "guzmanygomez",
+      "name": "Guzman y Gomez",
+      "domain": "guzmanygomez.com.au",
+      "category": "food",
+      "background": "#FFD100",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zambrero",
+      "name": "Zambrero",
+      "domain": "zambrero.com.au",
+      "category": "food",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dominos",
+      "name": "Domino's",
+      "domain": "dominos.com.au",
+      "category": "food",
+      "background": "#006491",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pizzahut",
+      "name": "Pizza Hut",
+      "domain": "pizzahut.com.au",
+      "category": "food",
+      "background": "#EE3124",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sumosalad",
+      "name": "SumoSalad",
+      "domain": "sumosalad.com",
+      "category": "food",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sushihub",
+      "name": "Sushi Hub",
+      "domain": "sushihub.com.au",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "boost",
+      "name": "Boost Juice",
+      "domain": "boostjuice.com.au",
+      "category": "food",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gloriajeans",
+      "name": "Gloria Jean's",
+      "domain": "gloriajeanscoffees.com",
+      "category": "food",
+      "background": "#5C2D2D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thecoffeeclub",
+      "name": "The Coffee Club",
+      "domain": "coffeeclub.com.au",
+      "category": "food",
+      "background": "#3B2314",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "muffinbreak",
+      "name": "Muffin Break",
+      "domain": "muffinbreak.com.au",
+      "category": "food",
+      "background": "#7A1F3D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "michels",
+      "name": "Michel's Patisserie",
+      "domain": "michels.com.au",
+      "category": "food",
+      "background": "#5C2D2D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "donutking",
+      "name": "Donut King",
+      "domain": "donutking.com.au",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bakersdelight",
+      "name": "Bakers Delight",
+      "domain": "bakersdelight.com.au",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zarraffas",
+      "name": "Zarraffa's Coffee",
+      "domain": "zarraffas.com",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "domain": "starbucks.com.au",
+      "category": "food",
+      "background": "#006241",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sanchurro",
+      "name": "San Churro",
+      "domain": "sanchurro.com",
+      "category": "food",
+      "background": "#3B1F14",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "krispykreme",
+      "name": "Krispy Kreme",
+      "domain": "krispykreme.com.au",
+      "category": "food",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ampol",
+      "name": "Ampol",
+      "domain": "ampol.com.au",
+      "category": "fuel",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "caltex"
+      ]
+    },
+    {
+      "id": "bp",
+      "name": "BP",
+      "domain": "bp.com",
+      "category": "fuel",
+      "background": "#009900",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "domain": "shell.com.au",
+      "category": "fuel",
+      "background": "#FBCE07",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": [
+        "reddy express",
+        "coles express"
+      ]
+    },
+    {
+      "id": "seveneleven",
+      "name": "7-Eleven",
+      "domain": "7eleven.com.au",
+      "category": "fuel",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "unitedpetroleum",
+      "name": "United Petroleum",
+      "domain": "unitedpetroleum.com.au",
+      "category": "fuel",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "metropetroleum",
+      "name": "Metro Petroleum",
+      "domain": "metropetroleum.com.au",
+      "category": "fuel",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "libertyoil",
+      "name": "Liberty",
+      "domain": "libertyoil.com.au",
+      "category": "fuel",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "otr",
+      "name": "OTR",
+      "domain": "otr.com.au",
+      "category": "fuel",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "on the run"
+      ]
+    },
+    {
+      "id": "supercheap",
+      "name": "Supercheap Auto",
+      "domain": "supercheapauto.com.au",
+      "category": "services",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "repco",
+      "name": "Repco",
+      "domain": "repco.com.au",
+      "category": "services",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "autobarn",
+      "name": "Autobarn",
+      "domain": "autobarn.com.au",
+      "category": "services",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "auspost",
+      "name": "Australia Post",
+      "domain": "auspost.com.au",
+      "category": "services",
+      "background": "#DC1928",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nrma",
+      "name": "NRMA",
+      "domain": "mynrma.com.au",
+      "category": "services",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "racv",
+      "name": "RACV",
+      "domain": "racv.com.au",
+      "category": "services",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "racq",
+      "name": "RACQ",
+      "domain": "racq.com.au",
+      "category": "services",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hoyts",
+      "name": "HOYTS",
+      "domain": "hoyts.com.au",
+      "category": "leisure",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "eventcinemas",
+      "name": "Event Cinemas",
+      "domain": "eventcinemas.com.au",
+      "category": "leisure",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "cinebuzz"
+      ]
+    },
+    {
+      "id": "villagecinemas",
+      "name": "Village Cinemas",
+      "domain": "villagecinemas.com.au",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "readingcinemas",
+      "name": "Reading Cinemas",
+      "domain": "readingcinemas.com.au",
+      "category": "leisure",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "palace",
+      "name": "Palace Cinemas",
+      "domain": "palacecinemas.com.au",
+      "category": "leisure",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "timezone",
+      "name": "Timezone",
+      "domain": "timezonegames.com",
+      "category": "leisure",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "qantas",
+      "name": "Qantas",
+      "domain": "qantas.com",
+      "category": "travel",
+      "background": "#E40000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "frequent flyer"
+      ]
+    },
+    {
+      "id": "virginaustralia",
+      "name": "Virgin Australia",
+      "domain": "virginaustralia.com",
+      "category": "travel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "velocity"
+      ]
+    },
+    {
+      "id": "jetstar",
+      "name": "Jetstar",
+      "domain": "jetstar.com",
+      "category": "travel",
+      "background": "#FF5000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "flightcentre",
+      "name": "Flight Centre",
+      "domain": "flightcentre.com.au",
+      "category": "travel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "opal",
+      "name": "Opal",
+      "domain": "transportnsw.info",
+      "category": "travel",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "myki",
+      "name": "myki",
+      "domain": "ptv.vic.gov.au",
+      "category": "travel",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "accor",
+      "name": "Accor",
+      "domain": "all.accor.com",
+      "category": "travel",
+      "background": "#1E1852",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "domain": "entertainment.com.au",
+      "category": "benefits",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    }
+  ],
+  "version": 2
+}

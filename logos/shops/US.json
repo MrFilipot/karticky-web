@@ -267,16 +267,6 @@
       "aliases": []
     },
     {
-      "id": "riteaid",
-      "name": "Rite Aid",
-      "domain": "riteaid.com",
-      "category": "pharmacy",
-      "background": "#003DA5",
-      "foreground": "#FFFFFF",
-      "program": null,
-      "aliases": []
-    },
-    {
       "id": "ulta",
       "name": "Ulta Beauty",
       "domain": "ulta.com",
@@ -404,16 +394,6 @@
       "domain": "michaels.com",
       "category": "other",
       "background": "#CF102D",
-      "foreground": "#FFFFFF",
-      "program": null,
-      "aliases": []
-    },
-    {
-      "id": "joann",
-      "name": "JOANN",
-      "domain": "joann.com",
-      "category": "other",
-      "background": "#006341",
       "foreground": "#FFFFFF",
       "program": null,
       "aliases": []
@@ -1001,7 +981,2625 @@
       "foreground": "#FFFFFF",
       "program": null,
       "aliases": []
+    },
+    {
+      "id": "traderjoes",
+      "name": "Trader Joe's",
+      "domain": "traderjoes.com",
+      "category": "grocery",
+      "background": "#BA0C2F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gianteagle",
+      "name": "Giant Eagle",
+      "domain": "gianteagle.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marketbasket",
+      "name": "Market Basket",
+      "domain": "shopmarketbasket.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pricechopper",
+      "name": "Price Chopper",
+      "domain": "pricechopper.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tops",
+      "name": "Tops Friendly Markets",
+      "domain": "topsmarkets.com",
+      "category": "grocery",
+      "background": "#D2232A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "schnucks",
+      "name": "Schnucks",
+      "domain": "schnucks.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dierbergs",
+      "name": "Dierbergs",
+      "domain": "dierbergs.com",
+      "category": "grocery",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hannaford",
+      "name": "Hannaford",
+      "domain": "hannaford.com",
+      "category": "grocery",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bigy",
+      "name": "Big Y",
+      "domain": "bigy.com",
+      "category": "grocery",
+      "background": "#D71920",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "inglesmarkets",
+      "name": "Ingles",
+      "domain": "ingles-markets.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lowesfoods",
+      "name": "Lowes Foods",
+      "domain": "lowesfoods.com",
+      "category": "grocery",
+      "background": "#6D2077",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "food4less",
+      "name": "Food 4 Less",
+      "domain": "food4less.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "foodsco",
+      "name": "Foods Co",
+      "domain": "foodsco.net",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marianos",
+      "name": "Mariano's",
+      "domain": "marianos.com",
+      "category": "grocery",
+      "background": "#6C1D45",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "picknsave",
+      "name": "Pick 'n Save",
+      "domain": "picknsave.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "metromarket",
+      "name": "Metro Market",
+      "domain": "metromarket.net",
+      "category": "grocery",
+      "background": "#7A1F3D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "qfc",
+      "name": "QFC",
+      "domain": "qfc.com",
+      "category": "grocery",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kingsfood",
+      "name": "King Soopers City Market",
+      "domain": "citymarket.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dillonsstores",
+      "name": "Dillons",
+      "domain": "dillons.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bakersplus",
+      "name": "Baker's",
+      "domain": "bakersplus.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gerbes",
+      "name": "Gerbes",
+      "domain": "gerbes.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "paylesssuper",
+      "name": "Pay-Less Super Markets",
+      "domain": "pay-less.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tomthumb",
+      "name": "Tom Thumb",
+      "domain": "tomthumb.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "randalls",
+      "name": "Randalls",
+      "domain": "randalls.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "acmemarkets",
+      "name": "ACME Markets",
+      "domain": "acmemarkets.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pavilions",
+      "name": "Pavilions",
+      "domain": "pavilions.com",
+      "category": "grocery",
+      "background": "#1B5E20",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "starmarket",
+      "name": "Star Market",
+      "domain": "starmarket.com",
+      "category": "grocery",
+      "background": "#0054A6",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "carrsqc",
+      "name": "Carrs",
+      "domain": "carrsqc.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "haggen",
+      "name": "Haggen",
+      "domain": "haggen.com",
+      "category": "grocery",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "andronicos",
+      "name": "Andronico's",
+      "domain": "andronicos.com",
+      "category": "grocery",
+      "background": "#2E6B34",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kingsfoodmarkets",
+      "name": "Kings Food Markets",
+      "domain": "kingsfoodmarkets.com",
+      "category": "grocery",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "balduccis",
+      "name": "Balducci's",
+      "domain": "balduccis.com",
+      "category": "grocery",
+      "background": "#2B2B2B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "unitedsupermarkets",
+      "name": "United Supermarkets",
+      "domain": "unitedsupermarkets.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "brookshires",
+      "name": "Brookshire's",
+      "domain": "brookshires.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "brookshirebros",
+      "name": "Brookshire Brothers",
+      "domain": "brookshirebrothers.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "raleys",
+      "name": "Raley's",
+      "domain": "raleys.com",
+      "category": "grocery",
+      "background": "#B5121B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "savemart",
+      "name": "Save Mart",
+      "domain": "savemart.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "luckysupermarkets",
+      "name": "Lucky",
+      "domain": "luckysupermarkets.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "staterbros",
+      "name": "Stater Bros.",
+      "domain": "staterbros.com",
+      "category": "grocery",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "smartandfinal",
+      "name": "Smart & Final",
+      "domain": "smartandfinal.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "winco",
+      "name": "WinCo Foods",
+      "domain": "wincofoods.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fiestamart",
+      "name": "Fiesta Mart",
+      "domain": "fiestamart.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "foodcity",
+      "name": "Food City",
+      "domain": "foodcity.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pigglywiggly",
+      "name": "Piggly Wiggly",
+      "domain": "pigglywiggly.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "savealot",
+      "name": "Save A Lot",
+      "domain": "savealot.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "groceryoutlet",
+      "name": "Grocery Outlet",
+      "domain": "groceryoutlet.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lidlus",
+      "name": "Lidl",
+      "domain": "lidl.com",
+      "category": "grocery",
+      "background": "#0050AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "freshmarket",
+      "name": "The Fresh Market",
+      "domain": "thefreshmarket.com",
+      "category": "grocery",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "freshthyme",
+      "name": "Fresh Thyme",
+      "domain": "freshthyme.com",
+      "category": "grocery",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "earthfare",
+      "name": "Earth Fare",
+      "domain": "earthfare.com",
+      "category": "grocery",
+      "background": "#5B7F2B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "naturalgrocers",
+      "name": "Natural Grocers",
+      "domain": "naturalgrocers.com",
+      "category": "grocery",
+      "background": "#00653A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fairwaymarket",
+      "name": "Fairway Market",
+      "domain": "fairwaymarket.com",
+      "category": "grocery",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "keyfood",
+      "name": "Key Food",
+      "domain": "keyfood.com",
+      "category": "grocery",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "foodtown",
+      "name": "Foodtown",
+      "domain": "foodtown.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cubfoods",
+      "name": "Cub",
+      "domain": "cub.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "festfoods",
+      "name": "Festival Foods",
+      "domain": "festfoods.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cobornsinc",
+      "name": "Coborn's",
+      "domain": "coborns.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fareway",
+      "name": "Fareway",
+      "domain": "fareway.com",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lundsandbyerlys",
+      "name": "Lunds & Byerlys",
+      "domain": "lundsandbyerlys.com",
+      "category": "grocery",
+      "background": "#5A2A27",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dorothylane",
+      "name": "Dorothy Lane Market",
+      "domain": "dorothylane.com",
+      "category": "grocery",
+      "background": "#1F4E3D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sallybeauty",
+      "name": "Sally Beauty",
+      "domain": "sallybeauty.com",
+      "category": "drugstore",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kinneydrugs",
+      "name": "Kinney Drugs",
+      "domain": "kinneydrugs.com",
+      "category": "drugstore",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "discountdrugmart",
+      "name": "Discount Drug Mart",
+      "domain": "discount-drugmart.com",
+      "category": "drugstore",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vitaminshoppe",
+      "name": "The Vitamin Shoppe",
+      "domain": "vitaminshoppe.com",
+      "category": "health",
+      "background": "#008752",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "americasbest",
+      "name": "America's Best",
+      "domain": "americasbest.com",
+      "category": "health",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "visionworks",
+      "name": "Visionworks",
+      "domain": "visionworks.com",
+      "category": "health",
+      "background": "#00539B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lenscrafters",
+      "name": "LensCrafters",
+      "domain": "lenscrafters.com",
+      "category": "health",
+      "background": "#003865",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "planetfitness",
+      "name": "Planet Fitness",
+      "domain": "planetfitness.com",
+      "category": "health",
+      "background": "#5C2E91",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "anytimefitness",
+      "name": "Anytime Fitness",
+      "domain": "anytimefitness.com",
+      "category": "health",
+      "background": "#6E2C8F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lafitness",
+      "name": "LA Fitness",
+      "domain": "lafitness.com",
+      "category": "health",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ymca",
+      "name": "YMCA",
+      "domain": "ymca.org",
+      "category": "health",
+      "background": "#006F9E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bluemercury",
+      "name": "Bluemercury",
+      "domain": "bluemercury.com",
+      "category": "beauty",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "greatclips",
+      "name": "Great Clips",
+      "domain": "greatclips.com",
+      "category": "beauty",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sportclips",
+      "name": "Sport Clips",
+      "domain": "sportclips.com",
+      "category": "beauty",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marshalls",
+      "name": "Marshalls",
+      "domain": "marshalls.com",
+      "category": "fashion",
+      "background": "#004990",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "homegoods",
+      "name": "HomeGoods",
+      "domain": "homegoods.com",
+      "category": "fashion",
+      "background": "#A6192E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rossstores",
+      "name": "Ross Dress for Less",
+      "domain": "rossstores.com",
+      "category": "fashion",
+      "background": "#005DAA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "burlington",
+      "name": "Burlington",
+      "domain": "burlington.com",
+      "category": "fashion",
+      "background": "#6E1E78",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bloomingdales",
+      "name": "Bloomingdale's",
+      "domain": "bloomingdales.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "saksfifthavenue",
+      "name": "Saks Fifth Avenue",
+      "domain": "saksfifthavenue.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "neimanmarcus",
+      "name": "Neiman Marcus",
+      "domain": "neimanmarcus.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "belk",
+      "name": "Belk",
+      "domain": "belk.com",
+      "category": "fashion",
+      "background": "#00263A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "boscovs",
+      "name": "Boscov's",
+      "domain": "boscovs.com",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vonmaur",
+      "name": "Von Maur",
+      "domain": "vonmaur.com",
+      "category": "fashion",
+      "background": "#1F2A44",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nordstromrack",
+      "name": "Nordstrom Rack",
+      "domain": "nordstromrack.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bananarepublic",
+      "name": "Banana Republic",
+      "domain": "bananarepublic.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "athleta",
+      "name": "Athleta",
+      "domain": "athleta.com",
+      "category": "fashion",
+      "background": "#33373A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "americaneagle",
+      "name": "American Eagle",
+      "domain": "ae.com",
+      "category": "fashion",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "aerie"
+      ]
+    },
+    {
+      "id": "abercrombie",
+      "name": "Abercrombie & Fitch",
+      "domain": "abercrombie.com",
+      "category": "fashion",
+      "background": "#0A1D37",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hollister",
+      "name": "Hollister",
+      "domain": "hollisterco.com",
+      "category": "fashion",
+      "background": "#14233C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jcrew",
+      "name": "J.Crew",
+      "domain": "jcrew.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "loft",
+      "name": "LOFT",
+      "domain": "loft.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "anntaylor",
+      "name": "Ann Taylor",
+      "domain": "anntaylor.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "domain": "express.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chicos",
+      "name": "Chico's",
+      "domain": "chicos.com",
+      "category": "fashion",
+      "background": "#2B2B2B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "talbots",
+      "name": "Talbots",
+      "domain": "talbots.com",
+      "category": "fashion",
+      "background": "#A6192E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lanebryant",
+      "name": "Lane Bryant",
+      "domain": "lanebryant.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "torrid",
+      "name": "Torrid",
+      "domain": "torrid.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "maurices",
+      "name": "maurices",
+      "domain": "maurices.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "buckle",
+      "name": "Buckle",
+      "domain": "buckle.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pacsun",
+      "name": "PacSun",
+      "domain": "pacsun.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hottopic",
+      "name": "Hot Topic",
+      "domain": "hottopic.com",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zumiez",
+      "name": "Zumiez",
+      "domain": "zumiez.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tillys",
+      "name": "Tillys",
+      "domain": "tillys.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "urbanoutfitters",
+      "name": "Urban Outfitters",
+      "domain": "urbanoutfitters.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "anthropologie",
+      "name": "Anthropologie",
+      "domain": "anthropologie.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lululemon",
+      "name": "lululemon",
+      "domain": "lululemon.com",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "uniqlo",
+      "name": "Uniqlo",
+      "domain": "uniqlo.com",
+      "category": "fashion",
+      "background": "#E60012",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "levis",
+      "name": "Levi's",
+      "domain": "levi.com",
+      "category": "fashion",
+      "background": "#C41230",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "carters",
+      "name": "Carter's",
+      "domain": "carters.com",
+      "category": "fashion",
+      "background": "#00539B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "oshkosh"
+      ]
+    },
+    {
+      "id": "childrensplace",
+      "name": "The Children's Place",
+      "domain": "childrensplace.com",
+      "category": "fashion",
+      "background": "#E0004D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "famousfootwear",
+      "name": "Famous Footwear",
+      "domain": "famousfootwear.com",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shoecarnival",
+      "name": "Shoe Carnival",
+      "domain": "shoecarnival.com",
+      "category": "shoes",
+      "background": "#6E2585",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shoedept",
+      "name": "Shoe Dept.",
+      "domain": "shoeshow.com",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rackroom",
+      "name": "Rack Room Shoes",
+      "domain": "rackroomshoes.com",
+      "category": "shoes",
+      "background": "#D22630",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "journeys",
+      "name": "Journeys",
+      "domain": "journeys.com",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "finishline",
+      "name": "Finish Line",
+      "domain": "finishline.com",
+      "category": "shoes",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "champssports",
+      "name": "Champs Sports",
+      "domain": "champssports.com",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "skechers",
+      "name": "Skechers",
+      "domain": "skechers.com",
+      "category": "shoes",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vans",
+      "name": "Vans",
+      "domain": "vans.com",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "scheels",
+      "name": "Scheels",
+      "domain": "scheels.com",
+      "category": "sport",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sportsmans",
+      "name": "Sportsman's Warehouse",
+      "domain": "sportsmans.com",
+      "category": "sport",
+      "background": "#1F4D2B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cabelas",
+      "name": "Cabela's",
+      "domain": "cabelas.com",
+      "category": "sport",
+      "background": "#3A5A40",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hibbett",
+      "name": "Hibbett",
+      "domain": "hibbett.com",
+      "category": "sport",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bigfive",
+      "name": "Big 5 Sporting Goods",
+      "domain": "big5sportinggoods.com",
+      "category": "sport",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "domain": "nike.com",
+      "category": "sport",
+      "background": "#111111",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adidas",
+      "name": "adidas",
+      "domain": "adidas.com",
+      "category": "sport",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "underarmour",
+      "name": "Under Armour",
+      "domain": "underarmour.com",
+      "category": "sport",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "columbia",
+      "name": "Columbia",
+      "domain": "columbia.com",
+      "category": "sport",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "llbean",
+      "name": "L.L.Bean",
+      "domain": "llbean.com",
+      "category": "sport",
+      "background": "#1F4D3A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "golfgalaxy",
+      "name": "Golf Galaxy",
+      "domain": "golfgalaxy.com",
+      "category": "sport",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pgatoursuperstore",
+      "name": "PGA TOUR Superstore",
+      "domain": "pgatoursuperstore.com",
+      "category": "sport",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "atwoods",
+      "name": "Atwoods",
+      "domain": "atwoods.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "truevalue",
+      "name": "True Value",
+      "domain": "truevalue.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "doitbest",
+      "name": "Do it Best",
+      "domain": "doitbest.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harborfreight",
+      "name": "Harbor Freight",
+      "domain": "harborfreight.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sherwinwilliams",
+      "name": "Sherwin-Williams",
+      "domain": "sherwin-williams.com",
+      "category": "home",
+      "background": "#0A4EA2",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "flooranddecor",
+      "name": "Floor & Decor",
+      "domain": "flooranddecor.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cratebarrel",
+      "name": "Crate & Barrel",
+      "domain": "crateandbarrel.com",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "potterybarn",
+      "name": "Pottery Barn",
+      "domain": "potterybarn.com",
+      "category": "home",
+      "background": "#2B2B2B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "williamssonoma",
+      "name": "Williams Sonoma",
+      "domain": "williams-sonoma.com",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "westelm",
+      "name": "West Elm",
+      "domain": "westelm.com",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rh",
+      "name": "RH",
+      "domain": "rh.com",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "surlatable",
+      "name": "Sur La Table",
+      "domain": "surlatable.com",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "containerstore",
+      "name": "The Container Store",
+      "domain": "containerstore.com",
+      "category": "home",
+      "background": "#004B87",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "athome",
+      "name": "At Home",
+      "domain": "athome.com",
+      "category": "home",
+      "background": "#0072CE",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ashleyfurniture",
+      "name": "Ashley",
+      "domain": "ashleyfurniture.com",
+      "category": "home",
+      "background": "#E87722",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "roomstogo",
+      "name": "Rooms To Go",
+      "domain": "roomstogo.com",
+      "category": "home",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mattressfirm",
+      "name": "Mattress Firm",
+      "domain": "mattressfirm.com",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "microcenter",
+      "name": "Micro Center",
+      "domain": "microcenter.com",
+      "category": "electronics",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bhphoto",
+      "name": "B&H Photo",
+      "domain": "bhphotovideo.com",
+      "category": "electronics",
+      "background": "#A0002A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "verizon",
+      "name": "Verizon",
+      "domain": "verizon.com",
+      "category": "electronics",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tmobile",
+      "name": "T-Mobile",
+      "domain": "t-mobile.com",
+      "category": "electronics",
+      "background": "#E20074",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "att",
+      "name": "AT&T",
+      "domain": "att.com",
+      "category": "electronics",
+      "background": "#00A8E0",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "domain": "apple.com",
+      "category": "electronics",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "booksamillion",
+      "name": "Books-A-Million",
+      "domain": "booksamillion.com",
+      "category": "books",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "halfpricebooks",
+      "name": "Half Price Books",
+      "domain": "hpb.com",
+      "category": "books",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "domain": "hallmark.com",
+      "category": "gifts",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "yankeecandle",
+      "name": "Yankee Candle",
+      "domain": "yankeecandle.com",
+      "category": "gifts",
+      "background": "#1B4D3E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hobbylobby",
+      "name": "Hobby Lobby",
+      "domain": "hobbylobby.com",
+      "category": "other",
+      "background": "#F26B21",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ollies",
+      "name": "Ollie's",
+      "domain": "ollies.us",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "oceanstatejoblot",
+      "name": "Ocean State Job Lot",
+      "domain": "oceanstatejoblot.com",
+      "category": "other",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "blains",
+      "name": "Blain's Farm & Fleet",
+      "domain": "farmandfleet.com",
+      "category": "other",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fleetfarm",
+      "name": "Fleet Farm",
+      "domain": "fleetfarm.com",
+      "category": "other",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "runnings",
+      "name": "Runnings",
+      "domain": "runnings.com",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bomgaars",
+      "name": "Bomgaars",
+      "domain": "bomgaars.com",
+      "category": "other",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "petsuppliesplus",
+      "name": "Pet Supplies Plus",
+      "domain": "petsuppliesplus.com",
+      "category": "pets",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chewy",
+      "name": "Chewy",
+      "domain": "chewy.com",
+      "category": "pets",
+      "background": "#1C49C2",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hollywoodfeed",
+      "name": "Hollywood Feed",
+      "domain": "hollywoodfeed.com",
+      "category": "pets",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "petfoodexpress",
+      "name": "Pet Food Express",
+      "domain": "petfood.express",
+      "category": "pets",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kay",
+      "name": "Kay Jewelers",
+      "domain": "kay.com",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zales",
+      "name": "Zales",
+      "domain": "zales.com",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jared",
+      "name": "Jared",
+      "domain": "jared.com",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "domain": "pandora.net",
+      "category": "jewellery",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dutchbros",
+      "name": "Dutch Bros Coffee",
+      "domain": "dutchbros.com",
+      "category": "food",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "peets",
+      "name": "Peet's Coffee",
+      "domain": "peets.com",
+      "category": "food",
+      "background": "#3B2314",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tacobell",
+      "name": "Taco Bell",
+      "domain": "tacobell.com",
+      "category": "food",
+      "background": "#682A8D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "domain": "kfc.com",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "popeyes",
+      "name": "Popeyes",
+      "domain": "popeyes.com",
+      "category": "food",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sonicdrivein",
+      "name": "Sonic",
+      "domain": "sonicdrivein.com",
+      "category": "food",
+      "background": "#0072CE",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "arbys",
+      "name": "Arby's",
+      "domain": "arbys.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dairyqueen",
+      "name": "Dairy Queen",
+      "domain": "dairyqueen.com",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "culvers",
+      "name": "Culver's",
+      "domain": "culvers.com",
+      "category": "food",
+      "background": "#0A4C95",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fiveguys",
+      "name": "Five Guys",
+      "domain": "fiveguys.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shakeshack",
+      "name": "Shake Shack",
+      "domain": "shakeshack.com",
+      "category": "food",
+      "background": "#1B1B1B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "innout",
+      "name": "In-N-Out",
+      "domain": "in-n-out.com",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "whataburger",
+      "name": "Whataburger",
+      "domain": "whataburger.com",
+      "category": "food",
+      "background": "#FF770F",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jackinthebox",
+      "name": "Jack in the Box",
+      "domain": "jackinthebox.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zaxbys",
+      "name": "Zaxby's",
+      "domain": "zaxbys.com",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "raisingcanes",
+      "name": "Raising Cane's",
+      "domain": "raisingcanes.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "wingstop",
+      "name": "Wingstop",
+      "domain": "wingstop.com",
+      "category": "food",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jimmyjohns",
+      "name": "Jimmy John's",
+      "domain": "jimmyjohns.com",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jerseymikes",
+      "name": "Jersey Mike's",
+      "domain": "jerseymikes.com",
+      "category": "food",
+      "background": "#004B8D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "firehousesubs",
+      "name": "Firehouse Subs",
+      "domain": "firehousesubs.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "qdoba",
+      "name": "Qdoba",
+      "domain": "qdoba.com",
+      "category": "food",
+      "background": "#5F2167",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "moes",
+      "name": "Moe's Southwest Grill",
+      "domain": "moes.com",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pizzahut",
+      "name": "Pizza Hut",
+      "domain": "pizzahut.com",
+      "category": "food",
+      "background": "#EE3124",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dominos",
+      "name": "Domino's",
+      "domain": "dominos.com",
+      "category": "food",
+      "background": "#006491",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "papajohns",
+      "name": "Papa Johns",
+      "domain": "papajohns.com",
+      "category": "food",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "littlecaesars",
+      "name": "Little Caesars",
+      "domain": "littlecaesars.com",
+      "category": "food",
+      "background": "#F47920",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "krispykreme",
+      "name": "Krispy Kreme",
+      "domain": "krispykreme.com",
+      "category": "food",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "timhortons",
+      "name": "Tim Hortons",
+      "domain": "timhortons.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "einsteinbagels",
+      "name": "Einstein Bros. Bagels",
+      "domain": "einsteinbros.com",
+      "category": "food",
+      "background": "#5C3A21",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jambajuice",
+      "name": "Jamba",
+      "domain": "jamba.com",
+      "category": "food",
+      "background": "#5C2D91",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "smoothieking",
+      "name": "Smoothie King",
+      "domain": "smoothieking.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tropicalsmoothie",
+      "name": "Tropical Smoothie Cafe",
+      "domain": "tropicalsmoothiecafe.com",
+      "category": "food",
+      "background": "#00A3AD",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cinnabon",
+      "name": "Cinnabon",
+      "domain": "cinnabon.com",
+      "category": "food",
+      "background": "#0076CE",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "auntieannes",
+      "name": "Auntie Anne's",
+      "domain": "auntieannes.com",
+      "category": "food",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "baskinrobbins",
+      "name": "Baskin-Robbins",
+      "domain": "baskinrobbins.com",
+      "category": "food",
+      "background": "#E11383",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "coldstone",
+      "name": "Cold Stone Creamery",
+      "domain": "coldstonecreamery.com",
+      "category": "food",
+      "background": "#7A1F3D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "applebees",
+      "name": "Applebee's",
+      "domain": "applebees.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chilis",
+      "name": "Chili's",
+      "domain": "chilis.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "olivegarden",
+      "name": "Olive Garden",
+      "domain": "olivegarden.com",
+      "category": "food",
+      "background": "#556B2F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "redrobin",
+      "name": "Red Robin",
+      "domain": "redrobin.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "buffalowildwings",
+      "name": "Buffalo Wild Wings",
+      "domain": "buffalowildwings.com",
+      "category": "food",
+      "background": "#FFC600",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ihop",
+      "name": "IHOP",
+      "domain": "ihop.com",
+      "category": "food",
+      "background": "#0A4DA2",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dennys",
+      "name": "Denny's",
+      "domain": "dennys.com",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "crackerbarrel",
+      "name": "Cracker Barrel",
+      "domain": "crackerbarrel.com",
+      "category": "food",
+      "background": "#5C3A21",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chevron",
+      "name": "Chevron",
+      "domain": "chevron.com",
+      "category": "fuel",
+      "background": "#0054A4",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "texaco"
+      ]
+    },
+    {
+      "id": "mobil76",
+      "name": "76",
+      "domain": "76.com",
+      "category": "fuel",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sunoco",
+      "name": "Sunoco",
+      "domain": "sunoco.com",
+      "category": "fuel",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marathon",
+      "name": "Marathon",
+      "domain": "marathonbrand.com",
+      "category": "fuel",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "phillips66",
+      "name": "Phillips 66",
+      "domain": "phillips66gas.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "valero",
+      "name": "Valero",
+      "domain": "valero.com",
+      "category": "fuel",
+      "background": "#006C93",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "citgo",
+      "name": "CITGO",
+      "domain": "citgo.com",
+      "category": "fuel",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "caseys",
+      "name": "Casey's",
+      "domain": "caseys.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "quiktrip",
+      "name": "QuikTrip",
+      "domain": "quiktrip.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "racetrac",
+      "name": "RaceTrac",
+      "domain": "racetrac.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kwiktrip",
+      "name": "Kwik Trip",
+      "domain": "kwiktrip.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "kwik star"
+      ]
+    },
+    {
+      "id": "royalfarms",
+      "name": "Royal Farms",
+      "domain": "royalfarms.com",
+      "category": "fuel",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cumberlandfarms",
+      "name": "Cumberland Farms",
+      "domain": "cumberlandfarms.com",
+      "category": "fuel",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "getgo",
+      "name": "GetGo",
+      "domain": "getgocafe.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "maverik",
+      "name": "Maverik",
+      "domain": "maverik.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "murphyusa",
+      "name": "Murphy USA",
+      "domain": "murphyusa.com",
+      "category": "fuel",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "loves",
+      "name": "Love's",
+      "domain": "loves.com",
+      "category": "fuel",
+      "background": "#E31837",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pilotflyingj",
+      "name": "Pilot Flying J",
+      "domain": "pilotflyingj.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ampm",
+      "name": "ampm",
+      "domain": "ampm.com",
+      "category": "fuel",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kumandgo",
+      "name": "Kum & Go",
+      "domain": "kumandgo.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thorntons",
+      "name": "Thorntons",
+      "domain": "mythorntons.com",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "advanceauto",
+      "name": "Advance Auto Parts",
+      "domain": "advanceautoparts.com",
+      "category": "services",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "napa",
+      "name": "NAPA Auto Parts",
+      "domain": "napaonline.com",
+      "category": "services",
+      "background": "#0A2F6B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pepboys",
+      "name": "Pep Boys",
+      "domain": "pepboys.com",
+      "category": "services",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jiffylube",
+      "name": "Jiffy Lube",
+      "domain": "jiffylube.com",
+      "category": "services",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "discounttire",
+      "name": "Discount Tire",
+      "domain": "discounttire.com",
+      "category": "services",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "alamo",
+      "name": "Alamo Drafthouse",
+      "domain": "drafthouse.com",
+      "category": "leisure",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Theatres",
+      "domain": "marcustheatres.com",
+      "category": "leisure",
+      "background": "#A6192E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harkins",
+      "name": "Harkins Theatres",
+      "domain": "harkins.com",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sixflags",
+      "name": "Six Flags",
+      "domain": "sixflags.com",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "davebusters",
+      "name": "Dave & Buster's",
+      "domain": "daveandbusters.com",
+      "category": "leisure",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "chuckecheese",
+      "name": "Chuck E. Cheese",
+      "domain": "chuckecheese.com",
+      "category": "leisure",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "southwest",
+      "name": "Southwest Airlines",
+      "domain": "southwest.com",
+      "category": "travel",
+      "background": "#304CB2",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "delta",
+      "name": "Delta",
+      "domain": "delta.com",
+      "category": "travel",
+      "background": "#003366",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "united",
+      "name": "United Airlines",
+      "domain": "united.com",
+      "category": "travel",
+      "background": "#002244",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "americanairlines",
+      "name": "American Airlines",
+      "domain": "aa.com",
+      "category": "travel",
+      "background": "#0078D2",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jetblue",
+      "name": "JetBlue",
+      "domain": "jetblue.com",
+      "category": "travel",
+      "background": "#003876",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "alaskaair",
+      "name": "Alaska Airlines",
+      "domain": "alaskaair.com",
+      "category": "travel",
+      "background": "#01426A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "amtrak",
+      "name": "Amtrak",
+      "domain": "amtrak.com",
+      "category": "travel",
+      "background": "#003A5D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marriott",
+      "name": "Marriott",
+      "domain": "marriott.com",
+      "category": "travel",
+      "background": "#6E1E2B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton",
+      "domain": "hilton.com",
+      "category": "travel",
+      "background": "#104C97",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hyatt",
+      "name": "Hyatt",
+      "domain": "hyatt.com",
+      "category": "travel",
+      "background": "#1A3A6B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ihg",
+      "name": "IHG",
+      "domain": "ihg.com",
+      "category": "travel",
+      "background": "#1F4456",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
     }
   ],
-  "version": 1
+  "version": 3
 }

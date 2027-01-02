@@ -1,0 +1,2669 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "popular": [
+    "tesco",
+    "sainsburys",
+    "asda",
+    "morrisons",
+    "coopuk",
+    "marksspencer",
+    "waitrose",
+    "boots",
+    "superdrug",
+    "costa",
+    "greggs",
+    "starbucks"
+  ],
+  "shops": [
+    {
+      "id": "tesco",
+      "name": "Tesco",
+      "domain": "tesco.com",
+      "category": "grocery",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "clubcard"
+      ]
+    },
+    {
+      "id": "sainsburys",
+      "name": "Sainsbury's",
+      "domain": "sainsburys.co.uk",
+      "category": "grocery",
+      "background": "#F06C00",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "nectar"
+      ]
+    },
+    {
+      "id": "asda",
+      "name": "Asda",
+      "domain": "asda.com",
+      "category": "grocery",
+      "background": "#46A82E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "morrisons",
+      "name": "Morrisons",
+      "domain": "morrisons.com",
+      "category": "grocery",
+      "background": "#00563F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "coopuk",
+      "name": "Co-op",
+      "domain": "coop.co.uk",
+      "category": "grocery",
+      "background": "#00B1E7",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "marksspencer",
+      "name": "Marks & Spencer",
+      "domain": "marksandspencer.com",
+      "category": "grocery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "m&s",
+        "sparks"
+      ]
+    },
+    {
+      "id": "waitrose",
+      "name": "Waitrose",
+      "domain": "waitrose.com",
+      "category": "grocery",
+      "background": "#5C8018",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "aldiuk",
+      "name": "ALDI",
+      "domain": "aldi.co.uk",
+      "category": "grocery",
+      "background": "#00005F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lidl",
+      "name": "Lidl",
+      "domain": "lidl.co.uk",
+      "category": "grocery",
+      "background": "#0050AA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "lidl plus"
+      ]
+    },
+    {
+      "id": "iceland",
+      "name": "Iceland",
+      "domain": "iceland.co.uk",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "bonus card"
+      ]
+    },
+    {
+      "id": "spar",
+      "name": "SPAR",
+      "domain": "spar.co.uk",
+      "category": "grocery",
+      "background": "#00823B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "budgens",
+      "name": "Budgens",
+      "domain": "budgens.co.uk",
+      "category": "grocery",
+      "background": "#00703C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "londis",
+      "name": "Londis",
+      "domain": "londis.co.uk",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "premierstores",
+      "name": "Premier",
+      "domain": "premier-stores.co.uk",
+      "category": "grocery",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nisa",
+      "name": "Nisa",
+      "domain": "nisalocally.co.uk",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "costcutter",
+      "name": "Costcutter",
+      "domain": "costcutter.co.uk",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "onestop",
+      "name": "One Stop",
+      "domain": "onestop.co.uk",
+      "category": "grocery",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "booths",
+      "name": "Booths",
+      "domain": "booths.co.uk",
+      "category": "grocery",
+      "background": "#1F4D3A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "centralengland",
+      "name": "Central Co-op",
+      "domain": "centralengland.coop",
+      "category": "grocery",
+      "background": "#00A1D6",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "midcounties",
+      "name": "Your Co-op",
+      "domain": "midcounties.coop",
+      "category": "grocery",
+      "background": "#00A1D6",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "eastofengland",
+      "name": "East of England Co-op",
+      "domain": "eastofengland.coop",
+      "category": "grocery",
+      "background": "#00A1D6",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "scotmid",
+      "name": "Scotmid",
+      "domain": "scotmid.coop",
+      "category": "grocery",
+      "background": "#00A1D6",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lincolnshirecoop",
+      "name": "Lincolnshire Co-op",
+      "domain": "lincolnshire.coop",
+      "category": "grocery",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "farmfoods",
+      "name": "Farmfoods",
+      "domain": "farmfoods.co.uk",
+      "category": "grocery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "heronfoods",
+      "name": "Heron Foods",
+      "domain": "heronfoods.com",
+      "category": "grocery",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "wholefoods",
+      "name": "Whole Foods Market",
+      "domain": "wholefoodsmarket.co.uk",
+      "category": "grocery",
+      "background": "#00674B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ocado",
+      "name": "Ocado",
+      "domain": "ocado.com",
+      "category": "grocery",
+      "background": "#6A1B9A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "domain": "costco.co.uk",
+      "category": "grocery",
+      "background": "#005DAA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "booker",
+      "name": "Booker",
+      "domain": "booker.co.uk",
+      "category": "grocery",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "boots",
+      "name": "Boots",
+      "domain": "boots.com",
+      "category": "pharmacy",
+      "background": "#05054B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "advantage card"
+      ]
+    },
+    {
+      "id": "superdrug",
+      "name": "Superdrug",
+      "domain": "superdrug.com",
+      "category": "pharmacy",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "health and beautycard"
+      ]
+    },
+    {
+      "id": "wellpharmacy",
+      "name": "Well Pharmacy",
+      "domain": "well.co.uk",
+      "category": "pharmacy",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rowlands",
+      "name": "Rowlands Pharmacy",
+      "domain": "rowlandspharmacy.co.uk",
+      "category": "pharmacy",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "savers",
+      "name": "Savers",
+      "domain": "savers.co.uk",
+      "category": "pharmacy",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hollandandbarrett",
+      "name": "Holland & Barrett",
+      "domain": "hollandandbarrett.com",
+      "category": "health",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "rewards for life"
+      ]
+    },
+    {
+      "id": "specsavers",
+      "name": "Specsavers",
+      "domain": "specsavers.co.uk",
+      "category": "health",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "visionexpress",
+      "name": "Vision Express",
+      "domain": "visionexpress.com",
+      "category": "health",
+      "background": "#6E2585",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "puregym",
+      "name": "PureGym",
+      "domain": "puregym.com",
+      "category": "health",
+      "background": "#00A3AD",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thegymgroup",
+      "name": "The Gym Group",
+      "domain": "thegymgroup.com",
+      "category": "health",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "davidlloyd",
+      "name": "David Lloyd",
+      "domain": "davidlloyd.co.uk",
+      "category": "health",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nuffieldhealth",
+      "name": "Nuffield Health",
+      "domain": "nuffieldhealth.com",
+      "category": "health",
+      "background": "#00594C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "better",
+      "name": "Better",
+      "domain": "better.org.uk",
+      "category": "health",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "gll"
+      ]
+    },
+    {
+      "id": "everyoneactive",
+      "name": "Everyone Active",
+      "domain": "everyoneactive.com",
+      "category": "health",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thebodyshop",
+      "name": "The Body Shop",
+      "domain": "thebodyshop.com",
+      "category": "beauty",
+      "background": "#004236",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "spacenk",
+      "name": "Space NK",
+      "domain": "spacenk.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lookfantastic",
+      "name": "Lookfantastic",
+      "domain": "lookfantastic.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lush",
+      "name": "Lush",
+      "domain": "lush.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "loccitane",
+      "name": "L'Occitane",
+      "domain": "loccitane.com",
+      "category": "beauty",
+      "background": "#F2B600",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "rituals",
+      "name": "Rituals",
+      "domain": "rituals.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "domain": "sephora.co.uk",
+      "category": "beauty",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "theperfumeshop",
+      "name": "The Perfume Shop",
+      "domain": "theperfumeshop.com",
+      "category": "beauty",
+      "background": "#5C2D91",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fragrancedirect",
+      "name": "Fragrance Direct",
+      "domain": "fragrancedirect.co.uk",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "toniandguy",
+      "name": "Toni & Guy",
+      "domain": "toniandguy.com",
+      "category": "beauty",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "johnlewis",
+      "name": "John Lewis",
+      "domain": "johnlewis.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "my john lewis"
+      ]
+    },
+    {
+      "id": "next",
+      "name": "Next",
+      "domain": "next.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "primark",
+      "name": "Primark",
+      "domain": "primark.com",
+      "category": "fashion",
+      "background": "#0CAADF",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "matalan",
+      "name": "Matalan",
+      "domain": "matalan.co.uk",
+      "category": "fashion",
+      "background": "#002E6D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "reward card"
+      ]
+    },
+    {
+      "id": "newlook",
+      "name": "New Look",
+      "domain": "newlook.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "river",
+      "name": "River Island",
+      "domain": "riverisland.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hm",
+      "name": "H&M",
+      "domain": "hm.com",
+      "category": "fashion",
+      "background": "#CC071E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "domain": "zara.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "uniqlo",
+      "name": "Uniqlo",
+      "domain": "uniqlo.com",
+      "category": "fashion",
+      "background": "#E60012",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "houseoffraser",
+      "name": "House of Fraser",
+      "domain": "houseoffraser.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "frasers",
+      "name": "Frasers",
+      "domain": "frasers.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "frasers plus"
+      ]
+    },
+    {
+      "id": "tkmaxx",
+      "name": "TK Maxx",
+      "domain": "tkmaxx.com",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "selfridges",
+      "name": "Selfridges",
+      "domain": "selfridges.com",
+      "category": "fashion",
+      "background": "#FFDD00",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harrods",
+      "name": "Harrods",
+      "domain": "harrods.com",
+      "category": "fashion",
+      "background": "#00543C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "liberty",
+      "name": "Liberty",
+      "domain": "libertylondon.com",
+      "category": "fashion",
+      "background": "#3C1053",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harveynichols",
+      "name": "Harvey Nichols",
+      "domain": "harveynichols.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fenwick",
+      "name": "Fenwick",
+      "domain": "fenwick.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "asos",
+      "name": "ASOS",
+      "domain": "asos.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mango",
+      "name": "Mango",
+      "domain": "mango.com",
+      "category": "fashion",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "monsoon",
+      "name": "Monsoon",
+      "domain": "monsoon.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "accessorize",
+      "name": "Accessorize",
+      "domain": "accessorize.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "whitestuff",
+      "name": "White Stuff",
+      "domain": "whitestuff.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fatface",
+      "name": "FatFace",
+      "domain": "fatface.com",
+      "category": "fashion",
+      "background": "#1F3A5F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "joules",
+      "name": "Joules",
+      "domain": "joules.com",
+      "category": "fashion",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "seasalt",
+      "name": "Seasalt Cornwall",
+      "domain": "seasaltcornwall.com",
+      "category": "fashion",
+      "background": "#1F3A5F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "phaseeight",
+      "name": "Phase Eight",
+      "domain": "phase-eight.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hobbs",
+      "name": "Hobbs",
+      "domain": "hobbs.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "whistles",
+      "name": "Whistles",
+      "domain": "whistles.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "reiss",
+      "name": "Reiss",
+      "domain": "reiss.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "superdry",
+      "name": "Superdry",
+      "domain": "superdry.com",
+      "category": "fashion",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jackwills",
+      "name": "Jack Wills",
+      "domain": "jackwills.com",
+      "category": "fashion",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "burton",
+      "name": "Burton",
+      "domain": "burton.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mossbros",
+      "name": "Moss",
+      "domain": "moss.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "moss bros"
+      ]
+    },
+    {
+      "id": "tmlewin",
+      "name": "T.M.Lewin",
+      "domain": "tmlewin.com",
+      "category": "fashion",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "peacocks",
+      "name": "Peacocks",
+      "domain": "peacocks.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bonmarche",
+      "name": "Bonmarché",
+      "domain": "bonmarche.co.uk",
+      "category": "fashion",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "yours",
+      "name": "Yours Clothing",
+      "domain": "yoursclothing.co.uk",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mandco",
+      "name": "M&Co",
+      "domain": "mandco.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "edinburghwoollen",
+      "name": "The Edinburgh Woollen Mill",
+      "domain": "ewm.co.uk",
+      "category": "fashion",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "boden",
+      "name": "Boden",
+      "domain": "boden.co.uk",
+      "category": "fashion",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "levis",
+      "name": "Levi's",
+      "domain": "levi.com",
+      "category": "fashion",
+      "background": "#C41230",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "urbanoutfitters",
+      "name": "Urban Outfitters",
+      "domain": "urbanoutfitters.com",
+      "category": "fashion",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lululemon",
+      "name": "lululemon",
+      "domain": "lululemon.co.uk",
+      "category": "fashion",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "victoriassecret",
+      "name": "Victoria's Secret",
+      "domain": "victoriassecret.co.uk",
+      "category": "fashion",
+      "background": "#E4007C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "clarks",
+      "name": "Clarks",
+      "domain": "clarks.com",
+      "category": "shoes",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "office",
+      "name": "OFFICE",
+      "domain": "office.co.uk",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "schuh",
+      "name": "schuh",
+      "domain": "schuh.co.uk",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shoezone",
+      "name": "Shoe Zone",
+      "domain": "shoezone.com",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "footasylum",
+      "name": "Footasylum",
+      "domain": "footasylum.com",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "footlocker",
+      "name": "Foot Locker",
+      "domain": "footlocker.co.uk",
+      "category": "shoes",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "drmartens",
+      "name": "Dr. Martens",
+      "domain": "drmartens.com",
+      "category": "shoes",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "skechers",
+      "name": "Skechers",
+      "domain": "skechers.co.uk",
+      "category": "shoes",
+      "background": "#00529B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "deichmann",
+      "name": "Deichmann",
+      "domain": "deichmann.com",
+      "category": "shoes",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "sportsdirect",
+      "name": "Sports Direct",
+      "domain": "sportsdirect.com",
+      "category": "sport",
+      "background": "#0A3D91",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jdsports",
+      "name": "JD Sports",
+      "domain": "jdsports.co.uk",
+      "category": "sport",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "jd"
+      ]
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "domain": "decathlon.co.uk",
+      "category": "sport",
+      "background": "#0082C3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gooutdoors",
+      "name": "GO Outdoors",
+      "domain": "gooutdoors.co.uk",
+      "category": "sport",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mountainwarehouse",
+      "name": "Mountain Warehouse",
+      "domain": "mountainwarehouse.com",
+      "category": "sport",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cotswoldoutdoor",
+      "name": "Cotswold Outdoor",
+      "domain": "cotswoldoutdoor.com",
+      "category": "sport",
+      "background": "#3A5A40",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "snowandrock",
+      "name": "Snow+Rock",
+      "domain": "snowandrock.com",
+      "category": "sport",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "blacks",
+      "name": "Blacks",
+      "domain": "blacks.co.uk",
+      "category": "sport",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "millets",
+      "name": "Millets",
+      "domain": "millets.co.uk",
+      "category": "sport",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "trespass",
+      "name": "Trespass",
+      "domain": "trespass.com",
+      "category": "sport",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "evanscycles",
+      "name": "Evans Cycles",
+      "domain": "evanscycles.com",
+      "category": "sport",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "americangolf",
+      "name": "American Golf",
+      "domain": "americangolf.co.uk",
+      "category": "sport",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "usc",
+      "name": "USC",
+      "domain": "usc.co.uk",
+      "category": "sport",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "domain": "nike.com",
+      "category": "sport",
+      "background": "#111111",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "adidas",
+      "name": "adidas",
+      "domain": "adidas.co.uk",
+      "category": "sport",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bandq",
+      "name": "B&Q",
+      "domain": "diy.com",
+      "category": "home",
+      "background": "#FF7900",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": [
+        "bq"
+      ]
+    },
+    {
+      "id": "wickes",
+      "name": "Wickes",
+      "domain": "wickes.co.uk",
+      "category": "home",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "screwfix",
+      "name": "Screwfix",
+      "domain": "screwfix.com",
+      "category": "home",
+      "background": "#005DAA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "toolstation",
+      "name": "Toolstation",
+      "domain": "toolstation.com",
+      "category": "home",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "homebase",
+      "name": "Homebase",
+      "domain": "homebase.co.uk",
+      "category": "home",
+      "background": "#00843D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "robertdyas",
+      "name": "Robert Dyas",
+      "domain": "robertdyas.co.uk",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dunelm",
+      "name": "Dunelm",
+      "domain": "dunelm.com",
+      "category": "home",
+      "background": "#315C4B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "therange",
+      "name": "The Range",
+      "domain": "therange.co.uk",
+      "category": "home",
+      "background": "#1B3F8B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "domain": "ikea.com",
+      "category": "home",
+      "background": "#0058A3",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "ikea family"
+      ]
+    },
+    {
+      "id": "habitat",
+      "name": "Habitat",
+      "domain": "habitat.co.uk",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dfs",
+      "name": "DFS",
+      "domain": "dfs.co.uk",
+      "category": "home",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "scs",
+      "name": "ScS",
+      "domain": "scs.co.uk",
+      "category": "home",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bensons",
+      "name": "Bensons for Beds",
+      "domain": "bensonsforbeds.co.uk",
+      "category": "home",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dreams",
+      "name": "Dreams",
+      "domain": "dreams.co.uk",
+      "category": "home",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lakeland",
+      "name": "Lakeland",
+      "domain": "lakeland.co.uk",
+      "category": "home",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "procook",
+      "name": "ProCook",
+      "domain": "procook.co.uk",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thewhitecompany",
+      "name": "The White Company",
+      "domain": "thewhitecompany.com",
+      "category": "home",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "oakfurnitureland",
+      "name": "Oak Furnitureland",
+      "domain": "oakfurnitureland.co.uk",
+      "category": "home",
+      "background": "#5C3A21",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dobbies",
+      "name": "Dobbies",
+      "domain": "dobbies.com",
+      "category": "home",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "notcutts",
+      "name": "Notcutts",
+      "domain": "notcutts.co.uk",
+      "category": "home",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bluediamond",
+      "name": "Blue Diamond",
+      "domain": "bluediamond.gg",
+      "category": "home",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "britishgardencentres",
+      "name": "British Garden Centres",
+      "domain": "britishgardencentres.com",
+      "category": "home",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "squires",
+      "name": "Squire's Garden Centres",
+      "domain": "squiresgardencentres.co.uk",
+      "category": "home",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "klondyke",
+      "name": "Klondyke",
+      "domain": "klondyke.co.uk",
+      "category": "home",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hillier",
+      "name": "Hillier",
+      "domain": "hillier.co.uk",
+      "category": "home",
+      "background": "#1F4D3A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "currys",
+      "name": "Currys",
+      "domain": "currys.co.uk",
+      "category": "electronics",
+      "background": "#4C12A1",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "pc world"
+      ]
+    },
+    {
+      "id": "argos",
+      "name": "Argos",
+      "domain": "argos.co.uk",
+      "category": "electronics",
+      "background": "#D42114",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "nectar"
+      ]
+    },
+    {
+      "id": "richersounds",
+      "name": "Richer Sounds",
+      "domain": "richersounds.com",
+      "category": "electronics",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cex",
+      "name": "CeX",
+      "domain": "uk.webuy.com",
+      "category": "electronics",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "game",
+      "name": "GAME",
+      "domain": "game.co.uk",
+      "category": "electronics",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "o2",
+      "name": "O2",
+      "domain": "o2.co.uk",
+      "category": "electronics",
+      "background": "#000066",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ee",
+      "name": "EE",
+      "domain": "ee.co.uk",
+      "category": "electronics",
+      "background": "#007B85",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "vodafone",
+      "name": "Vodafone",
+      "domain": "vodafone.co.uk",
+      "category": "electronics",
+      "background": "#E60000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "three",
+      "name": "Three",
+      "domain": "three.co.uk",
+      "category": "electronics",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "domain": "apple.com",
+      "category": "electronics",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jessops",
+      "name": "Jessops",
+      "domain": "jessops.com",
+      "category": "electronics",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "waterstones",
+      "name": "Waterstones",
+      "domain": "waterstones.com",
+      "category": "books",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "plus"
+      ]
+    },
+    {
+      "id": "whsmith",
+      "name": "WHSmith",
+      "domain": "whsmith.co.uk",
+      "category": "books",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "blackwells",
+      "name": "Blackwell's",
+      "domain": "blackwells.co.uk",
+      "category": "books",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "foyles",
+      "name": "Foyles",
+      "domain": "foyles.co.uk",
+      "category": "books",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "theworks",
+      "name": "The Works",
+      "domain": "theworks.co.uk",
+      "category": "books",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hmv",
+      "name": "HMV",
+      "domain": "hmv.com",
+      "category": "books",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "purehmv"
+      ]
+    },
+    {
+      "id": "smyths",
+      "name": "Smyths Toys",
+      "domain": "smythstoys.com",
+      "category": "kids",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hamleys",
+      "name": "Hamleys",
+      "domain": "hamleys.com",
+      "category": "kids",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "theentertainer",
+      "name": "The Entertainer",
+      "domain": "thetoyshop.com",
+      "category": "kids",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mamasandpapas",
+      "name": "Mamas & Papas",
+      "domain": "mamasandpapas.com",
+      "category": "kids",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "lego",
+      "name": "LEGO",
+      "domain": "lego.com",
+      "category": "kids",
+      "background": "#D01012",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jojomamanbebe",
+      "name": "JoJo Maman Bébé",
+      "domain": "jojomamanbebe.co.uk",
+      "category": "kids",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thedisneystore",
+      "name": "Disney Store",
+      "domain": "disneystore.co.uk",
+      "category": "kids",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cardfactory",
+      "name": "Card Factory",
+      "domain": "cardfactory.co.uk",
+      "category": "gifts",
+      "background": "#FFD100",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "clintons",
+      "name": "Clintons",
+      "domain": "clintonscards.co.uk",
+      "category": "gifts",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "moonpig",
+      "name": "Moonpig",
+      "domain": "moonpig.com",
+      "category": "gifts",
+      "background": "#3B1F4A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hotelchocolat",
+      "name": "Hotel Chocolat",
+      "domain": "hotelchocolat.com",
+      "category": "gifts",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "thorntonschoc",
+      "name": "Thorntons",
+      "domain": "thorntons.co.uk",
+      "category": "gifts",
+      "background": "#3B1F14",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hsamuel",
+      "name": "H.Samuel",
+      "domain": "hsamuel.co.uk",
+      "category": "jewellery",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ernestjones",
+      "name": "Ernest Jones",
+      "domain": "ernestjones.co.uk",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "beaverbrooks",
+      "name": "Beaverbrooks",
+      "domain": "beaverbrooks.co.uk",
+      "category": "jewellery",
+      "background": "#5C2D91",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "domain": "pandora.net",
+      "category": "jewellery",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "goldsmiths",
+      "name": "Goldsmiths",
+      "domain": "goldsmiths.co.uk",
+      "category": "jewellery",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "petsathome",
+      "name": "Pets at Home",
+      "domain": "petsathome.com",
+      "category": "pets",
+      "background": "#00A65A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "vip"
+      ]
+    },
+    {
+      "id": "jollyes",
+      "name": "Jollyes",
+      "domain": "jollyes.co.uk",
+      "category": "pets",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "zooplus",
+      "name": "zooplus",
+      "domain": "zooplus.co.uk",
+      "category": "pets",
+      "background": "#3A7D1E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bmstores",
+      "name": "B&M",
+      "domain": "bmstores.co.uk",
+      "category": "other",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "homebargains",
+      "name": "Home Bargains",
+      "domain": "homebargains.co.uk",
+      "category": "other",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "poundland",
+      "name": "Poundland",
+      "domain": "poundland.co.uk",
+      "category": "other",
+      "background": "#00A3E0",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "poundstretcher",
+      "name": "Poundstretcher",
+      "domain": "poundstretcher.co.uk",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "wilko",
+      "name": "Wilko",
+      "domain": "wilko.com",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "hobbycraft",
+      "name": "Hobbycraft",
+      "domain": "hobbycraft.co.uk",
+      "category": "other",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "hobbycraft club"
+      ]
+    },
+    {
+      "id": "ryman",
+      "name": "Ryman",
+      "domain": "ryman.co.uk",
+      "category": "other",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "majestic",
+      "name": "Majestic Wine",
+      "domain": "majestic.co.uk",
+      "category": "other",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "costa",
+      "name": "Costa Coffee",
+      "domain": "costa.co.uk",
+      "category": "food",
+      "background": "#6D1F37",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "greggs",
+      "name": "Greggs",
+      "domain": "greggs.co.uk",
+      "category": "food",
+      "background": "#00558F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "domain": "starbucks.co.uk",
+      "category": "food",
+      "background": "#006241",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "caffenero",
+      "name": "Caffè Nero",
+      "domain": "caffenero.com",
+      "category": "food",
+      "background": "#003B73",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pret",
+      "name": "Pret A Manger",
+      "domain": "pret.co.uk",
+      "category": "food",
+      "background": "#7A0A3C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "domain": "mcdonalds.com",
+      "category": "food",
+      "background": "#DA291C",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "burgerking",
+      "name": "Burger King",
+      "domain": "burgerking.co.uk",
+      "category": "food",
+      "background": "#D62300",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "domain": "kfc.co.uk",
+      "category": "food",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "subway",
+      "name": "Subway",
+      "domain": "subway.com",
+      "category": "food",
+      "background": "#00543D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nandos",
+      "name": "Nando's",
+      "domain": "nandos.co.uk",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "dominos",
+      "name": "Domino's",
+      "domain": "dominos.co.uk",
+      "category": "food",
+      "background": "#006491",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pizzahut",
+      "name": "Pizza Hut",
+      "domain": "pizzahut.co.uk",
+      "category": "food",
+      "background": "#EE3124",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "papajohns",
+      "name": "Papa Johns",
+      "domain": "papajohns.co.uk",
+      "category": "food",
+      "background": "#006341",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "pizzaexpress",
+      "name": "PizzaExpress",
+      "domain": "pizzaexpress.com",
+      "category": "food",
+      "background": "#14234B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "leon",
+      "name": "LEON",
+      "domain": "leon.co",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "itsu",
+      "name": "itsu",
+      "domain": "itsu.com",
+      "category": "food",
+      "background": "#E5007D",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "wagamama",
+      "name": "wagamama",
+      "domain": "wagamama.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "timhortons",
+      "name": "Tim Hortons",
+      "domain": "timhortons.co.uk",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "krispykreme",
+      "name": "Krispy Kreme",
+      "domain": "krispykreme.co.uk",
+      "category": "food",
+      "background": "#00704A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "coffee1",
+      "name": "Coffee#1",
+      "domain": "coffee1.co.uk",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "esquires",
+      "name": "Esquires Coffee",
+      "domain": "esquirescoffee.co.uk",
+      "category": "food",
+      "background": "#3B2314",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bbscoffee",
+      "name": "BB's Coffee & Muffins",
+      "domain": "bbscoffeeandmuffins.com",
+      "category": "food",
+      "background": "#5C1F33",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "joeandthejuice",
+      "name": "JOE & THE JUICE",
+      "domain": "joejuice.com",
+      "category": "food",
+      "background": "#E4718C",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tortilla",
+      "name": "Tortilla",
+      "domain": "tortilla.co.uk",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "fiveguys",
+      "name": "Five Guys",
+      "domain": "fiveguys.co.uk",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "harvester",
+      "name": "Harvester",
+      "domain": "harvester.co.uk",
+      "category": "food",
+      "background": "#1F4D3A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tobycarvery",
+      "name": "Toby Carvery",
+      "domain": "tobycarvery.co.uk",
+      "category": "food",
+      "background": "#5C1F14",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "greeneking",
+      "name": "Greene King",
+      "domain": "greeneking.co.uk",
+      "category": "food",
+      "background": "#00573F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "frankieandbennys",
+      "name": "Frankie & Benny's",
+      "domain": "frankieandbennys.com",
+      "category": "food",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "prezzo",
+      "name": "Prezzo",
+      "domain": "prezzorestaurants.co.uk",
+      "category": "food",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "domain": "shell.co.uk",
+      "category": "fuel",
+      "background": "#FBCE07",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": [
+        "go+"
+      ]
+    },
+    {
+      "id": "bp",
+      "name": "BP",
+      "domain": "bp.com",
+      "category": "fuel",
+      "background": "#009900",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "bpme"
+      ]
+    },
+    {
+      "id": "esso",
+      "name": "Esso",
+      "domain": "esso.co.uk",
+      "category": "fuel",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "texaco",
+      "name": "Texaco",
+      "domain": "texaco.co.uk",
+      "category": "fuel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jet",
+      "name": "JET",
+      "domain": "jetlocal.co.uk",
+      "category": "fuel",
+      "background": "#FFD100",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "gulf",
+      "name": "Gulf",
+      "domain": "gulfoil.co.uk",
+      "category": "fuel",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "applegreen",
+      "name": "Applegreen",
+      "domain": "applegreenstores.com",
+      "category": "fuel",
+      "background": "#5B8F22",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "mfg",
+      "name": "MFG",
+      "domain": "motorfuelgroup.com",
+      "category": "fuel",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "halfords",
+      "name": "Halfords",
+      "domain": "halfords.com",
+      "category": "services",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "motoring club"
+      ]
+    },
+    {
+      "id": "kwikfit",
+      "name": "Kwik Fit",
+      "domain": "kwik-fit.com",
+      "category": "services",
+      "background": "#003DA5",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "timpson",
+      "name": "Timpson",
+      "domain": "timpson.co.uk",
+      "category": "services",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "johnsons",
+      "name": "Johnsons Cleaners",
+      "domain": "johnsoncleaners.com",
+      "category": "services",
+      "background": "#00539F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "odeon",
+      "name": "ODEON",
+      "domain": "odeon.co.uk",
+      "category": "leisure",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "myodeon"
+      ]
+    },
+    {
+      "id": "vue",
+      "name": "Vue",
+      "domain": "myvue.com",
+      "category": "leisure",
+      "background": "#F26522",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "cineworld",
+      "name": "Cineworld",
+      "domain": "cineworld.co.uk",
+      "category": "leisure",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "picturehouse",
+      "name": "Picturehouse",
+      "domain": "picturehouses.com",
+      "category": "leisure",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "everyman",
+      "name": "Everyman",
+      "domain": "everymancinema.com",
+      "category": "leisure",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "curzon",
+      "name": "Curzon",
+      "domain": "curzon.com",
+      "category": "leisure",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "showcase",
+      "name": "Showcase Cinemas",
+      "domain": "showcasecinemas.co.uk",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "omniplex",
+      "name": "Omniplex",
+      "domain": "omniplex.ie",
+      "category": "leisure",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nationaltrust",
+      "name": "National Trust",
+      "domain": "nationaltrust.org.uk",
+      "category": "leisure",
+      "background": "#572C2F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "englishheritage",
+      "name": "English Heritage",
+      "domain": "english-heritage.org.uk",
+      "category": "leisure",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "merlin",
+      "name": "Merlin Annual Pass",
+      "domain": "merlinannualpass.co.uk",
+      "category": "leisure",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nectar",
+      "name": "Nectar",
+      "domain": "nectar.com",
+      "category": "travel",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ba",
+      "name": "British Airways",
+      "domain": "britishairways.com",
+      "category": "travel",
+      "background": "#075AAA",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "executive club",
+        "avios"
+      ]
+    },
+    {
+      "id": "virginatlantic",
+      "name": "Virgin Atlantic",
+      "domain": "virginatlantic.com",
+      "category": "travel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "easyjet",
+      "name": "easyJet",
+      "domain": "easyjet.com",
+      "category": "travel",
+      "background": "#FF6600",
+      "foreground": "#1D1D1B",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "ryanair",
+      "name": "Ryanair",
+      "domain": "ryanair.com",
+      "category": "travel",
+      "background": "#073590",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "jet2",
+      "name": "Jet2",
+      "domain": "jet2.com",
+      "category": "travel",
+      "background": "#C8102E",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "railcard",
+      "name": "Railcard",
+      "domain": "railcard.co.uk",
+      "category": "travel",
+      "background": "#E4002B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "trainline",
+      "name": "Trainline",
+      "domain": "thetrainline.com",
+      "category": "travel",
+      "background": "#00A88F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "nationalexpress",
+      "name": "National Express",
+      "domain": "nationalexpress.com",
+      "category": "travel",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "tfl",
+      "name": "Transport for London",
+      "domain": "tfl.gov.uk",
+      "category": "travel",
+      "background": "#003688",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": [
+        "oyster"
+      ]
+    },
+    {
+      "id": "premierinn",
+      "name": "Premier Inn",
+      "domain": "premierinn.com",
+      "category": "travel",
+      "background": "#5C0F8B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "travelodge",
+      "name": "Travelodge",
+      "domain": "travelodge.co.uk",
+      "category": "travel",
+      "background": "#005AAB",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "bluelight",
+      "name": "Blue Light Card",
+      "domain": "bluelightcard.co.uk",
+      "category": "benefits",
+      "background": "#00205B",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "totum",
+      "name": "TOTUM",
+      "domain": "totum.com",
+      "category": "benefits",
+      "background": "#1A1A1A",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    },
+    {
+      "id": "youngscot",
+      "name": "Young Scot",
+      "domain": "young.scot",
+      "category": "benefits",
+      "background": "#5F259F",
+      "foreground": "#FFFFFF",
+      "program": null,
+      "aliases": []
+    }
+  ],
+  "version": 2
+}

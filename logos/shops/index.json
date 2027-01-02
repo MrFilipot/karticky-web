@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "countries": {
+    "AU": {
+      "file": "AU.json",
+      "version": 2,
+      "sha256": "265600d245537509f3c549f1ab54fc1e50e4abe28a5fcd9f2c2950e258ebdd20"
+    },
     "DE": {
       "file": "DE.json",
       "version": 1,
@@ -16,10 +21,15 @@
       "version": 1,
       "sha256": "59d1f7f90125616d8d897e4718266c1def6d2b84b5438ef1cecb032684298077"
     },
+    "GB": {
+      "file": "GB.json",
+      "version": 2,
+      "sha256": "598a95693d1d506fd26ac8dbaf441608fcf72d1e315e57823bfa338d0d35a447"
+    },
     "US": {
       "file": "US.json",
-      "version": 1,
-      "sha256": "74941f0963c66fd2d4f1be1163b165de0dda95ce3e03fbfffcedafa84a8e85a6"
+      "version": 3,
+      "sha256": "622934312e151814ebfe0048748973eb8c7d976710af4f4730c4bc204b9f44c6"
     }
   }
 }
