@@ -815,6 +815,11 @@
       "file": "jetstar.png",
       "sha256": "9d8da8581d3d08cc441b4fb29f9f7b4d533bc791c1f9d2288711c84a94caef25"
     },
+    "jihoceskedivadlo": {
+      "background": "#FFFFFF",
+      "file": "jihoceskedivadlo.png",
+      "sha256": "bfc1a06ecd39fad0c62d97dae5228b218040952da3a663295107e69d89a1bf5c"
+    },
     "jimmyjohns": {
       "background": "#FFFFFF",
       "file": "jimmyjohns.png",
@@ -1090,6 +1095,11 @@
       "file": "nespresso.png",
       "sha256": "d7bdb032465b04f50b9cf8ebf0385f55b2a7972e545d59883132021c51de0a5a"
     },
+    "ngprague": {
+      "background": "#FFFFFF",
+      "file": "ngprague.png",
+      "sha256": "6e92613adde75d0fe1cfd4c8594dbea6fcdf70593af1b983d31349ef9f4926e6"
+    },
     "nike": {
       "background": "#000000",
       "file": "nike.png",
@@ -1119,6 +1129,16 @@
       "background": "#FFFFFF",
       "file": "o2.png",
       "sha256": "05579af693374b66fe527ac1d668ef8622543529d265585ca8f99ac52f817b10"
+    },
+    "obecnidum": {
+      "background": "#111111",
+      "file": "obecnidum.png",
+      "sha256": "424beb1e18ceb10af5f29d9b5047fa90c5cb008ee23e359f7343832a889a059a"
+    },
+    "obscene": {
+      "background": "#111111",
+      "file": "obscene.png",
+      "sha256": "874b3c0004bcd29a2b5ae37596206ad0579f4b0e6f574b50845d7838dfdc23c4"
     },
     "ocado": {
       "background": "#FFFFFF",
@@ -1479,6 +1499,11 @@
       "background": "#FFFFFF",
       "file": "southwest.png",
       "sha256": "bdd1f5a0cfe06a1bdf84337b2a4c2419d7619eedb28bd5f27a02eacb0a768eaa"
+    },
+    "sparta": {
+      "background": "#FFFFFF",
+      "file": "sparta.png",
+      "sha256": "0c3bd8c6d46e4618842132c3defbf1ae78e7fa261748e85fc5c4eae1d2014042"
     },
     "speedway": {
       "background": "#EB1B4D",
@@ -3407,11 +3432,6 @@
       "file": "jiffylube.png",
       "sha256": "2beeaea649708cc567cff09ac140995d1ecfa2efda68db8af1e80faed9b0b37b"
     },
-    "jihoceskedivadlo": {
-      "background": "#FFFFFF",
-      "file": "jihoceskedivadlo.png",
-      "sha256": "bfc1a06ecd39fad0c62d97dae5228b218040952da3a663295107e69d89a1bf5c"
-    },
     "jip": {
       "background": "#FFFFFF",
       "file": "jip.png",
@@ -3902,11 +3922,6 @@
       "file": "next.png",
       "sha256": "45919d04c51e30069916a810e76d2b7909ad751c241d79bf497487e6b9f3c633"
     },
-    "ngprague": {
-      "background": "#FFFFFF",
-      "file": "ngprague.png",
-      "sha256": "6e92613adde75d0fe1cfd4c8594dbea6fcdf70593af1b983d31349ef9f4926e6"
-    },
     "nkd": {
       "background": "#FFFFFF",
       "file": "nkd.png",
@@ -3952,20 +3967,10 @@
       "file": "o2universum.png",
       "sha256": "3a44e977ad6757719adec20c432c9ef6f8ce2e5436c35cfb3663981b64cc7fe9"
     },
-    "obecnidum": {
-      "background": "#111111",
-      "file": "obecnidum.png",
-      "sha256": "424beb1e18ceb10af5f29d9b5047fa90c5cb008ee23e359f7343832a889a059a"
-    },
     "obi": {
       "background": "#FFFFFF",
       "file": "obi.png",
       "sha256": "364bbf9175c1d6a4210ebb45716d57c7656ebefa8bc08e2b5628ccf2020dae61"
-    },
-    "obscene": {
-      "background": "#111111",
-      "file": "obscene.png",
-      "sha256": "874b3c0004bcd29a2b5ae37596206ad0579f4b0e6f574b50845d7838dfdc23c4"
     },
     "oceanstatejoblot": {
       "background": "#C62026",
@@ -4557,11 +4562,6 @@
       "file": "sparkys.png",
       "sha256": "683266f688b65c7caf165f7dfd4b61d83e665f8c0168fc80d4c806a2bcff001c"
     },
-    "sparta": {
-      "background": "#FFFFFF",
-      "file": "sparta.png",
-      "sha256": "0c3bd8c6d46e4618842132c3defbf1ae78e7fa261748e85fc5c4eae1d2014042"
-    },
     "specsavers": {
       "background": "#FFFFFF",
       "file": "specsavers.png",
@@ -5043,5 +5043,5 @@
       "sha256": "3ad24930efa0de7a807c3e3920ed4e1773417c2ed5af3416ffc2900a1cb82864"
     }
   },
-  "version": 15
+  "version": 17
 }
